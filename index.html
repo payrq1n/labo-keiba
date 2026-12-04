@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="JRAと帯広を除く地方競馬の発走前予想・検証記録。">
+<meta name="color-scheme" content="dark">
+<title>らぼ｜競馬予想と検証</title>
+<style>
+:root{color-scheme:dark;--bg:#111a16;--surface:#182320;--line:#35443e;--text:#f1f6ec;--muted:#b8c8bf;--mint:#b9e88d;--pale:#24362b;--gold:#f4ce93}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}button,select,input{font:inherit;color:inherit}button,summary{cursor:pointer}a{color:var(--mint);text-underline-offset:.18em}:focus-visible{outline:2px solid var(--mint);outline-offset:3px}.wrap{width:min(calc(100% - 28px),950px);margin:auto}header{position:sticky;top:0;z-index:2;background:#111a16;border-top:4px solid var(--mint);border-bottom:1px solid var(--line)}.mast{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 0 8px}.brand{font-size:1.3rem;letter-spacing:.025em;font-weight:850}.brand strong{color:var(--mint);margin-right:.45em}.mode{font-size:.74rem;color:var(--muted);border:1px solid var(--line);padding:4px 8px}.tabbar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}.tabbar button{background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);padding:8px 1px;min-height:44px;white-space:nowrap}.tabbar button[aria-pressed=true]{color:var(--mint);border-color:var(--mint);font-weight:750}.band{border-bottom:1px solid var(--line);background:#16211b}.statusbar{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;color:var(--muted);min-height:34px;padding:5px 0}.statusbar strong{color:var(--mint)}main{padding:17px 0 48px}.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:9px;margin-bottom:8px}h2,h3,h4{margin:0}h2{font-size:1.3rem}h3{font-size:1.07rem}p{margin:.4em 0 .75em}.pill,.small,.meta{font-size:.77rem;color:var(--muted)}.pill{display:inline-block;border:1px solid var(--line);padding:1px 6px;white-space:nowrap}.daynav{display:grid;grid-template-columns:auto 1fr auto;align-items:center;text-align:center;gap:8px;margin:8px 0 12px}.daynav strong{font-size:1.1rem;font-variant-numeric:tabular-nums}.daynav button, .filters button,.filters input,.filters select{background:#192620;border:1px solid var(--line);border-radius:3px;padding:7px 9px;min-height:42px;min-width:0}.daynav button:hover,.filters button:hover{background:var(--pale)}.filters{display:flex;flex-wrap:wrap;align-items:end;gap:7px;margin:12px 0}.field{display:grid;gap:3px;min-width:120px;flex:1}.field span{font-size:.75rem;color:var(--muted)}.import-btn{color:var(--mint)}.source-note{font-size:.79rem;color:var(--muted);margin:5px 0 11px}#notice{color:var(--gold)}.schedule{padding:9px 11px;border-left:2px solid var(--mint);background:var(--pale);font-size:.81rem;color:var(--muted)}.schedule strong{color:var(--text)}.schedule a{margin-right:.7em}.cards{display:grid;gap:10px}.race,.empty,.research,.analysisBox{border:1px solid var(--line);background:var(--surface);border-radius:3px;padding:12px}.race h3{margin:4px 0 1px}.race .headline{color:var(--mint);font-weight:800;font-size:1.09rem}.race .settled{padding:6px 8px;background:var(--pale)}.race .counter{border-left:2px solid var(--gold);padding-left:8px;color:var(--muted)}.race .counter b{color:var(--gold);margin-right:.25em}.rank{padding-left:1.4em;margin:5px 0}.rank li{padding:5px 0;border-top:1px solid var(--line)}.rank li span{display:block}.rank li::marker{color:var(--mint);font-weight:750}details{margin:8px 0}summary{color:var(--mint);padding:5px 0}.overview,.analysisBox+.analysisBox{margin-top:13px}.counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:0 0 9px}.counts div{border-left:2px solid var(--mint);padding:4px 8px;background:var(--pale)}dt{font-size:.73rem;color:var(--muted)}dd{font-size:1.26rem;font-weight:800;margin:0;font-variant-numeric:tabular-nums}footer{border-top:1px solid var(--line);padding:10px 0;color:var(--muted);font-size:.77rem}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}.tableWrap{overflow:auto}.ledger{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;font-size:.85rem}.ledger th,.ledger td{border-bottom:1px solid var(--line);padding:7px 6px}.ledger th{color:var(--muted);font-weight:600}.ok{color:var(--mint)}.caption{color:var(--muted);font-size:.79rem}
+@media(max-width:520px){.wrap{width:calc(100% - 20px)}.field{min-width:calc(50% - 7px)}.filters button{flex:1}.race,.empty,.research,.analysisBox{padding:10px}.statusbar{font-size:.69rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="mast"><div class="brand"><strong>らぼ</strong>競馬予想</div><span class="mode">公開版</span></div>
+<nav class="tabbar" aria-label="表示切り替え"><button id="tabPredict" aria-pressed="true">予想</button><button id="tabWeek" aria-pressed="false">週間</button><button id="tabRecord" aria-pressed="false">成績</button><button id="tabAnalysis" aria-pressed="false">分析</button><button id="tabModel" aria-pressed="false">モデル</button></nav></div></header>
+<div class="band"><div class="wrap statusbar"><span id="origin"><strong>手元で確認する版</strong> ／ ファイルで開くと外部通信は行いません</span><span id="count">固定済み予想 0件</span></div></div>
+<main class="wrap">
+<section id="viewPredict" aria-labelledby="forecast-title">
+<div class="section-head"><h2 id="forecast-title">発走前の予想</h2><span class="pill">時刻は日本時間</span></div>
+<div class="daynav"><button id="prevDay" aria-label="前日へ">‹ 前日</button><strong id="dayLabel">12月5日（土）</strong><button id="nextDay" aria-label="翌日へ">翌日 ›</button></div>
+<aside class="schedule" id="initialSchedule"><strong>初回の対象 ｜ 2026年12月5日（土）</strong><br>中央：中山・阪神・中京 ／ 地方：高知・佐賀（帯広は対象外）<br><a href="https://www.jra.go.jp/keiba/calendar2026/2026/12/1205.html">中央の開催番組</a><a href="https://www.keiba.go.jp/KeibaWeb/MonthlyConveneInfo/MonthlyConveneInfoTop?k_month=12&amp;k_year=2026">地方の開催日程</a></aside>
+<div class="filters" role="group" aria-label="予想の絞り込み">
+<label class="field"><span>開催日</span><input type="date" id="date" value="2026-12-05"></label>
+<label class="field"><span>競馬場</span><select id="venue"><option value="">すべて</option></select></label>
+<button type="button" id="reset">絞り込み解除</button>
+<button type="button" class="import-btn" id="importButton">予想JSONを読み込む</button>
+<input class="sr" type="file" id="import" accept=".json,application/json" tabindex="-1">
+</div>
+<p class="source-note">本命・反証・固定時刻を記録します。検証前の勝率は表示しません。</p>
+<p id="notice" role="status" hidden></p>
+<div class="cards" id="cards" aria-live="polite"><div class="empty"><h3>固定済みの予想はまだありません</h3><p>結果を見たあとで発走前の予想を作ることはありません。</p></div></div>
+</section>
+<section id="viewWeek" hidden><div class="section-head"><h2>週間成績</h2><span class="pill">らぼ・月曜始まり</span></div><div class="analysisBox" id="weekPanel"></div></section>
+<section id="viewRecord" hidden><div class="section-head"><h2>結果照合</h2><span class="pill">本命の1着を検証</span></div><div class="analysisBox" id="recordPanel"></div>
+<div class="analysisBox"><h3>旧方式アーカイブ</h3><p class="caption">旧方式は、らぼの予想・成績には含めません。公開版には旧方式の個別予想を載せていません。</p><div id="archivePanel"></div><a class="small" href="https://github.com/payrq1n/keiba-yoso/commit/5e1bea5a02b024d8bef229a670e7f85e3c1b4da8" target="_blank" rel="noopener noreferrer">旧方式の発走前コミット</a></div></section>
+<section id="viewAnalysis" hidden><div class="section-head"><h2>分析</h2><span class="pill">収集と欠測</span></div><div class="analysisBox" id="analysisPanel"></div>
+<div class="overview" id="research" aria-labelledby="research-title">
+<div class="section-head"><h2 id="research-title">過去データの収集状況</h2><span class="pill">2026年11月・NAR</span></div>
+<div class="research"><dl class="counts"><div><dt>レース</dt><dd>1,153</dd></div><div><dt>競馬場</dt><dd>13</dd></div><div><dt>出走行</dt><dd>12,459</dd></div></dl><small>帯広を除く確認済みの月次成績。最初のコーナー通過順 1,153件、最初のハロンタイム 384件。発走60分前のオッズはこの月次データには含まれません。</small></div></div>
+</section>
+<section id="viewModel" hidden><div class="section-head"><h2>予想モデル</h2><span class="pill">方式別</span></div><div class="analysisBox" id="modelPanel"></div>
+<div class="analysisBox"><h3>評価のルール</h3><p>全頭の地力・条件・展開を比較します。予想の固定時刻は発走前に限り、結果は別記録にします。未検証の勝率は表示しません。</p><p class="caption">オッズとの比較は発走前の実測が必要です。旧方式の数字をオッズに置き換えることはしません。</p></div></section>
+</main>
+<footer><div class="wrap"><span>らぼ競馬予想 ｜ 予想は検証用です。</span><a href="https://www.keiba.go.jp/KeibaWeb/MonthlyConveneInfo/MonthlyConveneInfoTop?k_month=11&amp;k_year=2026">NAR 公式データ出典</a></div></footer>
+<script id="oldArchive" type="application/json">[]</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const dateFormatter=new Intl.DateTimeFormat("ja-JP",{timeZone:"Asia/Tokyo",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+const dayFormatter=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Tokyo",year:"numeric",month:"2-digit",day:"2-digit"});
+const dateKey=ms=>{const f=Object.fromEntries(dayFormatter.formatToParts(ms).map(x=>[x.type,x.value]));return f.year+"-"+f.month+"-"+f.day;};
+const nonempty=s=>typeof s==="string"&&s.trim()!=="";
+const fail=(n,s)=>{throw new Error((n===null?"":n+"件目：")+s);};
+function checkForecasts(value) {
+ if(!value||value.schemaVersion!==1||!Array.isArray(value.forecasts)) fail(null,"schemaVersion: 1 と forecasts 配列が必要です。");
+ const ids=new Set(), raceStages=new Set(), startById=new Map();
+ const rows=value.forecasts.map((r,i)=>{
+  const n=i+1;
+  if(!r||typeof r!=="object"||!["id","date","venue","raceName","modelVersion","conclusion","countercase"].every(k=>nonempty(r[k]))) fail(n,"必須項目がありません。");
+  if(ids.has(r.id)) fail(n,"予想IDが重複しています。"); ids.add(r.id);
+  if(!["JRA","NAR"].includes(r.category)||/帯\s*広|ばんえい/i.test(r.venue)||!Number.isInteger(r.raceNumber)||r.raceNumber<1||r.raceNumber>12) fail(n,"対象競馬場・レース番号を確認してください。");
+  const raceStage=JSON.stringify([r.date,r.category,r.venue,r.raceNumber,r.modelVersion,r.lockedAt]);
+  if(raceStages.has(raceStage)) fail(n,"同じレース・モデル・固定時刻の予想が重複しています。"); raceStages.add(raceStage);
+  const iso=/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d{1,3})?)?(?:Z|[+-]\d{2}:\d{2})$/;
+  const start=Date.parse(r.startAt), lock=Date.parse(r.lockedAt);
+  if(!iso.test(r.startAt)||!iso.test(r.lockedAt)||!Number.isFinite(start)||!Number.isFinite(lock)||lock>=start||r.date!==dateKey(start)) fail(n,"日本時間の開催日と、発走より前の固定時刻が必要です。");
+  startById.set(r.id,start);
+  if(!Array.isArray(r.ranked)||!r.ranked.length) fail(n,"全頭評価の配列が必要です。");
+  const numbers=new Set();
+  for(const h of r.ranked) {
+   if(!h||!Number.isInteger(h.number)||h.number<1||h.number>30||numbers.has(h.number)||!["name","reason","risk"].every(k=>nonempty(h[k]))) fail(n,"馬番・馬名・理由・懸念を確認してください。");
+   numbers.add(h.number);
+  }
+  let sourceUrl=null;
+  if(r.sourceUrl!==undefined) {try {const u=new URL(r.sourceUrl);if(u.protocol!=="https:"||u.username||u.password)throw new Error();sourceUrl=u.href;} catch {fail(n,"出典URLはHTTPSで指定してください。");}}
+  return {id:r.id,date:r.date,venue:r.venue,category:r.category,raceNumber:r.raceNumber,raceName:r.raceName,start,lock,modelVersion:r.modelVersion,conclusion:r.conclusion,countercase:r.countercase,ranked:r.ranked.map(({number,name,reason,risk})=>({number,name,reason,risk})),sourceUrl};
+ }).sort((a,b)=>b.date.localeCompare(a.date)||a.start-b.start||a.venue.localeCompare(b.venue,"ja")||b.lock-a.lock);
+ const out=new Map();
+ if(value.results!==undefined){
+  if(!Array.isArray(value.results))fail(null,"results は配列で指定してください。");
+  for(const [i,r] of value.results.entries()){
+   const n="結果 "+(i+1), finished=Date.parse(r?.settledAt);
+   if(!r||!startById.has(r.forecastId)||out.has(r.forecastId)||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d{1,3})?)?(?:Z|[+-]\d{2}:\d{2})$/.test(r.settledAt)||!Number.isFinite(finished)||finished<=startById.get(r.forecastId)||!Array.isArray(r.winnerNumbers)||!r.winnerNumbers.length||r.winnerNumbers.some(x=>!Number.isInteger(x)||x<1||x>30)||new Set(r.winnerNumbers).size!==r.winnerNumbers.length)fail(n,"対応する予想ID・発走後の確定時刻・勝ち馬の馬番が必要です。");
+   out.set(r.forecastId,{finished,winnerNumbers:[...r.winnerNumbers]});
+  }
+ }
+ return rows.map(x=>({...x,result:out.get(x.id)}));
+}
+function el(tag,txt,cls){const x=document.createElement(tag);if(txt!==undefined)x.textContent=txt;if(cls)x.className=cls;return x;}
+let forecasts=[], touched=false;
+function install(data) {
+ forecasts=checkForecasts(data);
+ const previous=$("venue").value, venues=[...new Set(forecasts.map(x=>x.venue))].sort((a,b)=>a.localeCompare(b,"ja"));
+ $("venue").replaceChildren(new Option("すべて",""),...venues.map(v=>new Option(v,v)));
+ if(venues.includes(previous))$("venue").value=previous;
+ if(!touched&&forecasts.length)$("date").value=forecasts[0].date;
+ $("count").textContent="固定済み予想 "+forecasts.length+"件";
+ render();
+ renderStats();
+}
+function render() {
+ const d=$("date").value, v=$("venue").value, selected=forecasts.filter(x=>(!d||x.date===d)&&(!v||x.venue===v));
+ const dlabel=d?new Date(d+"T00:00:00+09:00"):null;
+ $("dayLabel").textContent=dlabel?new Intl.DateTimeFormat("ja-JP",{timeZone:"Asia/Tokyo",month:"long",day:"numeric",weekday:"short"}).format(dlabel):"すべての開催日";
+ $("initialSchedule").hidden=!!d&&d!=="2026-12-05";
+ const cards=$("cards");cards.replaceChildren();
+ if(!selected.length){const a=el("div",undefined,"empty");a.append(el("h3",forecasts.length?"絞り込みに一致する予想がありません":"固定済みの予想はまだありません"),el("p",forecasts.length?"開催日や競馬場を変えるか、絞り込みを解除してください。":"発走前に固定した予想JSONを読み込むと、ここに表示されます。"));cards.append(a);return;}
+ for(const x of selected){
+  const a=el("article",undefined,"race"), h=el("h3",x.venue+" "+x.raceNumber+"R　"+x.raceName);
+  a.append(el("span",x.category==="JRA"?"中央":"地方","pill"),h,el("p",x.date+" ／ 発走 "+dateFormatter.format(x.start)+" ／ 固定 "+dateFormatter.format(x.lock),"meta"),el("p","本命　"+x.ranked[0].number+"番 "+x.ranked[0].name,"headline"),el("p","モデル "+x.modelVersion,"meta"),el("p",x.conclusion));
+  const counter=el("p",undefined,"counter");counter.append(el("b","本命への反証"),document.createTextNode(" "+x.countercase));a.append(counter);
+  const details=el("details"),ol=el("ol",undefined,"rank");details.append(el("summary","全頭評価を見る ("+x.ranked.length+"頭)"));
+  for(const y of x.ranked){const li=el("li");li.append(el("b",y.number+"番 "+y.name),el("span",y.reason),el("span","懸念："+y.risk,"meta"));ol.append(li);}
+  details.append(ol);a.append(details);
+  if(x.result){const {winnerNumbers,finished}=x.result;const status=winnerNumbers.includes(x.ranked[0].number)?"本命が1着":"本命は1着ではありません";a.append(el("p","結果照合 ｜ 1着 "+winnerNumbers.map(n=>n+"番").join("・")+" ／ "+status+" ／ 確定 "+dateFormatter.format(finished),"settled small"));}
+  if(x.sourceUrl){const link=el("a","出馬表・出典","small");link.href=x.sourceUrl;link.rel="noopener noreferrer";link.target="_blank";a.append(link);}
+  cards.append(a);
+ }
+}
+const panels=["Predict","Week","Record","Analysis","Model"];
+function show(tab){for(const key of panels){$("view"+key).hidden=key!==tab;$("tab"+key).setAttribute("aria-pressed",String(key===tab));} renderStats();}
+for(const key of panels)$("tab"+key).addEventListener("click",()=>show(key));
+function nudge(days){
+ const stamp=Date.parse(($("date").value||dateKey(Date.now()))+"T12:00:00+09:00");
+ if(!Number.isFinite(stamp))return;
+ touched=true;$("date").value=dateKey(stamp+days*86400000);render();
+}
+$("prevDay").addEventListener("click",()=>nudge(-1));$("nextDay").addEventListener("click",()=>nudge(1));
+function createTable(headers,rows){
+ const box=el("div",undefined,"tableWrap"), t=el("table",undefined,"ledger"), head=el("thead"), hr=el("tr");
+ for(const val of headers){const th=el("th",val);th.scope="col";hr.append(th);}
+ head.append(hr);t.append(head);const body=el("tbody");
+ for(const row of rows){const tr=el("tr");for(const val of row)tr.append(el("td",val));body.append(tr);}
+ t.append(body);box.append(t);return box;
+}
+const localArchive=JSON.parse($("oldArchive").textContent||"[]");
+function archiveView(){
+ const node=$("archivePanel");const total=localArchive.filter(x=>x.winners.length);
+ const wins=total.filter(x=>x.winners.includes(x.horses[0]?.number)).length;
+ node.replaceChildren(el("p","照合済み "+total.length+"件 ／ 本命1着 "+wins+"件 ／ 結果未確認 "+(localArchive.length-total.length)+"件","caption"));
+ for(const e of localArchive){
+  const detail=el("details"),top=e.horses[0];
+  detail.append(el("summary",e.venue+" "+e.raceNumber+"R　"+e.raceName+" ｜ 本命 "+top.number+"番 "+top.name));
+  detail.append(el("p","発走 "+dateFormatter.format(Date.parse(e.startAt))+" ／ 記録上の固定 "+dateFormatter.format(Date.parse(e.lockedAt))+" ／ "+(e.winners.length?"結果1着 "+e.winners.map(n=>n+"番").join("・"):"結果未確認"),"meta"));
+  detail.append(createTable(["予想順","馬番","馬名","脚質"],e.horses.map((h,i)=>[String(i+1),String(h.number),h.name,h.style||"記録なし"])));
+  node.append(detail);
+ }
+}
+function renderStats(){
+ const latest=new Map();
+ for(const f of [...forecasts].sort((a,b)=>b.lock-a.lock)){
+  const k=[f.date,f.category,f.venue,f.raceNumber].join("|");
+  if(!latest.has(k))latest.set(k,f);
+ }
+ const entries=[...latest.values()];
+ const checked=entries.filter(f=>f.result);
+ const win=f=>f.result.winnerNumbers.includes(f.ranked[0].number);
+ const weekly=new Map();
+ for(const f of entries){const d=new Date(f.date+"T12:00:00+09:00");const m=dateKey(+d-((d.getUTCDay()+6)%7)*86400000);const v=weekly.get(m)||[0,0,0];v[0]++;if(f.result){v[1]++;if(win(f))v[2]++;}weekly.set(m,v);}
+ $("weekPanel").replaceChildren(entries.length?createTable(["週の開始","固定済み","結果あり","本命1着"],[...weekly.entries()].sort((a,b)=>b[0].localeCompare(a[0])).map(([week,v])=>[week,...v.map(String)])):el("p","らぼの予想が入ると、週ごとに集計します。"));
+ $("recordPanel").replaceChildren(el("p","らぼ ｜ 照合済み "+checked.length+"件 ／ 本命1着 "+checked.filter(win).length+"件 ／ 結果未登録 "+(entries.length-checked.length)+"件"));
+ if(checked.length)$("recordPanel").append(createTable(["開催日","レース","本命","結果1着","照合"],checked.map(f=>[f.date,f.venue+" "+f.raceNumber+"R",f.ranked[0].number+"番",f.result.winnerNumbers.join("・")+"番",win(f)?"一致":"不一致"])));
+ $("analysisPanel").replaceChildren(el("h3","発走前オッズとの比較"),el("p","未検証。発走60分前の単勝オッズと確定結果の両方が揃うまで、市場との差は集計しません。","caption"));
+ const models=[...new Set(forecasts.map(f=>f.modelVersion))].sort();
+ $("modelPanel").replaceChildren(models.length?createTable(["らぼの方式","予想","結果あり","本命1着"],models.map(model=>{const m=[...new Map(forecasts.filter(f=>f.modelVersion===model).sort((a,b)=>a.lock-b.lock).map(f=>[[f.date,f.category,f.venue,f.raceNumber].join("|"),f])).values()];const hit=m.filter(f=>f.result);return [model,String(m.length),String(hit.length),String(hit.filter(win).length)];})):el("p","らぼの予想が入ると、方式ごとの検証成績を表示します。"));
+}
+archiveView();
+render();
+renderStats();
+function notice(s){$("notice").textContent=s;$("notice").hidden=!s;}
+$("date").addEventListener("change",()=>{touched=true;render();});
+$("venue").addEventListener("change",()=>{touched=true;render();});
+$("reset").addEventListener("click",()=>{touched=true;$("date").value="";$("venue").value="";render();});
+$("importButton").addEventListener("click",()=>$("import").click());
+let importStarted=false;
+$("import").addEventListener("change",async()=>{
+ const f=$("import").files[0];if(!f)return;
+ importStarted=true;
+ try{if(f.size>10*1024*1024)throw new Error("10MB以下のファイルを指定してください。");install(JSON.parse((await f.text()).replace(/^\uFEFF/,"")));notice("手元の予想JSONを読み込みました。外部送信はしていません。");}
+ catch(e){notice("読み込みに失敗しました。 "+e.message);}
+ finally{$("import").value="";}
+});
+if(location.protocol==="https:"||location.protocol==="http:"){
+ $("origin").replaceChildren(el("strong","サイト版"),document.createTextNode(" ／ 発走前に固定した予想だけ表示"));
+ fetch("./forecasts.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}).then(d=>{if(!importStarted)install(d);}).catch(()=>{if(!importStarted)notice("サイトの予想データを取得できませんでした。時間を置いて更新するか、手元の予想JSONを読み込んでください。");});
+}
+</script>
+</body>
+</html>
