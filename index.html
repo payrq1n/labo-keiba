@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="JRAと帯広を除く地方競馬の発走前予想・検証記録。">
 <meta name="color-scheme" content="light dark">
-<meta name="labo-design" content="race-desk-v2">
+<meta name="labo-design" content="race-desk-unslop-v3">
 <title>らぼ｜競馬予想と検証</title>
 <style>
 :root{color-scheme:light;--bg:#f2f0ea;--surface:#faf9f5;--text:#21251f;--muted:#565f55;--soft:#e7e8e0;--line:#d5d9cf;--green:#23533d;--green-ink:#fff;--turf:#cfdfce;--warn:#735020;--radius:4px}
@@ -23,14 +23,14 @@ header{border-top:3px solid #b6cc76;background:#111e18;color:#edf3df;border-bott
 .mast{min-height:68px;gap:8px}.brand{display:flex;align-items:center;gap:12px;font-family:Georgia,serif;font-size:24px;font-weight:700;line-height:1;letter-spacing:.04em;color:#f3f7e7}
 .brand-mark{display:grid;place-items:center;width:35px;height:35px;background:#dbef9b;color:#14231a;border-radius:2px;font:bold 22px/1 Georgia,serif;transform:skew(-7deg)}
 .brand-type small{display:block;font:600 9px/1.3 system-ui,sans-serif;letter-spacing:.18em;color:#bacab0;margin-top:4px}
-.mode{color:#cad4bd;white-space:nowrap;letter-spacing:.15em;font-size:10px}.mode::before{content:"";display:inline-block;width:6px;height:6px;margin-right:6px;background:#dbef9b;vertical-align:2px;transform:rotate(45deg)}
+
 .tabbar{grid-template-columns:repeat(5,minmax(0,115px));gap:1px}.tabbar button{color:#c4cfbc;border-bottom-width:3px;font-size:13px;letter-spacing:.035em}
 .tabbar button:hover{background:#233629;color:#f6f9ef}.tabbar button[aria-pressed=true]{color:#ecf7c9;border-color:#dbef9b;background:#213226}.tabbar button:focus-visible{outline-color:#dbef9b;outline-offset:-4px}
 .band{background:var(--soft)}.statusbar{min-height:34px}.statusbar #count{font-weight:700;white-space:nowrap}
 main{padding-top:22px}.hero{position:relative;isolation:isolate;overflow:hidden;background:#17281e;color:#fbf9e9;padding:clamp(18px,4.5vw,48px);margin-bottom:22px;border-radius:3px;border-left:4px solid #bdcf7f}
-.hero-copy{position:relative;z-index:1;max-width:100%}.hero-kicker{color:#d9eaa8;display:flex;align-items:center;gap:10px;font:700 10px/1.2 ui-monospace,monospace;letter-spacing:.2em;margin:0 0 11px}.hero-kicker::before{content:"";background:#cfdf91;width:21px;height:1px}
-.hero h1{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(47px,9vw,104px);line-height:.9;margin:0 0 16px;font-weight:700;letter-spacing:-.08em}.hero h1 em{font-weight:400;color:#d8eaa5}.hero-sub{color:#f3f0dc;font-size:clamp(13px,2.1vw,20px);letter-spacing:.12em;font-weight:700;margin:0}
-.course{position:absolute;z-index:0;right:-18px;top:-25%;width:65%;height:160%;color:#aabc78;opacity:.74;pointer-events:none}.hero-index{position:absolute;right:17px;bottom:11px;margin:0;color:#c1ceaa;font:600 9px/1 ui-monospace,monospace;letter-spacing:.15em}
+.hero-copy{position:relative;z-index:1;max-width:100%}
+.hero h1{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(47px,9vw,104px);line-height:.9;margin:0 0 16px;font-weight:700;letter-spacing:-.08em}.hero-sub{color:#f3f0dc;font-size:clamp(13px,2.1vw,20px);letter-spacing:.12em;font-weight:700;margin:0}
+.course{position:absolute;z-index:0;right:-18px;top:-25%;width:65%;height:160%;color:#aabc78;opacity:.74;pointer-events:none}
 .section-head{border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:12px}.section-head h2{font-weight:800;letter-spacing:.03em}
 .daynav{margin:0 0 14px;padding:8px;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius)}.daynav strong{font-weight:800;letter-spacing:.01em}
 .daynav button,.filters button,.filters input,.filters select{padding-inline:12px}.schedule{padding:12px 15px;border-left-width:3px}.filters{margin-top:18px}
@@ -38,24 +38,53 @@ main{padding-top:22px}.hero{position:relative;isolation:isolate;overflow:hidden;
 .race .headline{padding:12px 13px;background:var(--soft);margin-bottom:8px;font-size:clamp(17px,3vw,22px);font-weight:800}.pick-label{display:inline-block;vertical-align:2px;margin-right:9px;background:var(--green);color:var(--green-ink);border-radius:2px;padding:3px 6px;font-size:11px;line-height:1.2;letter-spacing:.05em}
 .empty{border-left:3px solid var(--green)}.empty p{color:var(--muted);margin-bottom:0}.empty h3{font-size:17px}.race summary{display:list-item;min-height:44px;padding:10px 4px}
 footer .wrap{display:flex;gap:8px 16px;flex-wrap:wrap} .jump{position:fixed;top:6px;left:10px;z-index:5;transform:translateY(-160%);background:var(--surface);padding:11px}.jump:focus{transform:none}
-@media(max-width:560px){.wrap{width:calc(100% - 24px)}.mast{min-height:57px}.tabbar{grid-template-columns:repeat(5,minmax(0,1fr))}.tabbar button{font-size:12px}.brand{font-size:20px}.brand-mark{width:30px;height:32px}.course{width:87%;right:-24%;opacity:.5}.hero-index{display:none}.hero{margin-bottom:16px}.hero h1{margin-bottom:12px}.statusbar{font-size:10px}.daynav button,.filters button{padding-inline:8px}.daynav strong{font-size:clamp(15px,4.5vw,23px)}.filters input,.filters select{width:100%}.race-heading{grid-template-columns:49px minmax(0,1fr)}.race-number{width:49px}}
+@media(max-width:560px){.wrap{width:calc(100% - 24px)}.mast{min-height:57px}.tabbar{grid-template-columns:repeat(5,minmax(0,1fr))}.tabbar button{font-size:12px}.brand{font-size:20px}.brand-mark{width:30px;height:32px}.course{width:87%;right:-24%;opacity:.5}.hero{margin-bottom:16px}.hero h1{margin-bottom:12px}.statusbar{font-size:10px}.daynav button,.filters button{padding-inline:8px}.daynav strong{font-size:clamp(15px,4.5vw,23px)}.filters input,.filters select{width:100%}.race-heading{grid-template-columns:49px minmax(0,1fr)}.race-number{width:49px}}
+
+/* Unslop polish: quiet newspaper chrome and one course engraving. */
+:root{--bg:#f4f3ed;--surface:#fdfcf7;--soft:#eeeee6;--line:#d4d7ce;--muted:#4d5b51;--radius:4px}
+@media(prefers-color-scheme:dark){:root{--bg:#141917;--surface:#1c221e;--soft:#272e28;--line:#3e4c43;--muted:#b9c5b8}}
+body{font-variant-numeric:tabular-nums}
+header{border-top:0}.mast{min-height:56px}.brand{gap:8px;font-weight:600;letter-spacing:0}
+.brand-mark{width:32px;height:32px;font-weight:600;transform:none;background:#dce7c3}
+.brand-type small{font-weight:500;letter-spacing:.06em}
+.tabbar button[aria-pressed=true]{font-weight:600;border-color:#c4d4a4;background:#1b2b21}
+.statusbar #count,.statusbar strong{font-weight:500}.band{background:var(--bg)}
+main{padding-top:16px;scroll-margin-top:112px}
+.hero{padding:24px;margin-bottom:20px;border-left:0;background:#17281e;color:#fbf9e9}
+.hero h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",Georgia,serif;font-size:clamp(27px,5vw,53px);line-height:1.14;letter-spacing:0;font-weight:600;margin:0 0 8px}
+.hero-sub{font-size:clamp(12px,1.7vw,16px);font-weight:500;letter-spacing:.03em;color:#dae5d0}
+.course{right:-16px;top:-34%;width:48%;height:168%;opacity:.35}
+.section-head h2,.daynav strong,.race .headline{font-weight:600}
+.section-head{margin-bottom:12px}.schedule{padding:12px 16px}.filters{margin-top:16px}
+.filters .import-btn{background:var(--surface);border-color:var(--line);color:var(--text);font-weight:500}
+.filters .import-btn:hover{background:var(--soft);filter:none}
+.race,.empty,.research,.analysisBox{padding:20px}.race{border-top:1px solid var(--line)}
+.race-heading{grid-template-columns:48px minmax(0,1fr);gap:12px}.race-number{width:48px;min-height:44px;border-left:0;color:var(--text);background:var(--soft);border-radius:4px;font-weight:600}
+.race h3{margin-top:4px}.race .headline{margin:8px 0;padding:8px 12px}
+.pick-label{vertical-align:2px;margin-right:8px;padding:2px 6px;font-weight:600}
+@media(max-width:560px){
+ .mast{min-height:52px}.hero{padding:16px;margin-bottom:16px}
+ .hero h1{font-size:clamp(24px,7vw,30px);margin-bottom:4px}.hero-sub{font-size:12px}
+ .course{right:-20%;width:68%;opacity:.22}
+ .race,.empty,.research,.analysisBox{padding:16px}
+}
 </style>
 </head>
 <body>
 <a class="jump" href="#main">本文へ移動</a>
-<header><div class="wrap"><div class="mast"><div class="brand" aria-label="らぼ競馬"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-type" aria-hidden="true">LABO KEIBA<small>らぼ競馬</small></span></div><span class="mode">公開版</span></div>
+<header><div class="wrap"><div class="mast"><div class="brand" aria-label="らぼ競馬"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-type" aria-hidden="true">Labo Keiba<small>らぼ競馬</small></span></div></div>
 <nav class="tabbar" aria-label="表示切り替え"><button id="tabPredict" aria-pressed="true">予想</button><button id="tabWeek" aria-pressed="false">週間</button><button id="tabRecord" aria-pressed="false">成績</button><button id="tabAnalysis" aria-pressed="false">分析</button><button id="tabModel" aria-pressed="false">モデル</button></nav></div></header>
-<div class="band"><div class="wrap statusbar"><span id="origin"><strong>手元で確認する版</strong> ／ ファイルで開くと外部通信は行いません</span><span id="count">固定済み予想 0件</span></div></div>
+<div class="band"><div class="wrap statusbar"><span id="origin"><strong>手元表示</strong> ／ ファイルで開くと外部通信は行いません</span><span id="count">固定済み予想 0件</span></div></div>
 <main id="main" tabindex="-1" class="wrap">
 <div class="hero">
 <svg class="course" width="620" height="330" viewBox="0 0 620 330" fill="none" aria-hidden="true" focusable="false">
-<defs><pattern id="courseGrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#b4c391" stroke-opacity=".13"/></pattern><linearGradient id="courseFade"><stop stop-color="#b2c480" stop-opacity=".05"/><stop offset=".65" stop-color="#c9de8b" stop-opacity=".92"/></linearGradient></defs>
-<path fill="url(#courseGrid)" d="M0 18h620v292H0z"/><g transform="rotate(-14 307 165)" stroke="url(#courseFade)"><rect x="20" y="57" width="563" height="214" rx="107" stroke-width="1.5"/><rect x="33" y="70" width="537" height="188" rx="94"/><rect x="46" y="83" width="511" height="162" rx="81"/><rect x="59" y="96" width="485" height="136" rx="68"/><rect x="72" y="109" width="459" height="110" rx="55" stroke-dasharray="3 5"/><path d="M173 150h227v27H173z M145 164h-31m345 0h34" stroke-dasharray="4 5"/><path d="M407 220v52m-4-52v52m8-52v52" stroke="#d5e899" stroke-opacity=".8"/><path d="m484 231 9-7-11-2m-29-119-9-6 11-3" stroke="#d5e899" stroke-opacity=".8"/></g>
+
+<g transform="rotate(-14 307 165)" stroke="currentColor"><rect x="20" y="57" width="563" height="214" rx="107" stroke-width="1.5"/><rect x="33" y="70" width="537" height="188" rx="94"/><rect x="46" y="83" width="511" height="162" rx="81"/><rect x="59" y="96" width="485" height="136" rx="68"/><rect x="72" y="109" width="459" height="110" rx="55" stroke-dasharray="3 5"/><path d="M173 150h227v27H173z M145 164h-31m345 0h34" stroke-dasharray="4 5"/><path d="M407 220v52m-4-52v52m8-52v52" stroke="#d5e899" stroke-opacity=".8"/><path d="m484 231 9-7-11-2m-29-119-9-6 11-3" stroke="#d5e899" stroke-opacity=".8"/></g>
 </svg>
-<div class="hero-copy"><p class="hero-kicker">LABO KEIBA / RACE DESK</p><h1>Race <em>Form</em></h1><p class="hero-sub">発走前の予想と、その検証。</p></div><p class="hero-index" aria-hidden="true">JRA / NAR　·　JST</p>
+<div class="hero-copy"><h1>らぼのレース予想</h1><p class="hero-sub">中央・地方の発走前予想と結果照合</p></div>
 </div>
 <section id="viewPredict" aria-labelledby="forecast-title">
-<div class="section-head"><h2 id="forecast-title">発走前の予想</h2><span class="pill">時刻は日本時間</span></div>
+<div class="section-head"><h2 id="forecast-title">開催別の予想</h2><span class="pill">時刻は日本時間</span></div>
 <div class="daynav"><button id="prevDay" aria-label="前日へ">‹ 前日</button><strong id="dayLabel">12月5日（土）</strong><button id="nextDay" aria-label="翌日へ">翌日 ›</button></div>
 <aside class="schedule" id="initialSchedule"><strong>12/5の開催</strong><div class="venue-list"><span class="kind">中央</span><b>中山</b><b>阪神</b><b>中京</b><span class="kind">地方</span><b>高知</b><b>佐賀</b></div><span class="small">帯広は対象外</span><br><a href="https://www.jra.go.jp/keiba/calendar2026/2026/12/1205.html">中央の開催番組</a><a href="https://www.keiba.go.jp/KeibaWeb/MonthlyConveneInfo/MonthlyConveneInfoTop?k_month=12&amp;k_year=2026">地方の開催日程</a></aside>
 <div class="filters" role="group" aria-label="予想の絞り込み">
@@ -65,7 +94,7 @@ footer .wrap{display:flex;gap:8px 16px;flex-wrap:wrap} .jump{position:fixed;top:
 <button type="button" class="import-btn" id="importButton">予想JSONを読み込む</button>
 <input class="sr" type="file" id="import" accept=".json,application/json" tabindex="-1">
 </div>
-<p class="source-note">検証前の勝率は表示しません。</p>
+<p class="source-note">検証前の勝率は非表示</p>
 <p id="notice" role="status" hidden></p>
 <div class="cards" id="cards" aria-live="polite"><div class="empty"><h3>固定済みの予想はまだありません</h3><p>結果を見たあとで発走前の予想を作ることはありません。</p></div></div>
 </section>
@@ -222,7 +251,7 @@ $("import").addEventListener("change",async()=>{
  finally{$("import").value="";}
 });
 if(location.protocol==="https:"||location.protocol==="http:"){
- $("origin").replaceChildren(el("strong","サイト版"),document.createTextNode(" ／ 発走前に固定した予想だけ表示"));
+ $("origin").replaceChildren(el("strong","発走前に固定した予想を掲載"));
  fetch("./forecasts.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}).then(d=>{if(!importStarted)install(d);}).catch(()=>{if(!importStarted)notice("サイトの予想データを取得できませんでした。時間を置いて更新するか、手元の予想JSONを読み込んでください。");});
 }
 </script>
