@@ -6775,6 +6775,476 @@
           "place": 9
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-05-JRA-chukyo-12-labo-relative-v1",
+      "settledAt": "2026-12-05T07:41:22+00:00",
+      "winnerNumbers": [
+        11
+      ],
+      "sourceUrl": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0107202604011220261205/0A",
+      "finishOrder": [
+        {
+          "number": 11,
+          "place": 1
+        },
+        {
+          "number": 1,
+          "place": 2
+        },
+        {
+          "number": 14,
+          "place": 3
+        },
+        {
+          "number": 4,
+          "place": 4
+        },
+        {
+          "number": 10,
+          "place": 5
+        },
+        {
+          "number": 17,
+          "place": 6
+        },
+        {
+          "number": 16,
+          "place": 7
+        },
+        {
+          "number": 13,
+          "place": 8
+        },
+        {
+          "number": 6,
+          "place": 9
+        },
+        {
+          "number": 15,
+          "place": 10
+        },
+        {
+          "number": 18,
+          "place": 11
+        },
+        {
+          "number": 8,
+          "place": 12
+        },
+        {
+          "number": 3,
+          "place": 13
+        },
+        {
+          "number": 9,
+          "place": 14
+        },
+        {
+          "number": 2,
+          "place": 15
+        },
+        {
+          "number": 12,
+          "place": 16
+        },
+        {
+          "number": 7,
+          "place": 17
+        },
+        {
+          "number": 5,
+          "place": 18
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-05-JRA-hanshin-11-labo-relative-v1",
+      "settledAt": "2026-12-05T07:41:22+00:00",
+      "winnerNumbers": [
+        5
+      ],
+      "sourceUrl": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0109202605011120261205/1A",
+      "finishOrder": [
+        {
+          "number": 5,
+          "place": 1
+        },
+        {
+          "number": 1,
+          "place": 2
+        },
+        {
+          "number": 10,
+          "place": 3
+        },
+        {
+          "number": 7,
+          "place": 4
+        },
+        {
+          "number": 3,
+          "place": 5
+        },
+        {
+          "number": 14,
+          "place": 6
+        },
+        {
+          "number": 15,
+          "place": 7
+        },
+        {
+          "number": 11,
+          "place": 8
+        },
+        {
+          "number": 2,
+          "place": 9
+        },
+        {
+          "number": 9,
+          "place": 10
+        },
+        {
+          "number": 17,
+          "place": 11
+        },
+        {
+          "number": 6,
+          "place": 12
+        },
+        {
+          "number": 13,
+          "place": 13
+        },
+        {
+          "number": 18,
+          "place": 14
+        },
+        {
+          "number": 4,
+          "place": 15
+        },
+        {
+          "number": 8,
+          "place": 16
+        },
+        {
+          "number": 12,
+          "place": 17
+        },
+        {
+          "number": 16,
+          "place": 18
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-05-JRA-hanshin-12-labo-relative-v1",
+      "settledAt": "2026-12-05T07:41:26+00:00",
+      "winnerNumbers": [
+        6
+      ],
+      "sourceUrl": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0109202605011220261205/CF",
+      "finishOrder": [
+        {
+          "number": 6,
+          "place": 1
+        },
+        {
+          "number": 5,
+          "place": 2
+        },
+        {
+          "number": 12,
+          "place": 3
+        },
+        {
+          "number": 8,
+          "place": 4
+        },
+        {
+          "number": 9,
+          "place": 5
+        },
+        {
+          "number": 3,
+          "place": 6
+        },
+        {
+          "number": 1,
+          "place": 7
+        },
+        {
+          "number": 2,
+          "place": 8
+        },
+        {
+          "number": 7,
+          "place": 9
+        },
+        {
+          "number": 10,
+          "place": 10
+        },
+        {
+          "number": 4,
+          "place": 11
+        },
+        {
+          "number": 13,
+          "place": 12
+        },
+        {
+          "number": 14,
+          "place": 13
+        },
+        {
+          "number": 11,
+          "place": 14
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-05-JRA-nakayama-11-labo-relative-v1",
+      "settledAt": "2026-12-05T07:41:23+00:00",
+      "winnerNumbers": [
+        9
+      ],
+      "sourceUrl": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605011120261205/3C",
+      "finishOrder": [
+        {
+          "number": 9,
+          "place": 1
+        },
+        {
+          "number": 8,
+          "place": 2
+        },
+        {
+          "number": 12,
+          "place": 3
+        },
+        {
+          "number": 13,
+          "place": 4
+        },
+        {
+          "number": 11,
+          "place": 5
+        },
+        {
+          "number": 2,
+          "place": 6
+        },
+        {
+          "number": 1,
+          "place": 7
+        },
+        {
+          "number": 14,
+          "place": 8
+        },
+        {
+          "number": 4,
+          "place": 9
+        },
+        {
+          "number": 7,
+          "place": 10
+        },
+        {
+          "number": 6,
+          "place": 11
+        },
+        {
+          "number": 3,
+          "place": 12
+        },
+        {
+          "number": 10,
+          "place": 13
+        },
+        {
+          "number": 15,
+          "place": 14
+        },
+        {
+          "number": 5,
+          "place": 15
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-05-JRA-nakayama-12-labo-relative-v1",
+      "settledAt": "2026-12-05T07:41:26+00:00",
+      "winnerNumbers": [
+        1
+      ],
+      "sourceUrl": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605011220261205/F1",
+      "finishOrder": [
+        {
+          "number": 1,
+          "place": 1
+        },
+        {
+          "number": 2,
+          "place": 2
+        },
+        {
+          "number": 4,
+          "place": 3
+        },
+        {
+          "number": 3,
+          "place": 4
+        },
+        {
+          "number": 15,
+          "place": 5
+        },
+        {
+          "number": 13,
+          "place": 6
+        },
+        {
+          "number": 11,
+          "place": 7
+        },
+        {
+          "number": 7,
+          "place": 8
+        },
+        {
+          "number": 8,
+          "place": 9
+        },
+        {
+          "number": 6,
+          "place": 10
+        },
+        {
+          "number": 12,
+          "place": 11
+        },
+        {
+          "number": 14,
+          "place": 12
+        },
+        {
+          "number": 10,
+          "place": 13
+        },
+        {
+          "number": 16,
+          "place": 14
+        },
+        {
+          "number": 5,
+          "place": 15
+        },
+        {
+          "number": 9,
+          "place": 16
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-05-NAR-kochi-02-labo-relative-v1",
+      "settledAt": "2026-12-05T07:41:54.192Z",
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=31&k_raceDate=2026/12/05&k_raceNo=2",
+      "winnerNumbers": [
+        3
+      ],
+      "finishOrder": [
+        {
+          "number": 3,
+          "place": 1
+        },
+        {
+          "number": 5,
+          "place": 2
+        },
+        {
+          "number": 2,
+          "place": 3
+        },
+        {
+          "number": 8,
+          "place": 4
+        },
+        {
+          "number": 7,
+          "place": 5
+        },
+        {
+          "number": 4,
+          "place": 6
+        },
+        {
+          "number": 10,
+          "place": 7
+        },
+        {
+          "number": 11,
+          "place": 8
+        },
+        {
+          "number": 1,
+          "place": 9
+        },
+        {
+          "number": 6,
+          "place": 10
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-05-NAR-kochi-03-labo-relative-v1",
+      "settledAt": "2026-12-05T07:41:54.192Z",
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=31&k_raceDate=2026/12/05&k_raceNo=3",
+      "winnerNumbers": [
+        9
+      ],
+      "finishOrder": [
+        {
+          "number": 9,
+          "place": 1
+        },
+        {
+          "number": 7,
+          "place": 2
+        },
+        {
+          "number": 3,
+          "place": 3
+        },
+        {
+          "number": 6,
+          "place": 4
+        },
+        {
+          "number": 2,
+          "place": 5
+        },
+        {
+          "number": 4,
+          "place": 6
+        },
+        {
+          "number": 5,
+          "place": 7
+        },
+        {
+          "number": 8,
+          "place": 8
+        },
+        {
+          "number": 1,
+          "place": 9
+        }
+      ]
     }
   ],
   "marketPopularity": [
@@ -9241,16 +9711,16 @@
     },
     {
       "forecastId": "2026-12-05-NAR-kochi-06-labo-relative-v1",
-      "observedAt": "2026-12-05T05:30:12+00:00",
-      "retrievedAt": "2026-12-05T05:31:58+00:00",
+      "observedAt": "2026-12-05T07:40:12+00:00",
+      "retrievedAt": "2026-12-05T07:41:42+00:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 8
+          "popularity": 5
         },
         {
           "number": 2,
-          "popularity": 4
+          "popularity": 8
         },
         {
           "number": 3,
@@ -9258,39 +9728,39 @@
         },
         {
           "number": 4,
-          "popularity": 6
+          "popularity": 7
         },
         {
           "number": 5,
-          "popularity": 10
-        },
-        {
-          "number": 6,
-          "popularity": 5
-        },
-        {
-          "number": 7,
           "popularity": 11
         },
         {
-          "number": 8,
-          "popularity": 8
-        },
-        {
-          "number": 9,
-          "popularity": 2
-        },
-        {
-          "number": 10,
-          "popularity": 3
-        },
-        {
-          "number": 11,
+          "number": 6,
           "popularity": 6
         },
         {
-          "number": 12,
+          "number": 7,
+          "popularity": 9
+        },
+        {
+          "number": 8,
+          "popularity": 9
+        },
+        {
+          "number": 9,
           "popularity": 1
+        },
+        {
+          "number": 10,
+          "popularity": 4
+        },
+        {
+          "number": 11,
+          "popularity": 2
+        },
+        {
+          "number": 12,
+          "popularity": 3
         }
       ]
     },
@@ -9706,6 +10176,175 @@
         {
           "number": 12,
           "popularity": 2
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-05-NAR-saga-07-labo-relative-v1",
+      "observedAt": "2026-12-05T07:40:12+00:00",
+      "retrievedAt": "2026-12-05T07:41:42+00:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 12
+        },
+        {
+          "number": 2,
+          "popularity": 10
+        },
+        {
+          "number": 3,
+          "popularity": 7
+        },
+        {
+          "number": 4,
+          "popularity": 3
+        },
+        {
+          "number": 5,
+          "popularity": 7
+        },
+        {
+          "number": 6,
+          "popularity": 4
+        },
+        {
+          "number": 7,
+          "popularity": 9
+        },
+        {
+          "number": 8,
+          "popularity": 11
+        },
+        {
+          "number": 9,
+          "popularity": 2
+        },
+        {
+          "number": 10,
+          "popularity": 5
+        },
+        {
+          "number": 11,
+          "popularity": 1
+        },
+        {
+          "number": 12,
+          "popularity": 6
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-05-NAR-kochi-08-labo-relative-v1",
+      "observedAt": "2026-12-05T07:40:12+00:00",
+      "retrievedAt": "2026-12-05T07:41:42+00:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 11
+        },
+        {
+          "number": 2,
+          "popularity": 6
+        },
+        {
+          "number": 3,
+          "popularity": 2
+        },
+        {
+          "number": 4,
+          "popularity": 10
+        },
+        {
+          "number": 5,
+          "popularity": 3
+        },
+        {
+          "number": 6,
+          "popularity": 9
+        },
+        {
+          "number": 7,
+          "popularity": 4
+        },
+        {
+          "number": 8,
+          "popularity": 1
+        },
+        {
+          "number": 9,
+          "popularity": 7
+        },
+        {
+          "number": 10,
+          "popularity": 5
+        },
+        {
+          "number": 11,
+          "popularity": 8
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-05-NAR-saga-12-labo-relative-v1",
+      "observedAt": "2026-12-05T07:40:12+00:00",
+      "retrievedAt": "2026-12-05T07:41:42+00:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 13
+        },
+        {
+          "number": 2,
+          "popularity": 4
+        },
+        {
+          "number": 3,
+          "popularity": 10
+        },
+        {
+          "number": 4,
+          "popularity": 5
+        },
+        {
+          "number": 5,
+          "popularity": 3
+        },
+        {
+          "number": 6,
+          "popularity": 8
+        },
+        {
+          "number": 7,
+          "popularity": 13
+        },
+        {
+          "number": 8,
+          "popularity": 2
+        },
+        {
+          "number": 9,
+          "popularity": 1
+        },
+        {
+          "number": 10,
+          "popularity": 9
+        },
+        {
+          "number": 11,
+          "popularity": 12
+        },
+        {
+          "number": 12,
+          "popularity": 10
+        },
+        {
+          "number": 13,
+          "popularity": 5
+        },
+        {
+          "number": 14,
+          "popularity": 7
         }
       ]
     }
