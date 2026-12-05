@@ -2460,6 +2460,64 @@
           "place": 16
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-05-JRA-chukyo-04-labo-relative-v1",
+      "settledAt": "2026-12-05T02:23:19+00:00",
+      "winnerNumbers": [
+        1
+      ],
+      "sourceUrl": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0107202604010420261205/22",
+      "finishOrder": [
+        {
+          "number": 1,
+          "place": 1
+        },
+        {
+          "number": 10,
+          "place": 2
+        },
+        {
+          "number": 11,
+          "place": 3
+        },
+        {
+          "number": 9,
+          "place": 4
+        },
+        {
+          "number": 5,
+          "place": 5
+        },
+        {
+          "number": 6,
+          "place": 6
+        },
+        {
+          "number": 4,
+          "place": 7
+        },
+        {
+          "number": 12,
+          "place": 8
+        },
+        {
+          "number": 7,
+          "place": 9
+        },
+        {
+          "number": 8,
+          "place": 10
+        },
+        {
+          "number": 2,
+          "place": 11
+        },
+        {
+          "number": 3,
+          "place": 12
+        }
+      ]
     }
   ],
   "marketPopularity": [
@@ -3227,69 +3285,6 @@
       ]
     },
     {
-      "forecastId": "2026-12-05-JRA-chukyo-06-labo-relative-v1",
-      "observedAt": "2026-12-05T11:08:00+09:00",
-      "retrievedAt": "2026-12-05T02:11:11+00:00",
-      "ranks": [
-        {
-          "number": 1,
-          "popularity": 12
-        },
-        {
-          "number": 2,
-          "popularity": 1
-        },
-        {
-          "number": 3,
-          "popularity": 7
-        },
-        {
-          "number": 4,
-          "popularity": 10
-        },
-        {
-          "number": 5,
-          "popularity": 5
-        },
-        {
-          "number": 6,
-          "popularity": 11
-        },
-        {
-          "number": 7,
-          "popularity": 13
-        },
-        {
-          "number": 8,
-          "popularity": 8
-        },
-        {
-          "number": 9,
-          "popularity": 6
-        },
-        {
-          "number": 10,
-          "popularity": 2
-        },
-        {
-          "number": 11,
-          "popularity": 9
-        },
-        {
-          "number": 12,
-          "popularity": 14
-        },
-        {
-          "number": 13,
-          "popularity": 4
-        },
-        {
-          "number": 14,
-          "popularity": 2
-        }
-      ]
-    },
-    {
       "forecastId": "2026-12-05-JRA-chukyo-07-labo-relative-v1",
       "observedAt": "2026-12-05T11:09:00+09:00",
       "retrievedAt": "2026-12-05T02:12:09+00:00",
@@ -3593,6 +3588,69 @@
         {
           "number": 8,
           "popularity": 2
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-05-JRA-chukyo-06-labo-relative-v1",
+      "observedAt": "2026-12-05T11:20:00+09:00",
+      "retrievedAt": "2026-12-05T11:23:03+09:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 12
+        },
+        {
+          "number": 2,
+          "popularity": 1
+        },
+        {
+          "number": 3,
+          "popularity": 7
+        },
+        {
+          "number": 4,
+          "popularity": 10
+        },
+        {
+          "number": 5,
+          "popularity": 5
+        },
+        {
+          "number": 6,
+          "popularity": 10
+        },
+        {
+          "number": 7,
+          "popularity": 13
+        },
+        {
+          "number": 8,
+          "popularity": 8
+        },
+        {
+          "number": 9,
+          "popularity": 6
+        },
+        {
+          "number": 10,
+          "popularity": 2
+        },
+        {
+          "number": 11,
+          "popularity": 9
+        },
+        {
+          "number": 12,
+          "popularity": 14
+        },
+        {
+          "number": 13,
+          "popularity": 4
+        },
+        {
+          "number": 14,
+          "popularity": 3
         }
       ]
     }
