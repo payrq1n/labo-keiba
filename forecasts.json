@@ -1218,7 +1218,56 @@
       "lockedAt": "2026-12-05T10:25:02+09:00"
     }
   ],
-  "results": [],
+  "results": [
+    {
+      "forecastId": "2026-12-05-JRA-chukyo-01-labo-relative-v1",
+      "settledAt": "2026-12-05T01:46:54+00:00",
+      "winnerNumbers": [
+        6
+      ],
+      "sourceUrl": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0107202604010120261205/03"
+    },
+    {
+      "forecastId": "2026-12-05-JRA-chukyo-02-labo-relative-v1",
+      "settledAt": "2026-12-05T01:46:59+00:00",
+      "winnerNumbers": [
+        2
+      ],
+      "sourceUrl": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0107202604010220261205/B8"
+    },
+    {
+      "forecastId": "2026-12-05-JRA-hanshin-01-labo-relative-v1",
+      "settledAt": "2026-12-05T01:46:54+00:00",
+      "winnerNumbers": [
+        4
+      ],
+      "sourceUrl": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0109202605010120261205/C8"
+    },
+    {
+      "forecastId": "2026-12-05-JRA-hanshin-02-labo-relative-v1",
+      "settledAt": "2026-12-05T01:46:59+00:00",
+      "winnerNumbers": [
+        2
+      ],
+      "sourceUrl": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0109202605010220261205/7D"
+    },
+    {
+      "forecastId": "2026-12-05-JRA-nakayama-01-labo-relative-v1",
+      "settledAt": "2026-12-05T01:46:54+00:00",
+      "winnerNumbers": [
+        7
+      ],
+      "sourceUrl": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605010120261205/EA"
+    },
+    {
+      "forecastId": "2026-12-05-JRA-nakayama-02-labo-relative-v1",
+      "settledAt": "2026-12-05T01:46:59+00:00",
+      "winnerNumbers": [
+        2
+      ],
+      "sourceUrl": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605010220261205/9F"
+    }
+  ],
   "marketPopularity": [
     {
       "forecastId": "2026-12-05-JRA-chukyo-01-labo-relative-v1",
