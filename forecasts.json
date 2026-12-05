@@ -7245,6 +7245,110 @@
           "place": 9
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-05-NAR-saga-03-labo-relative-v1",
+      "settledAt": "2026-12-05T07:42:23.205Z",
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F05&k_raceNo=3&k_babaCode=32",
+      "winnerNumbers": [
+        5
+      ],
+      "finishOrder": [
+        {
+          "number": 5,
+          "place": 1
+        },
+        {
+          "number": 8,
+          "place": 2
+        },
+        {
+          "number": 7,
+          "place": 3
+        },
+        {
+          "number": 3,
+          "place": 4
+        },
+        {
+          "number": 9,
+          "place": 5
+        },
+        {
+          "number": 1,
+          "place": 6
+        },
+        {
+          "number": 6,
+          "place": 7
+        },
+        {
+          "number": 4,
+          "place": 8
+        },
+        {
+          "number": 2,
+          "place": 9
+        },
+        {
+          "number": 10,
+          "place": 10
+        },
+        {
+          "number": 11,
+          "place": 11
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-05-NAR-saga-04-labo-relative-v1",
+      "settledAt": "2026-12-05T07:42:23.205Z",
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F05&k_raceNo=4&k_babaCode=32",
+      "winnerNumbers": [
+        9
+      ],
+      "finishOrder": [
+        {
+          "number": 9,
+          "place": 1
+        },
+        {
+          "number": 10,
+          "place": 2
+        },
+        {
+          "number": 3,
+          "place": 3
+        },
+        {
+          "number": 8,
+          "place": 4
+        },
+        {
+          "number": 5,
+          "place": 5
+        },
+        {
+          "number": 1,
+          "place": 6
+        },
+        {
+          "number": 6,
+          "place": 7
+        },
+        {
+          "number": 2,
+          "place": 8
+        },
+        {
+          "number": 7,
+          "place": 9
+        },
+        {
+          "number": 4,
+          "place": 10
+        }
+      ]
     }
   ],
   "marketPopularity": [
