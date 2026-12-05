@@ -311,7 +311,7 @@ function resultDetails(f,withTitle){
    const region=el("div"), draw=byFinish=>{
      const rank=h=>forecastRanks.get(h.number), finish=h=>r.finish.get(h.number), numeric=h=>typeof finish(h)==="number"?finish(h):99;
      const rows=[...f.ranked];if(byFinish)rows.sort((a,b)=>numeric(a)-numeric(b)||rank(a)-rank(b));
-     const table=createTable(["予想順位","馬番・馬名","確定着順"],rows.map(h=>[(rank(h)===1?"1位 本命":rank(h)+"位"),horseLabel(h),placeLabel(finish(h))]));
+     const table=createTable(["予想順","馬番・馬名","確定着順"],rows.map(h=>[rank(h)+"位",horseLabel(h),placeLabel(finish(h))]));
      const ledger=table.querySelector("table");
      ledger.classList.add("result-ledger");ledger.setAttribute("aria-label",f.venue+" "+f.raceNumber+"Rの予想順位と確定着順");
      const trs=[...ledger.querySelectorAll("tbody tr")];
