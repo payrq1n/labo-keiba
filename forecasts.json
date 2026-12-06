@@ -18773,6 +18773,57 @@
           "popularity": 8
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-06-NAR-saga-02-labo-relative-v1",
+      "observedAt": "2026-12-06T05:42:07+00:00",
+      "retrievedAt": "2026-12-06T05:42:09+00:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 6
+        },
+        {
+          "number": 2,
+          "popularity": 9
+        },
+        {
+          "number": 3,
+          "popularity": 11
+        },
+        {
+          "number": 4,
+          "popularity": 4
+        },
+        {
+          "number": 5,
+          "popularity": 8
+        },
+        {
+          "number": 6,
+          "popularity": 6
+        },
+        {
+          "number": 7,
+          "popularity": 2
+        },
+        {
+          "number": 8,
+          "popularity": 3
+        },
+        {
+          "number": 9,
+          "popularity": 5
+        },
+        {
+          "number": 10,
+          "popularity": 1
+        },
+        {
+          "number": 11,
+          "popularity": 10
+        }
+      ]
     }
   ]
 }
