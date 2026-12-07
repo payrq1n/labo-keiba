@@ -20111,6 +20111,72 @@
           "status": "除外"
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-07-NAR-funabashi-11-labo-relative-v2",
+      "settledAt": "2026-12-07T11:35:00+00:00",
+      "winnerNumbers": [
+        14
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F07&k_raceNo=11&k_babaCode=19",
+      "finishOrder": [
+        {
+          "number": 14,
+          "place": 1
+        },
+        {
+          "number": 10,
+          "place": 2
+        },
+        {
+          "number": 7,
+          "place": 3
+        },
+        {
+          "number": 9,
+          "place": 4
+        },
+        {
+          "number": 11,
+          "place": 5
+        },
+        {
+          "number": 2,
+          "place": 6
+        },
+        {
+          "number": 13,
+          "place": 7
+        },
+        {
+          "number": 8,
+          "place": 8
+        },
+        {
+          "number": 5,
+          "place": 9
+        },
+        {
+          "number": 1,
+          "place": 10
+        },
+        {
+          "number": 4,
+          "place": 11
+        },
+        {
+          "number": 3,
+          "place": 12
+        },
+        {
+          "number": 6,
+          "place": 13
+        },
+        {
+          "number": 12,
+          "place": 14
+        }
+      ]
     }
   ],
   "marketPopularity": [
