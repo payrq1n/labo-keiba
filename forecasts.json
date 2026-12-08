@@ -22813,6 +22813,57 @@
           "place": 14
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-08-NAR-mizusawa-01-labo-relative-v2",
+      "settledAt": "2026-12-08T01:57:12+00:00",
+      "winnerNumbers": [
+        2
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F08&k_raceNo=1&k_babaCode=11",
+      "finishOrder": [
+        {
+          "number": 2,
+          "place": 1
+        },
+        {
+          "number": 5,
+          "place": 2
+        },
+        {
+          "number": 7,
+          "place": 3
+        },
+        {
+          "number": 8,
+          "place": 4
+        },
+        {
+          "number": 4,
+          "place": 5
+        },
+        {
+          "number": 6,
+          "place": 6
+        },
+        {
+          "number": 9,
+          "place": 7
+        },
+        {
+          "number": 3,
+          "place": 8
+        },
+        {
+          "number": 10,
+          "place": 9
+        },
+        {
+          "number": 1,
+          "place": null,
+          "status": "取消"
+        }
+      ]
     }
   ],
   "marketPopularity": [
