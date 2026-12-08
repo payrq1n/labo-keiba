@@ -32114,8 +32114,8 @@
     },
     {
       "forecastId": "2026-12-08-NAR-nagoya-11-labo-relative-v2",
-      "observedAt": "2026-12-08T08:48:17+00:00",
-      "retrievedAt": "2026-12-08T08:49:14+00:00",
+      "observedAt": "2026-12-08T09:48:18+00:00",
+      "retrievedAt": "2026-12-08T09:48:26+00:00",
       "ranks": [
         {
           "number": 1,
@@ -32123,7 +32123,7 @@
         },
         {
           "number": 2,
-          "popularity": 6
+          "popularity": 5
         },
         {
           "number": 3,
@@ -32147,7 +32147,7 @@
         },
         {
           "number": 8,
-          "popularity": 5
+          "popularity": 7
         },
         {
           "number": 9,
