@@ -46970,8 +46970,8 @@
     },
     {
       "forecastId": "2026-12-10-NAR-funabashi-07-labo-relative-v2",
-      "observedAt": "2026-12-10T05:36:10+00:00",
-      "retrievedAt": "2026-12-10T05:38:04+00:00",
+      "observedAt": "2026-12-10T07:42:11+00:00",
+      "retrievedAt": "2026-12-10T07:42:14+00:00",
       "ranks": [
         {
           "number": 1,
@@ -46979,15 +46979,15 @@
         },
         {
           "number": 2,
-          "popularity": 3
+          "popularity": 4
         },
         {
           "number": 3,
-          "popularity": 5
+          "popularity": 4
         },
         {
           "number": 4,
-          "popularity": 7
+          "popularity": 11
         },
         {
           "number": 5,
@@ -46999,11 +46999,11 @@
         },
         {
           "number": 7,
-          "popularity": 11
+          "popularity": 7
         },
         {
           "number": 8,
-          "popularity": 9
+          "popularity": 10
         },
         {
           "number": 9,
@@ -47011,7 +47011,7 @@
         },
         {
           "number": 10,
-          "popularity": 10
+          "popularity": 9
         },
         {
           "number": 11,
@@ -47027,7 +47027,7 @@
         },
         {
           "number": 14,
-          "popularity": 4
+          "popularity": 3
         }
       ]
     },
