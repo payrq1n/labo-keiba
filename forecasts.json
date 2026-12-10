@@ -34276,6 +34276,111 @@
           "place": 12
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-10-NAR-sonoda-07-labo-relative-v2",
+      "settledAt": "2026-12-10T05:25:14+00:00",
+      "winnerNumbers": [
+        2
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F10&k_raceNo=7&k_babaCode=27",
+      "finishOrder": [
+        {
+          "number": 2,
+          "place": 1
+        },
+        {
+          "number": 10,
+          "place": 2
+        },
+        {
+          "number": 4,
+          "place": 3
+        },
+        {
+          "number": 9,
+          "place": 4
+        },
+        {
+          "number": 5,
+          "place": 5
+        },
+        {
+          "number": 3,
+          "place": 6
+        },
+        {
+          "number": 7,
+          "place": 7
+        },
+        {
+          "number": 6,
+          "place": 8
+        },
+        {
+          "number": 1,
+          "place": 9
+        },
+        {
+          "number": 8,
+          "place": 10
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-10-NAR-nagoya-01-labo-relative-v2",
+      "settledAt": "2026-12-10T05:25:14+00:00",
+      "winnerNumbers": [
+        5
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F10&k_raceNo=1&k_babaCode=24",
+      "finishOrder": [
+        {
+          "number": 5,
+          "place": 1
+        },
+        {
+          "number": 9,
+          "place": 2
+        },
+        {
+          "number": 4,
+          "place": 3
+        },
+        {
+          "number": 11,
+          "place": 4
+        },
+        {
+          "number": 1,
+          "place": 5
+        },
+        {
+          "number": 6,
+          "place": 6
+        },
+        {
+          "number": 10,
+          "place": 7
+        },
+        {
+          "number": 8,
+          "place": 8
+        },
+        {
+          "number": 2,
+          "place": 9
+        },
+        {
+          "number": 3,
+          "place": 10
+        },
+        {
+          "number": 7,
+          "place": null,
+          "status": "取消"
+        }
+      ]
     }
   ],
   "marketPopularity": [
