@@ -57882,6 +57882,577 @@
           "popularity": 13
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-hanshin-01-labo-relative-v1",
+      "observedAt": "2026-12-12T08:24:00+09:00",
+      "retrievedAt": "2026-12-11T23:25:17.481Z",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 1
+        },
+        {
+          "number": 2,
+          "popularity": 6
+        },
+        {
+          "number": 3,
+          "popularity": 9
+        },
+        {
+          "number": 4,
+          "popularity": 12
+        },
+        {
+          "number": 5,
+          "popularity": 8
+        },
+        {
+          "number": 6,
+          "popularity": 11
+        },
+        {
+          "number": 7,
+          "popularity": 14
+        },
+        {
+          "number": 8,
+          "popularity": 3
+        },
+        {
+          "number": 9,
+          "popularity": 2
+        },
+        {
+          "number": 10,
+          "popularity": 7
+        },
+        {
+          "number": 11,
+          "popularity": 13
+        },
+        {
+          "number": 12,
+          "popularity": 10
+        },
+        {
+          "number": 13,
+          "popularity": 5
+        },
+        {
+          "number": 14,
+          "popularity": 4
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-nakayama-01-labo-relative-v1",
+      "observedAt": "2026-12-12T08:24:00+09:00",
+      "retrievedAt": "2026-12-11T23:25:19.086Z",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 11
+        },
+        {
+          "number": 2,
+          "popularity": 1
+        },
+        {
+          "number": 3,
+          "popularity": 4
+        },
+        {
+          "number": 4,
+          "popularity": 14
+        },
+        {
+          "number": 5,
+          "popularity": 10
+        },
+        {
+          "number": 6,
+          "popularity": 7
+        },
+        {
+          "number": 7,
+          "popularity": 8
+        },
+        {
+          "number": 8,
+          "popularity": 13
+        },
+        {
+          "number": 9,
+          "popularity": 9
+        },
+        {
+          "number": 10,
+          "popularity": 12
+        },
+        {
+          "number": 11,
+          "popularity": 16
+        },
+        {
+          "number": 12,
+          "popularity": 2
+        },
+        {
+          "number": 13,
+          "popularity": 15
+        },
+        {
+          "number": 14,
+          "popularity": 6
+        },
+        {
+          "number": 15,
+          "popularity": 5
+        },
+        {
+          "number": 16,
+          "popularity": 3
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-chukyo-01-labo-relative-v1",
+      "observedAt": "2026-12-12T08:24:00+09:00",
+      "retrievedAt": "2026-12-11T23:25:20.156Z",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 5
+        },
+        {
+          "number": 2,
+          "popularity": 7
+        },
+        {
+          "number": 3,
+          "popularity": 9
+        },
+        {
+          "number": 4,
+          "popularity": 1
+        },
+        {
+          "number": 5,
+          "popularity": 6
+        },
+        {
+          "number": 6,
+          "popularity": 11
+        },
+        {
+          "number": 7,
+          "popularity": 14
+        },
+        {
+          "number": 8,
+          "popularity": 4
+        },
+        {
+          "number": 9,
+          "popularity": 3
+        },
+        {
+          "number": 10,
+          "popularity": 12
+        },
+        {
+          "number": 11,
+          "popularity": 8
+        },
+        {
+          "number": 12,
+          "popularity": 10
+        },
+        {
+          "number": 13,
+          "popularity": 13
+        },
+        {
+          "number": 14,
+          "popularity": 2
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-hanshin-02-labo-relative-v1",
+      "observedAt": "2026-12-12T08:22:00+09:00",
+      "retrievedAt": "2026-12-11T23:25:26.983Z",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 16
+        },
+        {
+          "number": 2,
+          "popularity": 14
+        },
+        {
+          "number": 3,
+          "popularity": 7
+        },
+        {
+          "number": 4,
+          "popularity": 15
+        },
+        {
+          "number": 5,
+          "popularity": 11
+        },
+        {
+          "number": 6,
+          "popularity": 6
+        },
+        {
+          "number": 7,
+          "popularity": 4
+        },
+        {
+          "number": 8,
+          "popularity": 3
+        },
+        {
+          "number": 9,
+          "popularity": 8
+        },
+        {
+          "number": 10,
+          "popularity": 2
+        },
+        {
+          "number": 11,
+          "popularity": 1
+        },
+        {
+          "number": 12,
+          "popularity": 12
+        },
+        {
+          "number": 13,
+          "popularity": 5
+        },
+        {
+          "number": 14,
+          "popularity": 17
+        },
+        {
+          "number": 15,
+          "popularity": 18
+        },
+        {
+          "number": 16,
+          "popularity": 10
+        },
+        {
+          "number": 17,
+          "popularity": 13
+        },
+        {
+          "number": 18,
+          "popularity": 9
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-nakayama-02-labo-relative-v1",
+      "observedAt": "2026-12-12T08:21:00+09:00",
+      "retrievedAt": "2026-12-11T23:25:32.731Z",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 7
+        },
+        {
+          "number": 2,
+          "popularity": 12
+        },
+        {
+          "number": 3,
+          "popularity": 15
+        },
+        {
+          "number": 4,
+          "popularity": 4
+        },
+        {
+          "number": 5,
+          "popularity": 13
+        },
+        {
+          "number": 6,
+          "popularity": 5
+        },
+        {
+          "number": 7,
+          "popularity": 11
+        },
+        {
+          "number": 8,
+          "popularity": 6
+        },
+        {
+          "number": 9,
+          "popularity": 10
+        },
+        {
+          "number": 10,
+          "popularity": 8
+        },
+        {
+          "number": 11,
+          "popularity": 14
+        },
+        {
+          "number": 12,
+          "popularity": 9
+        },
+        {
+          "number": 13,
+          "popularity": 1
+        },
+        {
+          "number": 14,
+          "popularity": 16
+        },
+        {
+          "number": 15,
+          "popularity": 2
+        },
+        {
+          "number": 16,
+          "popularity": 3
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-chukyo-02-labo-relative-v1",
+      "observedAt": "2026-12-12T08:22:00+09:00",
+      "retrievedAt": "2026-12-11T23:25:33.650Z",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 12
+        },
+        {
+          "number": 2,
+          "popularity": 2
+        },
+        {
+          "number": 3,
+          "popularity": 11
+        },
+        {
+          "number": 4,
+          "popularity": 13
+        },
+        {
+          "number": 5,
+          "popularity": 3
+        },
+        {
+          "number": 6,
+          "popularity": 4
+        },
+        {
+          "number": 7,
+          "popularity": 1
+        },
+        {
+          "number": 8,
+          "popularity": 7
+        },
+        {
+          "number": 9,
+          "popularity": 6
+        },
+        {
+          "number": 10,
+          "popularity": 10
+        },
+        {
+          "number": 11,
+          "popularity": 8
+        },
+        {
+          "number": 12,
+          "popularity": 5
+        },
+        {
+          "number": 13,
+          "popularity": 9
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-hanshin-03-labo-relative-v1",
+      "observedAt": "2026-12-12T08:22:00+09:00",
+      "retrievedAt": "2026-12-11T23:25:34.998Z",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 10
+        },
+        {
+          "number": 2,
+          "popularity": 8
+        },
+        {
+          "number": 3,
+          "popularity": 5
+        },
+        {
+          "number": 4,
+          "popularity": 4
+        },
+        {
+          "number": 5,
+          "popularity": 9
+        },
+        {
+          "number": 6,
+          "popularity": 7
+        },
+        {
+          "number": 7,
+          "popularity": 11
+        },
+        {
+          "number": 8,
+          "popularity": 6
+        },
+        {
+          "number": 9,
+          "popularity": 1
+        },
+        {
+          "number": 10,
+          "popularity": 3
+        },
+        {
+          "number": 11,
+          "popularity": 2
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-nakayama-03-labo-relative-v1",
+      "observedAt": "2026-12-12T08:22:00+09:00",
+      "retrievedAt": "2026-12-11T23:25:36.297Z",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 14
+        },
+        {
+          "number": 2,
+          "popularity": 4
+        },
+        {
+          "number": 3,
+          "popularity": 2
+        },
+        {
+          "number": 4,
+          "popularity": 12
+        },
+        {
+          "number": 5,
+          "popularity": 8
+        },
+        {
+          "number": 6,
+          "popularity": 5
+        },
+        {
+          "number": 7,
+          "popularity": 1
+        },
+        {
+          "number": 8,
+          "popularity": 11
+        },
+        {
+          "number": 9,
+          "popularity": 13
+        },
+        {
+          "number": 10,
+          "popularity": 9
+        },
+        {
+          "number": 11,
+          "popularity": 7
+        },
+        {
+          "number": 12,
+          "popularity": 3
+        },
+        {
+          "number": 13,
+          "popularity": 10
+        },
+        {
+          "number": 14,
+          "popularity": 6
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-chukyo-03-labo-relative-v1",
+      "observedAt": "2026-12-12T08:22:00+09:00",
+      "retrievedAt": "2026-12-11T23:25:37.562Z",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 7
+        },
+        {
+          "number": 2,
+          "popularity": 1
+        },
+        {
+          "number": 3,
+          "popularity": 2
+        },
+        {
+          "number": 4,
+          "popularity": 10
+        },
+        {
+          "number": 5,
+          "popularity": 4
+        },
+        {
+          "number": 6,
+          "popularity": 5
+        },
+        {
+          "number": 7,
+          "popularity": 6
+        },
+        {
+          "number": 8,
+          "popularity": 8
+        },
+        {
+          "number": 9,
+          "popularity": 2
+        },
+        {
+          "number": 10,
+          "popularity": 9
+        },
+        {
+          "number": 11,
+          "popularity": 11
+        }
+      ]
     }
   ]
 }
