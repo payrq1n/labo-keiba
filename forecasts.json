@@ -40512,6 +40512,44 @@
           "place": 9
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-11-NAR-kanazawa-02-labo-relative-v2",
+      "settledAt": "2026-12-11T06:37:07+00:00",
+      "winnerNumbers": [
+        5
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F11&k_raceNo=2&k_babaCode=22",
+      "finishOrder": [
+        {
+          "number": 5,
+          "place": 1
+        },
+        {
+          "number": 4,
+          "place": 2
+        },
+        {
+          "number": 2,
+          "place": 3
+        },
+        {
+          "number": 7,
+          "place": 4
+        },
+        {
+          "number": 3,
+          "place": 5
+        },
+        {
+          "number": 1,
+          "place": 6
+        },
+        {
+          "number": 6,
+          "place": 7
+        }
+      ]
     }
   ],
   "marketPopularity": [
