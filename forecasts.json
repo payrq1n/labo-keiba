@@ -66928,12 +66928,12 @@
     },
     {
       "forecastId": "2026-12-12-NAR-saga-08-labo-relative-v2",
-      "observedAt": "2026-12-12T05:28:17+00:00",
-      "retrievedAt": "2026-12-12T05:28:29+00:00",
+      "observedAt": "2026-12-12T08:26:17+00:00",
+      "retrievedAt": "2026-12-12T08:26:26+00:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 5
+          "popularity": 6
         },
         {
           "number": 2,
@@ -66945,7 +66945,7 @@
         },
         {
           "number": 4,
-          "popularity": 4
+          "popularity": 8
         },
         {
           "number": 5,
@@ -66953,11 +66953,11 @@
         },
         {
           "number": 6,
-          "popularity": 6
+          "popularity": 7
         },
         {
           "number": 7,
-          "popularity": 7
+          "popularity": 11
         },
         {
           "number": 8,
@@ -66965,15 +66965,15 @@
         },
         {
           "number": 9,
-          "popularity": 12
-        },
-        {
-          "number": 10,
           "popularity": 9
         },
         {
+          "number": 10,
+          "popularity": 5
+        },
+        {
           "number": 11,
-          "popularity": 7
+          "popularity": 4
         },
         {
           "number": 12,
