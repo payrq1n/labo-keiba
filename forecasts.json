@@ -45234,6 +45234,212 @@
           "place": 14
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-hanshin-01-labo-relative-v1",
+      "settledAt": "2026-12-12T01:26:34.151000+00:00",
+      "winnerNumbers": [
+        13
+      ],
+      "sourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605030120261212/D1",
+      "finishOrder": [
+        {
+          "number": 13,
+          "place": 1
+        },
+        {
+          "number": 1,
+          "place": 2
+        },
+        {
+          "number": 12,
+          "place": 3
+        },
+        {
+          "number": 9,
+          "place": 4
+        },
+        {
+          "number": 5,
+          "place": 5
+        },
+        {
+          "number": 8,
+          "place": 6
+        },
+        {
+          "number": 3,
+          "place": 7
+        },
+        {
+          "number": 14,
+          "place": 8
+        },
+        {
+          "number": 2,
+          "place": 9
+        },
+        {
+          "number": 11,
+          "place": 10
+        },
+        {
+          "number": 7,
+          "place": 11
+        },
+        {
+          "number": 10,
+          "place": 12
+        },
+        {
+          "number": 4,
+          "place": 13
+        },
+        {
+          "number": 6,
+          "place": 14
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-nakayama-01-labo-relative-v1",
+      "settledAt": "2026-12-12T01:26:43.349000+00:00",
+      "winnerNumbers": [
+        12
+      ],
+      "sourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605030120261212/F3",
+      "finishOrder": [
+        {
+          "number": 12,
+          "place": 1
+        },
+        {
+          "number": 3,
+          "place": 2
+        },
+        {
+          "number": 15,
+          "place": 3
+        },
+        {
+          "number": 16,
+          "place": 4
+        },
+        {
+          "number": 8,
+          "place": 5
+        },
+        {
+          "number": 1,
+          "place": 6
+        },
+        {
+          "number": 2,
+          "place": 7
+        },
+        {
+          "number": 9,
+          "place": 8
+        },
+        {
+          "number": 5,
+          "place": 9
+        },
+        {
+          "number": 7,
+          "place": 10
+        },
+        {
+          "number": 11,
+          "place": 11
+        },
+        {
+          "number": 4,
+          "place": 12
+        },
+        {
+          "number": 14,
+          "place": 13
+        },
+        {
+          "number": 13,
+          "place": 14
+        },
+        {
+          "number": 6,
+          "place": 15
+        },
+        {
+          "number": 10,
+          "place": 16
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-chukyo-01-labo-relative-v1",
+      "settledAt": "2026-12-12T01:26:49.111000+00:00",
+      "winnerNumbers": [
+        14
+      ],
+      "sourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604030120261212/0C",
+      "finishOrder": [
+        {
+          "number": 14,
+          "place": 1
+        },
+        {
+          "number": 4,
+          "place": 2
+        },
+        {
+          "number": 8,
+          "place": 3
+        },
+        {
+          "number": 9,
+          "place": 4
+        },
+        {
+          "number": 2,
+          "place": 5
+        },
+        {
+          "number": 6,
+          "place": 6
+        },
+        {
+          "number": 13,
+          "place": 7
+        },
+        {
+          "number": 12,
+          "place": 8
+        },
+        {
+          "number": 7,
+          "place": 9
+        },
+        {
+          "number": 1,
+          "place": 10
+        },
+        {
+          "number": 11,
+          "place": 11
+        },
+        {
+          "number": 3,
+          "place": 12
+        },
+        {
+          "number": 10,
+          "place": 13
+        },
+        {
+          "number": 5,
+          "place": 14
+        }
+      ]
     }
   ],
   "marketPopularity": [
