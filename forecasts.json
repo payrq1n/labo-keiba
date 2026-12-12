@@ -46075,7 +46075,7 @@
     },
     {
       "forecastId": "2026-12-12-JRA-hanshin-01-labo-relative-v1",
-      "settledAt": "2026-12-12T01:26:34.151000+00:00",
+      "settledAt": "2026-12-12T01:26:34.151+00:00",
       "winnerNumbers": [
         13
       ],
@@ -46141,7 +46141,7 @@
     },
     {
       "forecastId": "2026-12-12-JRA-nakayama-01-labo-relative-v1",
-      "settledAt": "2026-12-12T01:26:43.349000+00:00",
+      "settledAt": "2026-12-12T01:26:43.349+00:00",
       "winnerNumbers": [
         12
       ],
@@ -46215,7 +46215,7 @@
     },
     {
       "forecastId": "2026-12-12-JRA-chukyo-01-labo-relative-v1",
-      "settledAt": "2026-12-12T01:26:49.111000+00:00",
+      "settledAt": "2026-12-12T01:26:49.111+00:00",
       "winnerNumbers": [
         14
       ],
@@ -61283,7 +61283,7 @@
     {
       "forecastId": "2026-12-12-JRA-chukyo-02-labo-relative-v1",
       "observedAt": "2026-12-12T09:27:00+09:00",
-      "retrievedAt": "2026-12-12T09:28:13.299000+09:00",
+      "retrievedAt": "2026-12-12T09:28:13.299+09:00",
       "ranks": [
         {
           "number": 1,
@@ -61342,7 +61342,7 @@
     {
       "forecastId": "2026-12-12-JRA-hanshin-03-labo-relative-v1",
       "observedAt": "2026-12-12T09:38:00+09:00",
-      "retrievedAt": "2026-12-12T09:39:18.221000+09:00",
+      "retrievedAt": "2026-12-12T09:39:18.221+09:00",
       "ranks": [
         {
           "number": 1,
@@ -61633,7 +61633,7 @@
     {
       "forecastId": "2026-12-12-JRA-chukyo-04-labo-relative-v1",
       "observedAt": "2026-12-12T10:27:00+09:00",
-      "retrievedAt": "2026-12-12T10:28:33.781000+09:00",
+      "retrievedAt": "2026-12-12T10:28:33.781+09:00",
       "ranks": [
         {
           "number": 1,
