@@ -47702,6 +47702,126 @@
           "place": 16
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-chukyo-06-labo-relative-v1",
+      "settledAt": "2026-12-12T04:25:38.392+00:00",
+      "winnerNumbers": [
+        10
+      ],
+      "sourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604030620261212/95",
+      "finishOrder": [
+        {
+          "number": 10,
+          "place": 1
+        },
+        {
+          "number": 11,
+          "place": 2
+        },
+        {
+          "number": 8,
+          "place": 3
+        },
+        {
+          "number": 6,
+          "place": 4
+        },
+        {
+          "number": 5,
+          "place": 5
+        },
+        {
+          "number": 1,
+          "place": 6
+        },
+        {
+          "number": 7,
+          "place": 7
+        },
+        {
+          "number": 4,
+          "place": 8
+        },
+        {
+          "number": 9,
+          "place": 9
+        },
+        {
+          "number": 2,
+          "place": 10
+        },
+        {
+          "number": 3,
+          "place": 11
+        },
+        {
+          "number": 12,
+          "place": 12
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-hanshin-07-labo-relative-v1",
+      "settledAt": "2026-12-12T04:25:39.958+00:00",
+      "winnerNumbers": [
+        12
+      ],
+      "sourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605030720261212/0F",
+      "finishOrder": [
+        {
+          "number": 12,
+          "place": 1
+        },
+        {
+          "number": 8,
+          "place": 2
+        },
+        {
+          "number": 4,
+          "place": 3
+        },
+        {
+          "number": 7,
+          "place": 4
+        },
+        {
+          "number": 1,
+          "place": 5
+        },
+        {
+          "number": 3,
+          "place": 6
+        },
+        {
+          "number": 13,
+          "place": 7
+        },
+        {
+          "number": 11,
+          "place": 8
+        },
+        {
+          "number": 10,
+          "place": 9
+        },
+        {
+          "number": 5,
+          "place": 10
+        },
+        {
+          "number": 2,
+          "place": 11
+        },
+        {
+          "number": 9,
+          "place": 12
+        },
+        {
+          "number": 6,
+          "place": 13
+        }
+      ]
     }
   ],
   "marketPopularity": [
