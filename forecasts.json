@@ -47546,6 +47546,88 @@
           "place": 10
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-12-JRA-nakayama-04-labo-relative-v1",
+      "settledAt": "2026-12-12T02:41:34.833+00:00",
+      "winnerNumbers": [
+        2
+      ],
+      "sourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605030420261212/12",
+      "finishOrder": [
+        {
+          "number": 2,
+          "place": 1
+        },
+        {
+          "number": 14,
+          "place": 2
+        },
+        {
+          "number": 6,
+          "place": 3
+        },
+        {
+          "number": 7,
+          "place": 4
+        },
+        {
+          "number": 1,
+          "place": 5
+        },
+        {
+          "number": 16,
+          "place": 6
+        },
+        {
+          "number": 11,
+          "place": 7
+        },
+        {
+          "number": 10,
+          "place": 8
+        },
+        {
+          "number": 3,
+          "place": 9
+        },
+        {
+          "number": 5,
+          "place": 10
+        },
+        {
+          "number": 8,
+          "place": 11
+        },
+        {
+          "number": 12,
+          "place": 12
+        },
+        {
+          "number": 15,
+          "place": 13
+        },
+        {
+          "number": 18,
+          "place": 14
+        },
+        {
+          "number": 9,
+          "place": 15
+        },
+        {
+          "number": 13,
+          "place": 16
+        },
+        {
+          "number": 17,
+          "place": 17
+        },
+        {
+          "number": 4,
+          "place": 18
+        }
+      ]
     }
   ],
   "marketPopularity": [
