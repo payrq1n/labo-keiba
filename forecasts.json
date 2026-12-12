@@ -63875,8 +63875,8 @@
     },
     {
       "forecastId": "2026-12-12-JRA-hanshin-10-labo-relative-v1",
-      "observedAt": "2026-12-12T09:31:00+09:00",
-      "retrievedAt": "2026-12-12T00:33:46.015Z",
+      "observedAt": "2026-12-12T13:30:00+09:00",
+      "retrievedAt": "2026-12-12T13:32:01.150+09:00",
       "ranks": [
         {
           "number": 1,
