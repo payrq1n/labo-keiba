@@ -59294,12 +59294,12 @@
     },
     {
       "forecastId": "2026-12-12-JRA-chukyo-02-labo-relative-v1",
-      "observedAt": "2026-12-12T08:22:00+09:00",
-      "retrievedAt": "2026-12-11T23:25:33.650Z",
+      "observedAt": "2026-12-12T09:27:00+09:00",
+      "retrievedAt": "2026-12-12T09:28:13.299000+09:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 12
+          "popularity": 13
         },
         {
           "number": 2,
@@ -59311,7 +59311,7 @@
         },
         {
           "number": 4,
-          "popularity": 13
+          "popularity": 12
         },
         {
           "number": 5,
@@ -59319,7 +59319,7 @@
         },
         {
           "number": 6,
-          "popularity": 4
+          "popularity": 5
         },
         {
           "number": 7,
@@ -59335,19 +59335,19 @@
         },
         {
           "number": 10,
-          "popularity": 10
+          "popularity": 9
         },
         {
           "number": 11,
-          "popularity": 8
+          "popularity": 10
         },
         {
           "number": 12,
-          "popularity": 5
+          "popularity": 4
         },
         {
           "number": 13,
-          "popularity": 9
+          "popularity": 8
         }
       ]
     },
