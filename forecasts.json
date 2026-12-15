@@ -58756,6 +58756,320 @@
           "place": 9
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-15-NAR-mizusawa-07-labo-relative-v2",
+      "settledAt": "2026-12-15T06:26:02.173Z",
+      "winnerNumbers": [
+        3
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F15&k_raceNo=7&k_babaCode=11",
+      "finishOrder": [
+        {
+          "number": 3,
+          "place": 1
+        },
+        {
+          "number": 10,
+          "place": 2
+        },
+        {
+          "number": 4,
+          "place": 3
+        },
+        {
+          "number": 9,
+          "place": 4
+        },
+        {
+          "number": 6,
+          "place": 5
+        },
+        {
+          "number": 2,
+          "place": 6
+        },
+        {
+          "number": 7,
+          "place": 7
+        },
+        {
+          "number": 8,
+          "place": 8
+        },
+        {
+          "number": 1,
+          "place": 9
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-15-NAR-kasamatsu-07-labo-relative-v2",
+      "settledAt": "2026-12-15T06:26:02.697Z",
+      "winnerNumbers": [
+        8
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F15&k_raceNo=7&k_babaCode=23",
+      "finishOrder": [
+        {
+          "number": 8,
+          "place": 1
+        },
+        {
+          "number": 9,
+          "place": 2
+        },
+        {
+          "number": 1,
+          "place": 3
+        },
+        {
+          "number": 7,
+          "place": 4
+        },
+        {
+          "number": 5,
+          "place": 5
+        },
+        {
+          "number": 10,
+          "place": 6
+        },
+        {
+          "number": 3,
+          "place": 7
+        },
+        {
+          "number": 2,
+          "place": 8
+        },
+        {
+          "number": 6,
+          "place": 9
+        },
+        {
+          "number": 4,
+          "place": 10
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-15-NAR-mizusawa-08-labo-relative-v2",
+      "settledAt": "2026-12-15T06:26:03.192Z",
+      "winnerNumbers": [
+        5
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F15&k_raceNo=8&k_babaCode=11",
+      "finishOrder": [
+        {
+          "number": 5,
+          "place": 1
+        },
+        {
+          "number": 10,
+          "place": 2
+        },
+        {
+          "number": 4,
+          "place": 3
+        },
+        {
+          "number": 3,
+          "place": 4
+        },
+        {
+          "number": 9,
+          "place": 5
+        },
+        {
+          "number": 8,
+          "place": 6
+        },
+        {
+          "number": 1,
+          "place": 7
+        },
+        {
+          "number": 7,
+          "place": 8
+        },
+        {
+          "number": 2,
+          "place": 9
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-15-NAR-mizusawa-09-labo-relative-v2",
+      "settledAt": "2026-12-15T06:26:03.692Z",
+      "winnerNumbers": [
+        6
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F15&k_raceNo=9&k_babaCode=11",
+      "finishOrder": [
+        {
+          "number": 6,
+          "place": 1
+        },
+        {
+          "number": 2,
+          "place": 2
+        },
+        {
+          "number": 8,
+          "place": 3
+        },
+        {
+          "number": 4,
+          "place": 4
+        },
+        {
+          "number": 3,
+          "place": 5
+        },
+        {
+          "number": 10,
+          "place": 6
+        },
+        {
+          "number": 5,
+          "place": 7
+        },
+        {
+          "number": 1,
+          "place": 8
+        },
+        {
+          "number": 9,
+          "place": 9
+        },
+        {
+          "number": 7,
+          "place": 10
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-15-NAR-kasamatsu-08-labo-relative-v2",
+      "settledAt": "2026-12-15T06:26:04.191Z",
+      "winnerNumbers": [
+        6
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F15&k_raceNo=8&k_babaCode=23",
+      "finishOrder": [
+        {
+          "number": 6,
+          "place": 1
+        },
+        {
+          "number": 7,
+          "place": 2
+        },
+        {
+          "number": 3,
+          "place": 3
+        },
+        {
+          "number": 2,
+          "place": 4
+        },
+        {
+          "number": 5,
+          "place": 5
+        },
+        {
+          "number": 4,
+          "place": 6
+        },
+        {
+          "number": 1,
+          "place": 7
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-15-NAR-kanazawa-02-labo-relative-v2",
+      "settledAt": "2026-12-15T06:26:04.726Z",
+      "winnerNumbers": [
+        4
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F15&k_raceNo=2&k_babaCode=22",
+      "finishOrder": [
+        {
+          "number": 4,
+          "place": 1
+        },
+        {
+          "number": 6,
+          "place": 2
+        },
+        {
+          "number": 3,
+          "place": 3
+        },
+        {
+          "number": 2,
+          "place": 4
+        },
+        {
+          "number": 8,
+          "place": 5
+        },
+        {
+          "number": 5,
+          "place": 6
+        },
+        {
+          "number": 7,
+          "place": 7
+        },
+        {
+          "number": 1,
+          "place": 8
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-15-NAR-kawasaki-01-labo-relative-v2",
+      "settledAt": "2026-12-15T06:26:06.492Z",
+      "winnerNumbers": [
+        1
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F15&k_raceNo=1&k_babaCode=21",
+      "finishOrder": [
+        {
+          "number": 1,
+          "place": 1
+        },
+        {
+          "number": 3,
+          "place": 2
+        },
+        {
+          "number": 6,
+          "place": 3
+        },
+        {
+          "number": 4,
+          "place": 4
+        },
+        {
+          "number": 8,
+          "place": 5
+        },
+        {
+          "number": 2,
+          "place": 6
+        },
+        {
+          "number": 7,
+          "place": 7
+        },
+        {
+          "number": 5,
+          "place": 8
+        }
+      ]
     }
   ],
   "marketPopularity": [
