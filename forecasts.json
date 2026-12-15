@@ -79533,8 +79533,8 @@
     },
     {
       "forecastId": "2026-12-15-NAR-kanazawa-09-labo-relative-v2",
-      "observedAt": "2026-12-15T08:26:13+00:00",
-      "retrievedAt": "2026-12-15T08:28:09+00:00",
+      "observedAt": "2026-12-15T08:46:13+00:00",
+      "retrievedAt": "2026-12-15T08:46:36+00:00",
       "ranks": [
         {
           "number": 1,
@@ -79546,7 +79546,7 @@
         },
         {
           "number": 3,
-          "popularity": 9
+          "popularity": 10
         },
         {
           "number": 4,
@@ -79558,7 +79558,7 @@
         },
         {
           "number": 6,
-          "popularity": 5
+          "popularity": 4
         },
         {
           "number": 7,
@@ -79566,7 +79566,7 @@
         },
         {
           "number": 8,
-          "popularity": 4
+          "popularity": 5
         },
         {
           "number": 9,
@@ -79578,7 +79578,7 @@
         },
         {
           "number": 11,
-          "popularity": 11
+          "popularity": 9
         }
       ]
     }
