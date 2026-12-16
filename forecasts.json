@@ -85421,8 +85421,8 @@
     },
     {
       "forecastId": "2026-12-16-NAR-kasamatsu-06-labo-relative-v2",
-      "observedAt": "2026-12-16T03:24:13+00:00",
-      "retrievedAt": "2026-12-16T03:25:47+00:00",
+      "observedAt": "2026-12-16T03:28:13+00:00",
+      "retrievedAt": "2026-12-16T03:28:30+00:00",
       "ranks": [
         {
           "number": 1,
@@ -85442,7 +85442,7 @@
         },
         {
           "number": 5,
-          "popularity": 8
+          "popularity": 7
         },
         {
           "number": 6,
