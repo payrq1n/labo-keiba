@@ -87801,6 +87801,61 @@
           "popularity": 3
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-16-NAR-kawasaki-07-labo-relative-v2",
+      "observedAt": "2026-12-16T07:36:13+00:00",
+      "retrievedAt": "2026-12-16T07:37:55+00:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 9
+        },
+        {
+          "number": 2,
+          "popularity": 12
+        },
+        {
+          "number": 3,
+          "popularity": 5
+        },
+        {
+          "number": 4,
+          "popularity": 8
+        },
+        {
+          "number": 5,
+          "popularity": 3
+        },
+        {
+          "number": 6,
+          "popularity": 11
+        },
+        {
+          "number": 7,
+          "popularity": 6
+        },
+        {
+          "number": 8,
+          "popularity": 1
+        },
+        {
+          "number": 9,
+          "popularity": 4
+        },
+        {
+          "number": 10,
+          "popularity": 2
+        },
+        {
+          "number": 11,
+          "popularity": 10
+        },
+        {
+          "number": 12,
+          "popularity": 7
+        }
+      ]
     }
   ]
 }
