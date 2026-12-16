@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="JRAと帯広を除く地方競馬の発走前予想・検証記録。">
 <meta name="color-scheme" content="light dark">
-<meta name="labo-design" content="race-desk-unslop-v3"><meta name="labo-results-layout" content="venue-ledger-v1">
+<meta name="labo-design" content="race-desk-unslop-v3"><meta name="labo-results-layout" content="race-board-v2">
 <title>らぼ｜競馬予想と検証</title>
 <style>
 :root{color-scheme:light;--bg:#f2f0ea;--surface:#faf9f5;--text:#21251f;--muted:#565f55;--soft:#e7e8e0;--line:#d5d9cf;--green:#23533d;--green-ink:#fff;--turf:#cfdfce;--warn:#735020;--radius:4px}
@@ -155,6 +155,42 @@ main:has(#viewRecord:not([hidden]))>.hero{display:none}
  .result-ledger th:first-child,.result-ledger td:first-child{width:3.7em}
  .result-ledger th:last-child,.result-ledger td:last-child{width:4.1em}
 }
+
+/* Results board: choose a meeting, then read a single open race. */
+.results-desk{--rd-gutter:clamp(12px,2.6vw,26px);min-width:0}
+.rd-datebar{display:flex;justify-content:space-between;align-items:center;gap:8px 18px;flex-wrap:wrap;padding:0 0 12px}
+.rd-datebar label{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.rd-datebar select{min-height:44px;padding:0 8px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--text);font-size:16px}
+.rd-dayline{font-size:13px;color:var(--muted);margin:0}
+.rd-meetings,.rd-numbers{display:grid;gap:4px}
+.rd-meetings{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px}
+.rd-meetings button,.rd-numbers button{min-height:44px;min-width:0;border:1px solid var(--line);border-radius:3px;background:var(--surface);color:var(--text);font-weight:600;font-size:14px;padding:0 9px}
+.rd-meetings button{min-width:4.4em}
+.rd-numbers{grid-template-columns:repeat(12,minmax(0,1fr));margin-bottom:5px}
+.rd-numbers button{padding:1px 1px 4px;display:grid;place-content:center;gap:1px;justify-items:center;font-variant-numeric:tabular-nums}
+.rd-meetings button[aria-pressed="true"],.rd-numbers button[aria-pressed="true"]{border-color:var(--green);background:var(--green);color:var(--green-ink)}
+.rd-meetings button:not([aria-pressed="true"]):hover,.rd-numbers button:not([aria-pressed="true"]):hover{background:var(--soft)}
+.rd-dot{font-size:9px;line-height:1;min-height:8px;white-space:nowrap}
+.rd-key{margin:0 0 14px;color:var(--muted);font-size:12px}
+.rd-sheet{border:1px solid var(--line);background:var(--surface);min-width:0;border-radius:4px}
+.rd-head{padding:var(--rd-gutter);background:#17281e;color:#f5f5e8;border-top:3px solid #b6cc76;border-radius:3px 3px 0 0}
+.rd-kicker{font-size:13px;font-weight:600;color:#c3d4bd;margin:0 0 3px}
+.rd-head h3{font-size:clamp(19px,3vw,30px);line-height:1.24;overflow-wrap:anywhere}
+.rd-brief{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.rd-brief>div{min-width:0;padding:10px var(--rd-gutter)}
+.rd-brief>div+div{border-left:1px solid var(--line)}
+.rd-brief h4{font-size:12px;font-weight:600;color:var(--muted);margin-bottom:3px}
+.rd-brief strong{font-size:15px;line-height:1.4;display:block}
+.rd-brief p{font-size:12px;color:var(--muted);margin:3px 0 0}
+.rd-content{padding:12px var(--rd-gutter) 8px}
+.rd-content .result-ledger th:first-child,.rd-content .result-ledger td:first-child{width:4.1em;color:var(--text)}
+.rd-content .result-ledger th:last-child,.rd-content .result-ledger td:last-child{width:4.5em;color:var(--muted)}
+.rd-content .result-ledger .winner td:first-child,.rd-content .result-ledger .is-pick td:last-child{color:var(--green)}
+.rd-content .result-ledger th,.rd-content .result-ledger td{padding-inline:6px}
+.rd-content .result-ledger td:nth-child(2){line-height:1.45}
+.rd-foot{display:flex;gap:4px 16px;align-items:baseline;flex-wrap:wrap;margin:9px 0 1px}
+.rd-foot a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:680px){.rd-numbers{grid-template-columns:repeat(6,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -186,7 +222,7 @@ main:has(#viewRecord:not([hidden]))>.hero{display:none}
 <div class="cards" id="cards" aria-live="polite"><div class="empty"><h3>固定済みの予想はまだありません</h3><p>結果を見たあとで発走前の予想を作ることはありません。</p></div></div>
 </section>
 <section id="viewWeek" hidden><div class="section-head"><h2>週間成績</h2><span class="pill">らぼ・月曜始まり</span></div><div class="analysisBox" id="weekPanel"></div></section>
-<section id="viewRecord" hidden><div class="section-head"><h2>成績</h2><span class="pill">予想と確定着順を比較</span></div><div class="analysisBox" id="recordPanel"></div>
+<section id="viewRecord" hidden><div class="section-head"><h2>レース結果</h2></div><div class="analysisBox" id="recordPanel"></div>
 <div class="analysisBox"><h3>旧方式アーカイブ</h3><p class="caption">旧方式は、らぼの予想・成績には含めません。公開版には旧方式の個別予想を載せていません。</p><div id="archivePanel"></div><a class="small" href="https://github.com/payrq1n/keiba-yoso/commit/5e1bea5a02b024d8bef229a670e7f85e3c1b4da8" target="_blank" rel="noopener noreferrer">旧方式の発走前コミット</a></div></section>
 <section id="viewAnalysis" hidden><div class="section-head"><h2>分析</h2><span class="pill">収集と欠測</span></div><div class="analysisBox" id="analysisPanel"></div>
 <div class="overview" id="research" aria-labelledby="research-title">
@@ -389,6 +425,93 @@ function archiveView(){
   node.append(detail);
  }
 }
+function renderResultsDesk(panel,entries,win){
+ const desk=el("div",undefined,"results-desk"), datebar=el("div",undefined,"rd-datebar");
+ const label=el("label","開催日"), date=el("select"), dayline=el("p",undefined,"rd-dayline");
+ date.setAttribute("aria-label","成績の開催日");
+ const dates=[...new Set(entries.map(f=>f.date))].sort((a,b)=>b.localeCompare(a));
+ date.append(...dates.map(d=>new Option(d,d)));label.append(date);datebar.append(label,dayline);
+ const meetings=el("div",undefined,"rd-meetings"), numbers=el("div",undefined,"rd-numbers");
+ meetings.setAttribute("role","group");meetings.setAttribute("aria-label","競馬場");
+ numbers.setAttribute("role","group");numbers.setAttribute("aria-label","レース番号");
+ const sheet=el("section",undefined,"rd-sheet");sheet.id="rd-race";sheet.setAttribute("aria-live","polite");
+ const key=el("p","● 本命1着　○ 結果あり　– 結果待ち","rd-key");
+ const button=(label,cls)=>{const b=el("button",label,cls);b.type="button";return b;};
+ let venue="", sortByFinish=true;
+ const defaultRace=races=>[...races].reverse().find(f=>f.result?.finish)||[...races].reverse().find(f=>f.result)||races[0];
+ function drawCard(f){
+   const r=f.result, ranks=new Map(f.ranked.map((h,i)=>[h.number,i+1])), market=marketByForecast.get(f.id);
+   const head=el("div",undefined,"rd-head"), title=el("h3",f.raceName);
+   title.id="rd-race-title";sheet.setAttribute("aria-labelledby",title.id);
+   head.append(el("p",f.venue+" "+f.raceNumber+"R  ／  "+dateFormatter.format(f.start)+" 発走","rd-kicker"),title);
+   const brief=el("div",undefined,"rd-brief");
+   const line=(label,name,comment)=>{const cell=el("div");cell.append(el("h4",label),el("strong",name),el("p",comment));return cell;};
+   const top=f.ranked[0], place=r?.finish?.get(top.number)??(r?.winnerNumbers.includes(top.number)?1:null);
+   const pop=n=>market?.ranks.has(n)?" ／ 単勝 "+market.ranks.get(n)+"番人気":"";
+   brief.append(line("らぼの本命",horseLabel(top),placeLabel(place)+pop(top.number)));
+   if(r) for(const n of r.winnerNumbers){
+     const rank=ranks.get(n);
+     brief.append(line(r.winnerNumbers.length>1?"1着（同着）":"勝ち馬",rank?horseLabel(f.ranked[rank-1]):n+"番",rank?"らぼ "+rank+"位"+pop(n):"らぼ予想対象外"));
+   }else brief.append(line("確定結果","結果待ち","確定着順はまだ掲載されていません"));
+   const content=el("div",undefined,"rd-content");
+   if(r?.finish){
+     const controls=el("div",undefined,"result-sort"), actual=button("着順で見る"), predicted=button("予想順で見る"), tableSlot=el("div");
+     controls.setAttribute("role","group");controls.setAttribute("aria-label","全頭結果の並び順");
+     controls.append(actual,predicted);
+     function drawRows(){
+       const finish=h=>r.finish.get(h.number), v=h=>typeof finish(h)==="number"?finish(h):99;
+       const rank=h=>ranks.get(h.number), rows=[...f.ranked];
+       if(sortByFinish)rows.sort((a,b)=>v(a)-v(b)||rank(a)-rank(b));
+       const table=createTable(["着順","馬番・馬名","らぼ順位"],rows.map(h=>[placeLabel(finish(h)),horseLabel(h),rank(h)+"位"]));
+       const ledger=table.querySelector("table");
+       ledger.classList.add("result-ledger");ledger.setAttribute("aria-label",f.venue+" "+f.raceNumber+"Rの予想順位と確定着順");
+       ledger.querySelectorAll("tbody tr").forEach((tr,i)=>{
+         const h=rows[i];if(finish(h)===1)tr.classList.add("winner");if(rank(h)===1)tr.classList.add("is-pick");
+         if(typeof finish(h)!=="number")tr.classList.add("non-finish");
+         tr.querySelectorAll("td")[1].append(el("span",market?.ranks.has(h.number)?"単勝 "+market.ranks.get(h.number)+"番人気":"人気未確認","result-pop"));
+       });
+       actual.setAttribute("aria-pressed",String(sortByFinish));predicted.setAttribute("aria-pressed",String(!sortByFinish));
+       tableSlot.replaceChildren(table);
+     }
+     actual.addEventListener("click",()=>{sortByFinish=true;drawRows();});
+     predicted.addEventListener("click",()=>{sortByFinish=false;drawRows();});
+     content.append(controls,tableSlot);drawRows();
+   }else if(r)content.append(el("p","1着のみ確認済み。全頭の着順は未登録です。","caption"));
+   const foot=el("div",undefined,"rd-foot");
+   if(market)foot.append(el("span","単勝人気：発走前 "+dateFormatter.format(market.observed)+" 時点","meta"));
+   if(r)foot.append(el("span","公式結果を確認 "+dateFormatter.format(r.finished),"meta"));
+   if(r?.sourceUrl){const link=el("a","公式結果を開く","small");link.href=r.sourceUrl;link.target="_blank";link.rel="noopener noreferrer";foot.append(link);}
+   content.append(foot);sheet.replaceChildren(head,brief,content);
+ }
+ function day(){
+   const races=entries.filter(f=>f.date===date.value), byVenue=new Map();
+   for(const f of races){if(!byVenue.has(f.venue))byVenue.set(f.venue,[]);byVenue.get(f.venue).push(f);}
+   const done=races.filter(f=>f.result), full=done.filter(f=>f.result.finish).length;
+   dayline.textContent="全頭結果 "+full+" / "+races.length+"R　｜　本命1着 "+done.filter(win).length+"R";
+   if(!byVenue.has(venue))venue=defaultRace([...races].sort((a,b)=>a.start-b.start)).venue;
+   let venueButtons=[];
+   function choose(place){
+     venue=place;
+     venueButtons.forEach(([name,b])=>b.setAttribute("aria-pressed",String(name===place)));
+     const card=[...byVenue.get(place)].sort((a,b)=>a.raceNumber-b.raceNumber), defaultId=defaultRace(card).id;
+     let raceButtons=[];
+     function select(f){
+       raceButtons.forEach(([id,b])=>b.setAttribute("aria-pressed",String(id===f.id)));
+       drawCard(f);
+     }
+     raceButtons=card.map(f=>{
+       const b=button(), state=!f.result?"結果待ち":win(f)?"本命1着":"結果あり";
+       b.setAttribute("aria-label",f.raceNumber+"R "+state);b.setAttribute("aria-controls","rd-race");
+       const dot=el("span",!f.result?"–":win(f)?"●":"○","rd-dot");dot.setAttribute("aria-hidden","true");
+       b.append(el("span",f.raceNumber+"R"),dot);b.addEventListener("click",()=>select(f));return [f.id,b];
+     });
+     numbers.replaceChildren(...raceButtons.map(x=>x[1]));select(card.find(f=>f.id===defaultId));
+   }
+   venueButtons=[...byVenue.keys()].map(name=>{const b=button(name);b.addEventListener("click",()=>choose(name));return [name,b];});
+   meetings.replaceChildren(...venueButtons.map(x=>x[1]));choose(venue);
+ }
+ date.addEventListener("change",day);desk.append(datebar,meetings,numbers,key,sheet);panel.replaceChildren(desk);day();
+}
 function renderStats(){
  const latest=new Map();
  for(const f of [...forecasts].sort((a,b)=>b.lock-a.lock)){
@@ -402,41 +525,7 @@ function renderStats(){
  $("weekPanel").replaceChildren(entries.length?createTable(["週の開始","固定済み","結果あり","本命1着"],[...weekly.entries()].sort((a,b)=>b[0].localeCompare(a[0])).map(([week,v])=>[week,...v.map(String)])):el("p","らぼの予想が入ると、週ごとに集計します。"));
  const panel=$("recordPanel");
  if(!entries.length)panel.replaceChildren(el("p","まだ予想はありません。公式結果との照合はここに表示します。"));
- else {
-   const dates=[...new Set(entries.map(f=>f.date))].sort((a,b)=>b.localeCompare(a));
-   const controls=el("div",undefined,"record-tools"), dateLabel=el("label","開催日"), venueLabel=el("label","競馬場"), choice=el("select"), venue=el("select");
-   choice.setAttribute("aria-label","成績の開催日");venue.setAttribute("aria-label","成績の競馬場");
-   choice.append(...dates.map(d=>new Option(d,d)));dateLabel.append(choice);venueLabel.append(venue);controls.append(dateLabel,venueLabel);
-   const totals=el("dl",undefined,"counts record-stats");totals.setAttribute("aria-live","polite");
-   const sheet=el("div",undefined,"record-list"), missingLine=el("p",undefined,"caption record-missing");
-   const dayEntries=()=>entries.filter(f=>f.date===choice.value);
-   const draw=()=>{
-     const selected=dayEntries().filter(f=>!venue.value||f.venue===venue.value).sort((a,b)=>a.start-b.start||a.venue.localeCompare(b.venue,"ja"));
-     const done=selected.filter(f=>f.result), missing=selected.filter(f=>!f.result), all=done.filter(f=>f.result.finish).length;
-     totals.replaceChildren(...[["全頭照合",all+"件"],["本命1着",done.filter(win).length+"件"],["結果待ち",missing.length+"件"]].map(([key,val])=>{const item=el("div");item.append(el("dt",key),el("dd",val));return item;}));
-     const groups=new Map();
-     for(const f of selected){
-       if(!groups.has(f.venue))groups.set(f.venue,{done:[],scheduled:0});
-       const group=groups.get(f.venue);group.scheduled++;
-       if(f.result)group.done.push(f);
-     }
-     sheet.replaceChildren(...(done.length?[...groups].filter(([,group])=>group.done.length).map(([name,group])=>{
-       const section=el("section",undefined,"record-venue"), title=el("h3",undefined,"record-venue-title");
-       title.append(el("span",name),el("small",group.done.length+" / "+group.scheduled+"R 結果あり"));
-       const races=group.done.sort((a,b)=>a.raceNumber-b.raceNumber);
-       section.append(title,...races.map(f=>resultDetails(f,true)));return section;
-     }):[el("p","この条件のレース結果はまだありません。","caption")]));
-     missingLine.hidden=!missing.length;
-     missingLine.textContent=missing.length?"結果未登録："+missing.map(f=>f.venue+" "+f.raceNumber+"R").join("、"):"";
-   };
-   const loadVenues=()=>{
-     const previous=venue.value, names=[...new Set(dayEntries().map(f=>f.venue))].sort((a,b)=>a.localeCompare(b,"ja"));
-     venue.replaceChildren(new Option("すべて",""),...names.map(v=>new Option(v,v)));
-     if(names.includes(previous))venue.value=previous;
-     draw();
-   };
-   choice.addEventListener("change",loadVenues);venue.addEventListener("change",draw);loadVenues();panel.replaceChildren(controls,totals,sheet,missingLine);
- }
+ else renderResultsDesk(panel,entries,win);
  $("analysisPanel").replaceChildren(el("h3","発走前オッズとの比較"),el("p","未検証。発走60分前の単勝オッズと確定結果の両方が揃うまで、市場との差は集計しません。","caption"));
  const models=[...new Set(forecasts.map(f=>f.modelVersion))].sort();
  $("modelPanel").replaceChildren(models.length?createTable(["らぼの方式","予想","結果あり","本命1着"],models.map(model=>{const m=[...new Map(forecasts.filter(f=>f.modelVersion===model).sort((a,b)=>a.lock-b.lock).map(f=>[[f.date,f.category,f.venue,f.raceNumber].join("|"),f])).values()];const hit=m.filter(f=>f.result);return [model,String(m.length),String(hit.length),String(hit.filter(win).length)];})):el("p","らぼの予想が入ると、方式ごとの検証成績を表示します。"));
