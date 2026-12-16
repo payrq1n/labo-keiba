@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="JRAと帯広を除く地方競馬の発走前予想・検証記録。">
 <meta name="color-scheme" content="light dark">
-<meta name="labo-design" content="race-desk-unslop-v3">
+<meta name="labo-design" content="race-desk-unslop-v3"><meta name="labo-results-layout" content="venue-ledger-v1">
 <title>らぼ｜競馬予想と検証</title>
 <style>
 :root{color-scheme:light;--bg:#f2f0ea;--surface:#faf9f5;--text:#21251f;--muted:#565f55;--soft:#e7e8e0;--line:#d5d9cf;--green:#23533d;--green-ink:#fff;--turf:#cfdfce;--warn:#735020;--radius:4px}
@@ -112,6 +112,49 @@ main{padding-top:16px;scroll-margin-top:112px}
  .result-ledger th:first-child,.result-ledger td:first-child{padding-left:4px}
  .result-ledger th:last-child,.result-ledger td:last-child{padding-right:4px}
 }
+/* Results: a compact race newspaper with an explicit visual reading order. */
+main:has(#viewRecord:not([hidden]))>.hero{display:none}
+#viewRecord .section-head{align-items:center}
+#recordPanel{padding:0;background:none;border:0}
+.record-tools{gap:8px 12px;margin-bottom:12px}
+.record-tools select{background:var(--surface)}
+.record-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:0;margin:0 0 20px}
+.record-stats>div{min-width:0;padding:9px 12px}
+.record-stats>div+div{border-left:1px solid var(--line)}
+.record-stats dt{font-size:12px}.record-stats dd{margin:1px 0 0;font-weight:600;font-size:21px}
+.record-list{gap:22px}
+.record-venue{display:grid;gap:7px;min-width:0}
+.record-venue-title{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 1px;padding:7px 10px;border-bottom:2px solid var(--green);font-size:16px;font-weight:600}
+.record-venue-title small{font-size:12px;color:var(--muted);font-weight:500}
+.result-block summary{align-items:center;padding:10px 12px;gap:5px 10px}
+.result-block[open]{border-color:var(--green)}
+.result-block[open] summary{background:var(--soft)}
+.result-heading{gap:6px 8px}
+.result-ticket{font-size:13px;letter-spacing:.025em}
+.result-name{color:var(--text);font-weight:600}
+.result-peek{grid-template-columns:3.1em minmax(0,1fr) auto;line-height:1.45}
+.result-peek .result-tag{font-size:12px}
+.result-peek .result-place{font-size:13px}
+.result-peek .is-win{background:var(--turf);border-radius:3px;padding:1px 5px}
+.result-body{padding-bottom:4px}
+.result-sort{gap:6px;margin-bottom:8px}
+.result-sort button{min-width:0;padding-inline:12px}
+.result-sort button[aria-pressed="true"]{background:var(--green);color:var(--green-ink)}
+.result-ledger{font-size:14px}
+.result-ledger th{font-size:12px;color:var(--muted);background:var(--soft)}
+.result-ledger td{vertical-align:middle}
+.result-ledger td:first-child{color:var(--muted)}
+.result-ledger td:nth-child(2){font-weight:600}
+.result-ledger .winner td:last-child{color:var(--green);font-weight:600}
+.result-ledger .is-pick td:first-child{color:var(--green);font-weight:600}
+.result-ledger .non-finish td:last-child{color:var(--muted);font-size:12px}
+.result-ledger .result-pop{font-weight:400}
+@media(max-width:399px){
+ .record-stats>div{padding-inline:8px}
+ .result-block summary,.result-body{padding-inline:9px}
+ .result-ledger th:first-child,.result-ledger td:first-child{width:3.7em}
+ .result-ledger th:last-child,.result-ledger td:last-child{width:4.1em}
+}
 </style>
 </head>
 <body>
@@ -143,7 +186,7 @@ main{padding-top:16px;scroll-margin-top:112px}
 <div class="cards" id="cards" aria-live="polite"><div class="empty"><h3>固定済みの予想はまだありません</h3><p>結果を見たあとで発走前の予想を作ることはありません。</p></div></div>
 </section>
 <section id="viewWeek" hidden><div class="section-head"><h2>週間成績</h2><span class="pill">らぼ・月曜始まり</span></div><div class="analysisBox" id="weekPanel"></div></section>
-<section id="viewRecord" hidden><div class="section-head"><h2>結果照合</h2><span class="pill">予想順位と確定着順</span></div><div class="analysisBox" id="recordPanel"></div>
+<section id="viewRecord" hidden><div class="section-head"><h2>成績</h2><span class="pill">予想と確定着順を比較</span></div><div class="analysisBox" id="recordPanel"></div>
 <div class="analysisBox"><h3>旧方式アーカイブ</h3><p class="caption">旧方式は、らぼの予想・成績には含めません。公開版には旧方式の個別予想を載せていません。</p><div id="archivePanel"></div><a class="small" href="https://github.com/payrq1n/keiba-yoso/commit/5e1bea5a02b024d8bef229a670e7f85e3c1b4da8" target="_blank" rel="noopener noreferrer">旧方式の発走前コミット</a></div></section>
 <section id="viewAnalysis" hidden><div class="section-head"><h2>分析</h2><span class="pill">収集と欠測</span></div><div class="analysisBox" id="analysisPanel"></div>
 <div class="overview" id="research" aria-labelledby="research-title">
@@ -317,6 +360,8 @@ function resultDetails(f,withTitle){
      const trs=[...ledger.querySelectorAll("tbody tr")];
      rows.forEach((h,i)=>{
        const tr=trs[i];if(finish(h)===1)tr.classList.add("winner");
+       if(rank(h)===1)tr.classList.add("is-pick");
+       if(typeof finish(h)!=="number")tr.classList.add("non-finish");
        if(market?.ranks.has(h.number))tr.querySelectorAll("td")[1].append(el("span","単勝 "+market.ranks.get(h.number)+"番人気","result-pop"));
      });
      actual.setAttribute("aria-pressed",String(byFinish));planned.setAttribute("aria-pressed",String(!byFinish));
@@ -368,8 +413,19 @@ function renderStats(){
    const draw=()=>{
      const selected=dayEntries().filter(f=>!venue.value||f.venue===venue.value).sort((a,b)=>a.start-b.start||a.venue.localeCompare(b.venue,"ja"));
      const done=selected.filter(f=>f.result), missing=selected.filter(f=>!f.result), all=done.filter(f=>f.result.finish).length;
-     totals.replaceChildren(...[["全頭照合",all+"件"],["本命1着",done.filter(win).length+"件"],["結果未登録",missing.length+"件"]].map(([key,val])=>{const item=el("div");item.append(el("dt",key),el("dd",val));return item;}));
-     sheet.replaceChildren(...(done.length?done.map(f=>resultDetails(f,true)):[el("p","この条件のレース結果はまだありません。","caption")]));
+     totals.replaceChildren(...[["全頭照合",all+"件"],["本命1着",done.filter(win).length+"件"],["結果待ち",missing.length+"件"]].map(([key,val])=>{const item=el("div");item.append(el("dt",key),el("dd",val));return item;}));
+     const groups=new Map();
+     for(const f of selected){
+       if(!groups.has(f.venue))groups.set(f.venue,{done:[],scheduled:0});
+       const group=groups.get(f.venue);group.scheduled++;
+       if(f.result)group.done.push(f);
+     }
+     sheet.replaceChildren(...(done.length?[...groups].filter(([,group])=>group.done.length).map(([name,group])=>{
+       const section=el("section",undefined,"record-venue"), title=el("h3",undefined,"record-venue-title");
+       title.append(el("span",name),el("small",group.done.length+" / "+group.scheduled+"R 結果あり"));
+       const races=group.done.sort((a,b)=>a.raceNumber-b.raceNumber);
+       section.append(title,...races.map(f=>resultDetails(f,true)));return section;
+     }):[el("p","この条件のレース結果はまだありません。","caption")]));
      missingLine.hidden=!missing.length;
      missingLine.textContent=missing.length?"結果未登録："+missing.map(f=>f.venue+" "+f.raceNumber+"R").join("、"):"";
    };
