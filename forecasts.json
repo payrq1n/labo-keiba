@@ -83173,8 +83173,8 @@
     },
     {
       "forecastId": "2026-12-16-NAR-kasamatsu-03-labo-relative-v2",
-      "observedAt": "2026-12-16T01:32:12+00:00",
-      "retrievedAt": "2026-12-16T01:33:49+00:00",
+      "observedAt": "2026-12-16T01:46:13+00:00",
+      "retrievedAt": "2026-12-16T01:47:42+00:00",
       "ranks": [
         {
           "number": 1,
@@ -83182,11 +83182,11 @@
         },
         {
           "number": 2,
-          "popularity": 5
+          "popularity": 6
         },
         {
           "number": 3,
-          "popularity": 6
+          "popularity": 5
         },
         {
           "number": 4,
@@ -83198,11 +83198,11 @@
         },
         {
           "number": 6,
-          "popularity": 1
+          "popularity": 3
         },
         {
           "number": 7,
-          "popularity": 3
+          "popularity": 1
         },
         {
           "number": 8,
