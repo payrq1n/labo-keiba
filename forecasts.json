@@ -92318,8 +92318,8 @@
     },
     {
       "forecastId": "2026-12-17-NAR-sonoda-07-labo-relative-v2",
-      "observedAt": "2026-12-17T03:30:08+00:00",
-      "retrievedAt": "2026-12-17T03:30:47+00:00",
+      "observedAt": "2026-12-17T03:36:08+00:00",
+      "retrievedAt": "2026-12-17T03:36:37+00:00",
       "ranks": [
         {
           "number": 1,
@@ -92331,7 +92331,7 @@
         },
         {
           "number": 3,
-          "popularity": 5
+          "popularity": 6
         },
         {
           "number": 4,
@@ -92339,7 +92339,7 @@
         },
         {
           "number": 5,
-          "popularity": 6
+          "popularity": 5
         },
         {
           "number": 6,
