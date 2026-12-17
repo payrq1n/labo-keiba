@@ -92939,6 +92939,80 @@
           "popularity": 3
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-17-NAR-kawasaki-03-labo-relative-v2",
+      "observedAt": "2026-12-17T05:36:08+00:00",
+      "retrievedAt": "2026-12-17T05:37:08+00:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 5
+        },
+        {
+          "number": 2,
+          "popularity": 4
+        },
+        {
+          "number": 3,
+          "popularity": 2
+        },
+        {
+          "number": 4,
+          "popularity": 6
+        },
+        {
+          "number": 5,
+          "popularity": 1
+        },
+        {
+          "number": 6,
+          "popularity": 7
+        },
+        {
+          "number": 7,
+          "popularity": 3
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-17-NAR-kasamatsu-10-labo-relative-v2",
+      "observedAt": "2026-12-17T05:36:08+00:00",
+      "retrievedAt": "2026-12-17T05:37:08+00:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 5
+        },
+        {
+          "number": 2,
+          "popularity": 1
+        },
+        {
+          "number": 3,
+          "popularity": 2
+        },
+        {
+          "number": 4,
+          "popularity": 6
+        },
+        {
+          "number": 5,
+          "popularity": 7
+        },
+        {
+          "number": 6,
+          "popularity": 3
+        },
+        {
+          "number": 7,
+          "popularity": 4
+        },
+        {
+          "number": 8,
+          "popularity": 7
+        }
+      ]
     }
   ]
 }
