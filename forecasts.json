@@ -74851,6 +74851,64 @@
           "place": 11
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-18-NAR-kawasaki-07-labo-relative-v2",
+      "settledAt": "2026-12-18T09:08:45+00:00",
+      "winnerNumbers": [
+        11
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F18&k_raceNo=7&k_babaCode=21",
+      "finishOrder": [
+        {
+          "number": 11,
+          "place": 1
+        },
+        {
+          "number": 4,
+          "place": 2
+        },
+        {
+          "number": 12,
+          "place": 3
+        },
+        {
+          "number": 9,
+          "place": 4
+        },
+        {
+          "number": 5,
+          "place": 5
+        },
+        {
+          "number": 8,
+          "place": 6
+        },
+        {
+          "number": 3,
+          "place": 7
+        },
+        {
+          "number": 10,
+          "place": 8
+        },
+        {
+          "number": 2,
+          "place": 9
+        },
+        {
+          "number": 7,
+          "place": 10
+        },
+        {
+          "number": 1,
+          "place": 11
+        },
+        {
+          "number": 6,
+          "place": 12
+        }
+      ]
     }
   ],
   "marketPopularity": [
