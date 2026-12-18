@@ -73713,6 +73713,44 @@
           "place": 9
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-18-NAR-kasamatsu-04-labo-relative-v2",
+      "settledAt": "2026-12-18T03:13:39+00:00",
+      "winnerNumbers": [
+        4
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F18&k_raceNo=4&k_babaCode=23",
+      "finishOrder": [
+        {
+          "number": 4,
+          "place": 1
+        },
+        {
+          "number": 2,
+          "place": 2
+        },
+        {
+          "number": 6,
+          "place": 3
+        },
+        {
+          "number": 1,
+          "place": 4
+        },
+        {
+          "number": 7,
+          "place": 5
+        },
+        {
+          "number": 3,
+          "place": 6
+        },
+        {
+          "number": 5,
+          "place": 7
+        }
+      ]
     }
   ],
   "marketPopularity": [
