@@ -99146,8 +99146,8 @@
     },
     {
       "forecastId": "2026-12-18-NAR-kasamatsu-12-labo-relative-v2",
-      "observedAt": "2026-12-18T06:36:10+00:00",
-      "retrievedAt": "2026-12-18T06:37:02+00:00",
+      "observedAt": "2026-12-18T07:06:10+00:00",
+      "retrievedAt": "2026-12-18T07:07:28+00:00",
       "ranks": [
         {
           "number": 1,
@@ -99159,11 +99159,11 @@
         },
         {
           "number": 3,
-          "popularity": 2
+          "popularity": 4
         },
         {
           "number": 4,
-          "popularity": 6
+          "popularity": 2
         },
         {
           "number": 5,
@@ -99171,11 +99171,11 @@
         },
         {
           "number": 6,
-          "popularity": 3
+          "popularity": 6
         },
         {
           "number": 7,
-          "popularity": 8
+          "popularity": 10
         },
         {
           "number": 8,
@@ -99183,22 +99183,22 @@
         },
         {
           "number": 9,
-          "popularity": 10
+          "popularity": 8
         },
         {
           "number": 10,
-          "popularity": 4
+          "popularity": 3
         }
       ]
     },
     {
       "forecastId": "2026-12-18-NAR-kawasaki-04-labo-relative-v2",
-      "observedAt": "2026-12-18T06:36:10+00:00",
-      "retrievedAt": "2026-12-18T06:37:02+00:00",
+      "observedAt": "2026-12-18T07:06:10+00:00",
+      "retrievedAt": "2026-12-18T07:07:28+00:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 4
+          "popularity": 5
         },
         {
           "number": 2,
@@ -99210,11 +99210,11 @@
         },
         {
           "number": 4,
-          "popularity": 9
+          "popularity": 10
         },
         {
           "number": 5,
-          "popularity": 2
+          "popularity": 1
         },
         {
           "number": 6,
@@ -99222,7 +99222,7 @@
         },
         {
           "number": 7,
-          "popularity": 1
+          "popularity": 2
         },
         {
           "number": 8,
@@ -99230,22 +99230,22 @@
         },
         {
           "number": 9,
-          "popularity": 10
+          "popularity": 9
         },
         {
           "number": 10,
-          "popularity": 5
+          "popularity": 4
         }
       ]
     },
     {
       "forecastId": "2026-12-18-NAR-sonoda-12-labo-relative-v2",
-      "observedAt": "2026-12-18T06:36:10+00:00",
-      "retrievedAt": "2026-12-18T06:37:02+00:00",
+      "observedAt": "2026-12-18T07:06:10+00:00",
+      "retrievedAt": "2026-12-18T07:07:28+00:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 8
+          "popularity": 7
         },
         {
           "number": 2,
@@ -99261,7 +99261,7 @@
         },
         {
           "number": 5,
-          "popularity": 7
+          "popularity": 8
         },
         {
           "number": 6,
@@ -99277,7 +99277,7 @@
         },
         {
           "number": 9,
-          "popularity": 3
+          "popularity": 4
         },
         {
           "number": 10,
@@ -99289,14 +99289,14 @@
         },
         {
           "number": 12,
-          "popularity": 4
+          "popularity": 3
         }
       ]
     },
     {
       "forecastId": "2026-12-18-NAR-kawasaki-05-labo-relative-v2",
-      "observedAt": "2026-12-18T06:36:10+00:00",
-      "retrievedAt": "2026-12-18T06:37:02+00:00",
+      "observedAt": "2026-12-18T07:06:10+00:00",
+      "retrievedAt": "2026-12-18T07:07:28+00:00",
       "ranks": [
         {
           "number": 1,
@@ -99304,7 +99304,7 @@
         },
         {
           "number": 2,
-          "popularity": 5
+          "popularity": 6
         },
         {
           "number": 3,
@@ -99320,7 +99320,7 @@
         },
         {
           "number": 6,
-          "popularity": 8
+          "popularity": 7
         },
         {
           "number": 7,
@@ -99328,11 +99328,62 @@
         },
         {
           "number": 8,
-          "popularity": 6
+          "popularity": 5
         },
         {
           "number": 9,
           "popularity": 9
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-18-NAR-kawasaki-06-labo-relative-v2",
+      "observedAt": "2026-12-18T07:06:10+00:00",
+      "retrievedAt": "2026-12-18T07:07:28+00:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 7
+        },
+        {
+          "number": 2,
+          "popularity": 1
+        },
+        {
+          "number": 3,
+          "popularity": 2
+        },
+        {
+          "number": 4,
+          "popularity": 6
+        },
+        {
+          "number": 5,
+          "popularity": 10
+        },
+        {
+          "number": 6,
+          "popularity": 5
+        },
+        {
+          "number": 7,
+          "popularity": 4
+        },
+        {
+          "number": 8,
+          "popularity": 11
+        },
+        {
+          "number": 9,
+          "popularity": 9
+        },
+        {
+          "number": 10,
+          "popularity": 3
+        },
+        {
+          "number": 11,
+          "popularity": 8
         }
       ]
     }
