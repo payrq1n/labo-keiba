@@ -124635,8 +124635,8 @@
     },
     {
       "forecastId": "2026-12-20-NAR-kochi-09-labo-relative-v2",
-      "observedAt": "2026-12-20T09:38:07+00:00",
-      "retrievedAt": "2026-12-20T09:40:01+00:00",
+      "observedAt": "2026-12-20T09:42:07+00:00",
+      "retrievedAt": "2026-12-20T09:42:11+00:00",
       "ranks": [
         {
           "number": 1,
@@ -124648,7 +124648,7 @@
         },
         {
           "number": 3,
-          "popularity": 5
+          "popularity": 4
         },
         {
           "number": 4,
@@ -124660,7 +124660,7 @@
         },
         {
           "number": 6,
-          "popularity": 4
+          "popularity": 5
         },
         {
           "number": 7,
