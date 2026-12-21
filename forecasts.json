@@ -130545,6 +130545,108 @@
           "popularity": 11
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-21-NAR-urawa-07-labo-relative-v2",
+      "observedAt": "2026-12-21T14:24:00+09:00",
+      "retrievedAt": "2026-12-21T05:25:14Z",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 1
+        },
+        {
+          "number": 4,
+          "popularity": 2
+        },
+        {
+          "number": 11,
+          "popularity": 3
+        },
+        {
+          "number": 5,
+          "popularity": 4
+        },
+        {
+          "number": 12,
+          "popularity": 5
+        },
+        {
+          "number": 6,
+          "popularity": 6
+        },
+        {
+          "number": 10,
+          "popularity": 7
+        },
+        {
+          "number": 3,
+          "popularity": 8
+        },
+        {
+          "number": 9,
+          "popularity": 9
+        },
+        {
+          "number": 2,
+          "popularity": 10
+        },
+        {
+          "number": 8,
+          "popularity": 11
+        },
+        {
+          "number": 7,
+          "popularity": 12
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-21-NAR-nagoya-03-labo-relative-v2",
+      "observedAt": "2026-12-21T14:25:00+09:00",
+      "retrievedAt": "2026-12-21T05:25:58.593Z",
+      "ranks": [
+        {
+          "number": 11,
+          "popularity": 1
+        },
+        {
+          "number": 2,
+          "popularity": 2
+        },
+        {
+          "number": 3,
+          "popularity": 3
+        },
+        {
+          "number": 8,
+          "popularity": 4
+        },
+        {
+          "number": 9,
+          "popularity": 5
+        },
+        {
+          "number": 6,
+          "popularity": 6
+        },
+        {
+          "number": 1,
+          "popularity": 7
+        },
+        {
+          "number": 4,
+          "popularity": 8
+        },
+        {
+          "number": 7,
+          "popularity": 9
+        },
+        {
+          "number": 5,
+          "popularity": 10
+        }
+      ]
     }
   ]
 }
