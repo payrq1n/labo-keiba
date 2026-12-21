@@ -131635,6 +131635,202 @@
           "popularity": 12
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-21-NAR-mizusawa-12-labo-relative-v2",
+      "observedAt": "2026-12-21T16:26:00+09:00",
+      "retrievedAt": "2026-12-21T07:26:17.341Z",
+      "ranks": [
+        {
+          "number": 10,
+          "popularity": 1
+        },
+        {
+          "number": 9,
+          "popularity": 2
+        },
+        {
+          "number": 8,
+          "popularity": 3
+        },
+        {
+          "number": 2,
+          "popularity": 4
+        },
+        {
+          "number": 7,
+          "popularity": 5
+        },
+        {
+          "number": 3,
+          "popularity": 6
+        },
+        {
+          "number": 4,
+          "popularity": 7
+        },
+        {
+          "number": 5,
+          "popularity": 8
+        },
+        {
+          "number": 1,
+          "popularity": 9
+        },
+        {
+          "number": 6,
+          "popularity": 10
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-21-NAR-saga-05-labo-relative-v2",
+      "observedAt": "2026-12-21T16:26:00+09:00",
+      "retrievedAt": "2026-12-21T07:26:17.341Z",
+      "ranks": [
+        {
+          "number": 8,
+          "popularity": 1
+        },
+        {
+          "number": 7,
+          "popularity": 2
+        },
+        {
+          "number": 10,
+          "popularity": 3
+        },
+        {
+          "number": 6,
+          "popularity": 4
+        },
+        {
+          "number": 3,
+          "popularity": 5
+        },
+        {
+          "number": 2,
+          "popularity": 6
+        },
+        {
+          "number": 11,
+          "popularity": 7
+        },
+        {
+          "number": 4,
+          "popularity": 8
+        },
+        {
+          "number": 1,
+          "popularity": 9
+        },
+        {
+          "number": 9,
+          "popularity": 10
+        },
+        {
+          "number": 5,
+          "popularity": 11
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-21-NAR-urawa-10-labo-relative-v2",
+      "observedAt": "2026-12-21T16:25:00+09:00",
+      "retrievedAt": "2026-12-21T07:26:17.341Z",
+      "ranks": [
+        {
+          "number": 6,
+          "popularity": 1
+        },
+        {
+          "number": 5,
+          "popularity": 2
+        },
+        {
+          "number": 4,
+          "popularity": 3
+        },
+        {
+          "number": 10,
+          "popularity": 4
+        },
+        {
+          "number": 2,
+          "popularity": 5
+        },
+        {
+          "number": 7,
+          "popularity": 6
+        },
+        {
+          "number": 9,
+          "popularity": 7
+        },
+        {
+          "number": 3,
+          "popularity": 8
+        },
+        {
+          "number": 1,
+          "popularity": 9
+        },
+        {
+          "number": 8,
+          "popularity": 10
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-21-NAR-nagoya-06-labo-relative-v2",
+      "observedAt": "2026-12-21T16:26:00+09:00",
+      "retrievedAt": "2026-12-21T07:26:17.341Z",
+      "ranks": [
+        {
+          "number": 9,
+          "popularity": 1
+        },
+        {
+          "number": 2,
+          "popularity": 2
+        },
+        {
+          "number": 4,
+          "popularity": 3
+        },
+        {
+          "number": 11,
+          "popularity": 4
+        },
+        {
+          "number": 8,
+          "popularity": 5
+        },
+        {
+          "number": 6,
+          "popularity": 6
+        },
+        {
+          "number": 3,
+          "popularity": 7
+        },
+        {
+          "number": 10,
+          "popularity": 8
+        },
+        {
+          "number": 5,
+          "popularity": 9
+        },
+        {
+          "number": 7,
+          "popularity": 10
+        },
+        {
+          "number": 1,
+          "popularity": 11
+        }
+      ]
     }
   ]
 }
