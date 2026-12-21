@@ -97770,6 +97770,103 @@
           "place": 12
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-21-NAR-urawa-04-labo-relative-v2",
+      "settledAt": "2026-12-21T05:25:38.910Z",
+      "winnerNumbers": [
+        7
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F21&k_raceNo=4&k_babaCode=18",
+      "finishOrder": [
+        {
+          "number": 7,
+          "place": 1
+        },
+        {
+          "number": 1,
+          "place": 2
+        },
+        {
+          "number": 5,
+          "place": 3
+        },
+        {
+          "number": 4,
+          "place": 4
+        },
+        {
+          "number": 2,
+          "place": 5
+        },
+        {
+          "number": 6,
+          "place": 6
+        },
+        {
+          "number": 3,
+          "place": 7
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-21-NAR-mizusawa-07-labo-relative-v2",
+      "settledAt": "2026-12-21T05:25:38.910Z",
+      "winnerNumbers": [
+        9
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F21&k_raceNo=7&k_babaCode=11",
+      "finishOrder": [
+        {
+          "number": 9,
+          "place": 1
+        },
+        {
+          "number": 10,
+          "place": 2
+        },
+        {
+          "number": 8,
+          "place": 3
+        },
+        {
+          "number": 11,
+          "place": 4
+        },
+        {
+          "number": 1,
+          "place": 5
+        },
+        {
+          "number": 3,
+          "place": 6
+        },
+        {
+          "number": 4,
+          "place": 7
+        },
+        {
+          "number": 7,
+          "place": 8
+        },
+        {
+          "number": 2,
+          "place": 9
+        },
+        {
+          "number": 5,
+          "place": 10
+        },
+        {
+          "number": 12,
+          "place": 11
+        },
+        {
+          "number": 6,
+          "place": null,
+          "status": "中止"
+        }
+      ]
     }
   ],
   "marketPopularity": [
