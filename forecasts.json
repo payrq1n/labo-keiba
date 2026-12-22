@@ -138895,8 +138895,8 @@
     },
     {
       "forecastId": "2026-12-22-NAR-sonoda-10-labo-relative-v2",
-      "observedAt": "2026-12-22T01:34:11+00:00",
-      "retrievedAt": "2026-12-22T01:34:25+00:00",
+      "observedAt": "2026-12-22T05:28:12+00:00",
+      "retrievedAt": "2026-12-22T05:28:33+00:00",
       "ranks": [
         {
           "number": 1,
@@ -138904,39 +138904,39 @@
         },
         {
           "number": 2,
-          "popularity": 4
+          "popularity": 10
         },
         {
           "number": 3,
-          "popularity": 9
+          "popularity": 7
         },
         {
           "number": 4,
-          "popularity": 3
-        },
-        {
-          "number": 5,
-          "popularity": 8
-        },
-        {
-          "number": 6,
-          "popularity": 2
-        },
-        {
-          "number": 7,
           "popularity": 5
         },
         {
-          "number": 8,
+          "number": 5,
           "popularity": 9
         },
         {
-          "number": 9,
+          "number": 6,
+          "popularity": 3
+        },
+        {
+          "number": 7,
+          "popularity": 4
+        },
+        {
+          "number": 8,
           "popularity": 6
         },
         {
+          "number": 9,
+          "popularity": 2
+        },
+        {
           "number": 10,
-          "popularity": 7
+          "popularity": 8
         }
       ]
     },
@@ -139805,28 +139805,28 @@
     },
     {
       "forecastId": "2026-12-22-NAR-urawa-07-labo-relative-v2",
-      "observedAt": "2026-12-22T03:30:10+00:00",
-      "retrievedAt": "2026-12-22T03:30:34+00:00",
+      "observedAt": "2026-12-22T05:24:11+00:00",
+      "retrievedAt": "2026-12-22T05:26:11+00:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 2
-        },
-        {
-          "number": 2,
           "popularity": 3
         },
         {
+          "number": 2,
+          "popularity": 4
+        },
+        {
           "number": 3,
-          "popularity": 5
+          "popularity": 6
         },
         {
           "number": 4,
-          "popularity": 8
+          "popularity": 10
         },
         {
           "number": 5,
-          "popularity": 4
+          "popularity": 5
         },
         {
           "number": 6,
@@ -139834,11 +139834,11 @@
         },
         {
           "number": 7,
-          "popularity": 7
+          "popularity": 9
         },
         {
           "number": 8,
-          "popularity": 10
+          "popularity": 7
         },
         {
           "number": 9,
@@ -139846,7 +139846,7 @@
         },
         {
           "number": 10,
-          "popularity": 6
+          "popularity": 2
         },
         {
           "number": 11,
