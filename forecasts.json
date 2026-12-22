@@ -107113,6 +107113,64 @@
           "place": 10
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-22-NAR-nagoya-12-labo-relative-v2",
+      "settledAt": "2026-12-22T22:32:21.424Z",
+      "winnerNumbers": [
+        7
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F22&k_raceNo=12&k_babaCode=24",
+      "finishOrder": [
+        {
+          "number": 7,
+          "place": 1
+        },
+        {
+          "number": 8,
+          "place": 2
+        },
+        {
+          "number": 1,
+          "place": 3
+        },
+        {
+          "number": 4,
+          "place": 4
+        },
+        {
+          "number": 2,
+          "place": 5
+        },
+        {
+          "number": 10,
+          "place": 6
+        },
+        {
+          "number": 11,
+          "place": 7
+        },
+        {
+          "number": 3,
+          "place": 8
+        },
+        {
+          "number": 5,
+          "place": 9
+        },
+        {
+          "number": 9,
+          "place": 10
+        },
+        {
+          "number": 6,
+          "place": 11
+        },
+        {
+          "number": 12,
+          "place": 12
+        }
+      ]
     }
   ],
   "marketPopularity": [
