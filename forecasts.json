@@ -110021,6 +110021,98 @@
           "place": 12
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-23-NAR-sonoda-01-labo-relative-v2",
+      "settledAt": "2026-12-23T02:25:27+00:00",
+      "winnerNumbers": [
+        1
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F23&k_raceNo=1&k_babaCode=27",
+      "finishOrder": [
+        {
+          "number": 1,
+          "place": 1
+        },
+        {
+          "number": 7,
+          "place": 2
+        },
+        {
+          "number": 9,
+          "place": 3
+        },
+        {
+          "number": 5,
+          "place": 4
+        },
+        {
+          "number": 4,
+          "place": 5
+        },
+        {
+          "number": 6,
+          "place": 6
+        },
+        {
+          "number": 8,
+          "place": 7
+        },
+        {
+          "number": 10,
+          "place": 8
+        },
+        {
+          "number": 2,
+          "place": 9
+        },
+        {
+          "number": 3,
+          "place": 10
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-23-NAR-sonoda-02-labo-relative-v2",
+      "settledAt": "2026-12-23T02:25:27+00:00",
+      "winnerNumbers": [
+        7
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F23&k_raceNo=2&k_babaCode=27",
+      "finishOrder": [
+        {
+          "number": 7,
+          "place": 1
+        },
+        {
+          "number": 2,
+          "place": 2
+        },
+        {
+          "number": 4,
+          "place": 3
+        },
+        {
+          "number": 6,
+          "place": 4
+        },
+        {
+          "number": 3,
+          "place": 5
+        },
+        {
+          "number": 1,
+          "place": 6
+        },
+        {
+          "number": 5,
+          "place": 7
+        },
+        {
+          "number": 8,
+          "place": 8
+        }
+      ]
     }
   ],
   "marketPopularity": [
