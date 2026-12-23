@@ -69694,6 +69694,70 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026%2F12%2F24&k_raceNo=1",
       "lockedAt": "2026-12-23T23:27:21+00:00"
+    },
+    {
+      "id": "2026-12-24-NAR-sonoda-09-labo-relative-v2",
+      "date": "2026-12-24",
+      "venue": "園田",
+      "category": "NAR",
+      "raceNumber": 9,
+      "raceName": "オッズパーク杯Ｂ１Ｂ２ ３歳以上特別",
+      "startAt": "2026-12-24T15:05:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "⑥の1230適性3戦全複勝と同級・先行持続、④との直接比較を評価。 オッズなしの相対順位。",
+      "countercase": "③が1400で示した先行力を1230にも転用し単騎なら逆転。④⑧は差し位置を取れる。",
+      "ranked": [
+        {
+          "number": 6,
+          "name": "ミルトライディーン",
+          "reason": "12/2同距離⑥が④に0.4差勝利、11/11 B1B2も0.3差3着。3戦全複勝。",
+          "risk": "前走より1kg増。同型③との主導権争い。"
+        },
+        {
+          "number": 4,
+          "name": "トッレブランカ",
+          "reason": "園田1230 3-4-1-1、12/2 ⑥と0.4差、11/11勝利。自在。",
+          "risk": "今回も⑥に対し前半位置次第、B1B2では10/22 4着。"
+        },
+        {
+          "number": 3,
+          "name": "エコロヴァイス",
+          "reason": "10/7園田1400 B1を逃げ勝ち、10/29 0.1差2着。",
+          "risk": "1230初、58kg、前走逃げて1.0差4着。"
+        },
+        {
+          "number": 8,
+          "name": "アンノドミニ",
+          "reason": "10/22 1230 B1B2勝ち、同距離3勝。11/11 0.9差4着。",
+          "risk": "12/4はA2B1で2.8差10着、58kgで反応戻るか。"
+        },
+        {
+          "number": 7,
+          "name": "ショウナンアトレ",
+          "reason": "同距離2勝、11/6 B2 1400で0.5差3着、56kg。",
+          "risk": "直近5走は1400で1230近況不明、先行勢が厚い。"
+        },
+        {
+          "number": 5,
+          "name": "ラブミーメアリー",
+          "reason": "10/22同距離④と同時計1:19.8、0.4差5着。54kg。",
+          "risk": "1230 3戦未複勝、前走1400も1.5差。"
+        },
+        {
+          "number": 1,
+          "name": "キングヴァージル",
+          "reason": "7/3 B1同距離0.5差4着、12/2 1.3差5着。56kg。",
+          "risk": "当地6戦未複勝、直近の直接対戦で⑥④に及ばず。"
+        },
+        {
+          "number": 2,
+          "name": "ワイルドゴーア",
+          "reason": "11/11同距離序盤3番手のスピード。",
+          "risk": "園田3戦全て3.4秒以上差で58kg、近況低調。"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026%2F12%2F24&k_raceNo=9",
+      "lockedAt": "2026-12-23T23:27:45+00:00"
     }
   ],
   "results": [
