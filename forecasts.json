@@ -156056,16 +156056,16 @@
     },
     {
       "forecastId": "2026-12-24-NAR-sonoda-08-labo-relative-v2",
-      "observedAt": "2026-12-24T02:32:14+00:00",
-      "retrievedAt": "2026-12-24T02:33:15+00:00",
+      "observedAt": "2026-12-24T04:24:14+00:00",
+      "retrievedAt": "2026-12-24T04:25:27+00:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 10
+          "popularity": 9
         },
         {
           "number": 2,
-          "popularity": 6
+          "popularity": 3
         },
         {
           "number": 3,
@@ -156081,11 +156081,11 @@
         },
         {
           "number": 6,
-          "popularity": 9
+          "popularity": 8
         },
         {
           "number": 7,
-          "popularity": 4
+          "popularity": 5
         },
         {
           "number": 8,
@@ -156093,19 +156093,19 @@
         },
         {
           "number": 9,
-          "popularity": 5
+          "popularity": 10
         },
         {
           "number": 10,
-          "popularity": 7
+          "popularity": 6
         },
         {
           "number": 11,
-          "popularity": 12
+          "popularity": 11
         },
         {
           "number": 12,
-          "popularity": 3
+          "popularity": 4
         }
       ]
     },
