@@ -71432,6 +71432,82 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026%2F12%2F24&k_raceNo=7",
       "lockedAt": "2026-12-24T01:26:38+00:00"
+    },
+    {
+      "id": "2026-12-24-NAR-nagoya-09-labo-relative-v2",
+      "date": "2026-12-24",
+      "venue": "名古屋",
+      "category": "NAR",
+      "raceNumber": 9,
+      "raceName": "Ｂ９組",
+      "startAt": "2026-12-24T18:50:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "③の稍重1500 B9同タイム2着と⑧の持続的な連対を重視。⑨の前走重時計は強いが前半競合を考慮。 オッズを評価材料としない相対順位。",
+      "countercase": "⑨が54kgで単騎なら逆転、⑩は距離4戦すべて3着内。",
+      "ranked": [
+        {
+          "number": 3,
+          "name": "バルフルール",
+          "reason": "11/27稍重1500 B9同タイム2着、10/30稍重で⑧に0.2先着勝ち。",
+          "risk": "12/18笠松から中5日、乗替わり。"
+        },
+        {
+          "number": 8,
+          "name": "ブルージェネシス",
+          "reason": "近5回1500すべて2着、12/11重1:35.4。",
+          "risk": "距離未勝利でB11から相手強化。"
+        },
+        {
+          "number": 9,
+          "name": "カレンショー",
+          "reason": "12/11重1500を1:34.8の0.5差2着、54kg。",
+          "risk": "11/27稍重は1.7差7着、逃げ競合。"
+        },
+        {
+          "number": 10,
+          "name": "ジャスパーレオン",
+          "reason": "名古屋1500で2-1-1-0、12/11 B10 3着、稍重でも2着。",
+          "risk": "前走⑨より1秒後、初の丸野。"
+        },
+        {
+          "number": 4,
+          "name": "アサネガミ",
+          "reason": "12/10 B9重1500で0.4差3着、先団から粘った。",
+          "risk": "未勝利、11/27稍重2.8差。"
+        },
+        {
+          "number": 2,
+          "name": "スッサンエア",
+          "reason": "11/26稍重1500 B8で0.8差4着、10/19同距離2着。",
+          "risk": "先行後失速傾向、距離未勝利。"
+        },
+        {
+          "number": 1,
+          "name": "ローズドゥレッシュ",
+          "reason": "12/10同距離B9 0.9差、11/27稍重2着。",
+          "risk": "距離44戦1勝、末脚が展開依存。"
+        },
+        {
+          "number": 5,
+          "name": "ドルチェルナ",
+          "reason": "10/19良1500 0.5差、距離2勝。",
+          "risk": "近4走4着以下、位置取り後方。"
+        },
+        {
+          "number": 6,
+          "name": "ロールザボーンズ",
+          "reason": "初当地12/10重1500は1.3差、慣れの余地。",
+          "risk": "未勝利、前走から2kg増、左回り中心。"
+        },
+        {
+          "number": 7,
+          "name": "スイングボーイ",
+          "reason": "10/16 B9良1500で0.9差3着。",
+          "risk": "近2走11着、稍重1500で1.6差以上。"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=24&k_raceDate=2026%2F12%2F24&k_raceNo=9",
+      "lockedAt": "2026-12-24T01:27:04+00:00"
     }
   ],
   "results": [
