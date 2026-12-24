@@ -158505,12 +158505,12 @@
     },
     {
       "forecastId": "2026-12-24-NAR-nagoya-09-labo-relative-v2",
-      "observedAt": "2026-12-24T02:36:14+00:00",
-      "retrievedAt": "2026-12-24T02:37:42+00:00",
+      "observedAt": "2026-12-24T08:40:14+00:00",
+      "retrievedAt": "2026-12-24T08:40:34+00:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 5
+          "popularity": 8
         },
         {
           "number": 2,
@@ -158522,23 +158522,23 @@
         },
         {
           "number": 4,
-          "popularity": 5
-        },
-        {
-          "number": 5,
           "popularity": 7
         },
         {
-          "number": 6,
-          "popularity": 8
-        },
-        {
-          "number": 7,
+          "number": 5,
           "popularity": 10
         },
         {
-          "number": 8,
+          "number": 6,
+          "popularity": 6
+        },
+        {
+          "number": 7,
           "popularity": 9
+        },
+        {
+          "number": 8,
+          "popularity": 5
         },
         {
           "number": 9,
