@@ -165942,48 +165942,48 @@
     },
     {
       "forecastId": "2026-12-25-NAR-oi-07-labo-relative-v2",
-      "observedAt": "2026-12-25T03:34:13+00:00",
-      "retrievedAt": "2026-12-25T03:34:56+00:00",
+      "observedAt": "2026-12-25T08:24:13+00:00",
+      "retrievedAt": "2026-12-25T08:25:24+00:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 3
-        },
-        {
-          "number": 2,
-          "popularity": 7
-        },
-        {
-          "number": 3,
-          "popularity": 4
-        },
-        {
-          "number": 4,
-          "popularity": 12
-        },
-        {
-          "number": 5,
-          "popularity": 11
-        },
-        {
-          "number": 6,
-          "popularity": 5
-        },
-        {
-          "number": 7,
-          "popularity": 6
-        },
-        {
-          "number": 8,
-          "popularity": 12
-        },
-        {
-          "number": 9,
           "popularity": 10
         },
         {
-          "number": 10,
+          "number": 2,
+          "popularity": 1
+        },
+        {
+          "number": 3,
           "popularity": 9
+        },
+        {
+          "number": 4,
+          "popularity": 14
+        },
+        {
+          "number": 5,
+          "popularity": 5
+        },
+        {
+          "number": 6,
+          "popularity": 6
+        },
+        {
+          "number": 7,
+          "popularity": 4
+        },
+        {
+          "number": 8,
+          "popularity": 7
+        },
+        {
+          "number": 9,
+          "popularity": 12
+        },
+        {
+          "number": 10,
+          "popularity": 13
         },
         {
           "number": 11,
@@ -165991,15 +165991,15 @@
         },
         {
           "number": 12,
-          "popularity": 12
+          "popularity": 8
         },
         {
           "number": 13,
-          "popularity": 1
+          "popularity": 3
         },
         {
           "number": 14,
-          "popularity": 7
+          "popularity": 11
         }
       ]
     },
