@@ -164604,8 +164604,8 @@
     },
     {
       "forecastId": "2026-12-25-NAR-nagoya-05-labo-relative-v2",
-      "observedAt": "2026-12-25T03:30:13+00:00",
-      "retrievedAt": "2026-12-25T03:30:26+00:00",
+      "observedAt": "2026-12-25T04:36:12+00:00",
+      "retrievedAt": "2026-12-25T04:36:34+00:00",
       "ranks": [
         {
           "number": 1,
@@ -164613,15 +164613,15 @@
         },
         {
           "number": 2,
-          "popularity": 5
+          "popularity": 3
         },
         {
           "number": 3,
-          "popularity": 4
+          "popularity": 6
         },
         {
           "number": 4,
-          "popularity": 6
+          "popularity": 5
         },
         {
           "number": 5,
@@ -164629,15 +164629,15 @@
         },
         {
           "number": 6,
-          "popularity": 3
+          "popularity": 1
         },
         {
           "number": 7,
-          "popularity": 2
+          "popularity": 4
         },
         {
           "number": 8,
-          "popularity": 1
+          "popularity": 2
         }
       ]
     },
@@ -166037,6 +166037,187 @@
         {
           "number": 16,
           "popularity": 13
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-25-NAR-oi-08-labo-relative-v2",
+      "observedAt": "2026-12-25T04:36:12+00:00",
+      "retrievedAt": "2026-12-25T04:36:34+00:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 11
+        },
+        {
+          "number": 2,
+          "popularity": 8
+        },
+        {
+          "number": 3,
+          "popularity": 6
+        },
+        {
+          "number": 4,
+          "popularity": 4
+        },
+        {
+          "number": 5,
+          "popularity": 2
+        },
+        {
+          "number": 6,
+          "popularity": 6
+        },
+        {
+          "number": 7,
+          "popularity": 1
+        },
+        {
+          "number": 8,
+          "popularity": 9
+        },
+        {
+          "number": 9,
+          "popularity": 10
+        },
+        {
+          "number": 10,
+          "popularity": 12
+        },
+        {
+          "number": 11,
+          "popularity": 5
+        },
+        {
+          "number": 12,
+          "popularity": 3
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-25-NAR-oi-09-labo-relative-v2",
+      "observedAt": "2026-12-25T04:36:12+00:00",
+      "retrievedAt": "2026-12-25T04:36:34+00:00",
+      "ranks": [
+        {
+          "number": 2,
+          "popularity": 5
+        },
+        {
+          "number": 3,
+          "popularity": 1
+        },
+        {
+          "number": 4,
+          "popularity": 2
+        },
+        {
+          "number": 5,
+          "popularity": 8
+        },
+        {
+          "number": 6,
+          "popularity": 14
+        },
+        {
+          "number": 7,
+          "popularity": 3
+        },
+        {
+          "number": 8,
+          "popularity": 9
+        },
+        {
+          "number": 9,
+          "popularity": 6
+        },
+        {
+          "number": 10,
+          "popularity": 4
+        },
+        {
+          "number": 11,
+          "popularity": 7
+        },
+        {
+          "number": 12,
+          "popularity": 11
+        },
+        {
+          "number": 13,
+          "popularity": 12
+        },
+        {
+          "number": 14,
+          "popularity": 12
+        },
+        {
+          "number": 15,
+          "popularity": 9
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-25-NAR-oi-10-labo-relative-v2",
+      "observedAt": "2026-12-25T04:36:12+00:00",
+      "retrievedAt": "2026-12-25T04:36:34+00:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 11
+        },
+        {
+          "number": 2,
+          "popularity": 13
+        },
+        {
+          "number": 3,
+          "popularity": 7
+        },
+        {
+          "number": 4,
+          "popularity": 9
+        },
+        {
+          "number": 5,
+          "popularity": 8
+        },
+        {
+          "number": 6,
+          "popularity": 10
+        },
+        {
+          "number": 7,
+          "popularity": 6
+        },
+        {
+          "number": 9,
+          "popularity": 3
+        },
+        {
+          "number": 10,
+          "popularity": 2
+        },
+        {
+          "number": 11,
+          "popularity": 5
+        },
+        {
+          "number": 12,
+          "popularity": 1
+        },
+        {
+          "number": 13,
+          "popularity": 14
+        },
+        {
+          "number": 14,
+          "popularity": 12
+        },
+        {
+          "number": 15,
+          "popularity": 4
         }
       ]
     }
