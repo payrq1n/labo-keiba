@@ -164087,20 +164087,20 @@
     },
     {
       "forecastId": "2026-12-25-NAR-nagoya-03-labo-relative-v2",
-      "observedAt": "2026-12-25T02:34:12+00:00",
-      "retrievedAt": "2026-12-25T02:35:50+00:00",
+      "observedAt": "2026-12-25T03:24:13+00:00",
+      "retrievedAt": "2026-12-25T03:25:13+00:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 4
+          "popularity": 6
         },
         {
           "number": 2,
-          "popularity": 7
+          "popularity": 8
         },
         {
           "number": 3,
-          "popularity": 5
+          "popularity": 4
         },
         {
           "number": 4,
