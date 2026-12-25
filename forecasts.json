@@ -165601,8 +165601,8 @@
     },
     {
       "forecastId": "2026-12-25-NAR-urawa-08-labo-relative-v2",
-      "observedAt": "2026-12-25T03:34:13+00:00",
-      "retrievedAt": "2026-12-25T03:34:56+00:00",
+      "observedAt": "2026-12-25T05:40:12+00:00",
+      "retrievedAt": "2026-12-25T05:41:09+00:00",
       "ranks": [
         {
           "number": 1,
@@ -165610,15 +165610,15 @@
         },
         {
           "number": 2,
-          "popularity": 4
+          "popularity": 5
         },
         {
           "number": 3,
-          "popularity": 6
+          "popularity": 3
         },
         {
           "number": 4,
-          "popularity": 5
+          "popularity": 6
         },
         {
           "number": 5,
@@ -165630,7 +165630,7 @@
         },
         {
           "number": 7,
-          "popularity": 3
+          "popularity": 4
         }
       ]
     },
