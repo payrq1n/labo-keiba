@@ -133102,6 +133102,60 @@
           "place": 9
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-26-NAR-kochi-11-labo-relative-v2",
+      "settledAt": "2026-12-26T11:36:33+00:00",
+      "winnerNumbers": [
+        10
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F26&k_raceNo=11&k_babaCode=31",
+      "finishOrder": [
+        {
+          "number": 10,
+          "place": 1
+        },
+        {
+          "number": 11,
+          "place": 2
+        },
+        {
+          "number": 9,
+          "place": 3
+        },
+        {
+          "number": 3,
+          "place": 4
+        },
+        {
+          "number": 2,
+          "place": 5
+        },
+        {
+          "number": 7,
+          "place": 6
+        },
+        {
+          "number": 8,
+          "place": 7
+        },
+        {
+          "number": 12,
+          "place": 8
+        },
+        {
+          "number": 1,
+          "place": 9
+        },
+        {
+          "number": 6,
+          "place": 10
+        },
+        {
+          "number": 4,
+          "place": 11
+        }
+      ]
     }
   ],
   "marketPopularity": [
