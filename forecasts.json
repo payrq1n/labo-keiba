@@ -174650,12 +174650,12 @@
     },
     {
       "forecastId": "2026-12-26-JRA-hanshin-08-labo-relative-v2",
-      "observedAt": "2026-12-26T09:29:00+09:00",
-      "retrievedAt": "2026-12-26T09:33:31+09:00",
+      "observedAt": "2026-12-26T12:25:00+09:00",
+      "retrievedAt": "2026-12-26T12:26:20+09:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 3
+          "popularity": 2
         },
         {
           "number": 2,
@@ -174663,15 +174663,15 @@
         },
         {
           "number": 3,
-          "popularity": 5
-        },
-        {
-          "number": 4,
           "popularity": 6
         },
         {
+          "number": 4,
+          "popularity": 5
+        },
+        {
           "number": 5,
-          "popularity": 2
+          "popularity": 3
         },
         {
           "number": 6,
@@ -174679,7 +174679,7 @@
         },
         {
           "number": 7,
-          "popularity": 3
+          "popularity": 4
         }
       ]
     },
