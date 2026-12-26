@@ -129354,6 +129354,236 @@
           "place": 16
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-26-JRA-hanshin-01-labo-relative-v2",
+      "settledAt": "2026-12-26T01:32:24.444+00:00",
+      "winnerNumbers": [
+        14
+      ],
+      "sourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605070120261226/EB",
+      "finishOrder": [
+        {
+          "number": 14,
+          "place": 1
+        },
+        {
+          "number": 10,
+          "place": 2
+        },
+        {
+          "number": 4,
+          "place": 3
+        },
+        {
+          "number": 13,
+          "place": 4
+        },
+        {
+          "number": 12,
+          "place": 5
+        },
+        {
+          "number": 7,
+          "place": 6
+        },
+        {
+          "number": 8,
+          "place": 7
+        },
+        {
+          "number": 6,
+          "place": 8
+        },
+        {
+          "number": 1,
+          "place": 9
+        },
+        {
+          "number": 9,
+          "place": 10
+        },
+        {
+          "number": 5,
+          "place": 11
+        },
+        {
+          "number": 15,
+          "place": 12
+        },
+        {
+          "number": 11,
+          "place": 13
+        },
+        {
+          "number": 2,
+          "place": 14
+        },
+        {
+          "number": 3,
+          "place": 15
+        },
+        {
+          "number": 16,
+          "place": 16
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-26-JRA-nakayama-01-labo-relative-v2",
+      "settledAt": "2026-12-26T01:32:44.862+00:00",
+      "winnerNumbers": [
+        1
+      ],
+      "sourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605070120261226/0D",
+      "finishOrder": [
+        {
+          "number": 1,
+          "place": 1
+        },
+        {
+          "number": 14,
+          "place": 2
+        },
+        {
+          "number": 13,
+          "place": 3
+        },
+        {
+          "number": 9,
+          "place": 4
+        },
+        {
+          "number": 10,
+          "place": 5
+        },
+        {
+          "number": 5,
+          "place": 6
+        },
+        {
+          "number": 6,
+          "place": 7
+        },
+        {
+          "number": 16,
+          "place": 8
+        },
+        {
+          "number": 3,
+          "place": 9
+        },
+        {
+          "number": 12,
+          "place": 10
+        },
+        {
+          "number": 7,
+          "place": 11
+        },
+        {
+          "number": 15,
+          "place": 12
+        },
+        {
+          "number": 4,
+          "place": 13
+        },
+        {
+          "number": 8,
+          "place": 14
+        },
+        {
+          "number": 11,
+          "place": 15
+        },
+        {
+          "number": 2,
+          "place": 16
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-26-JRA-hanshin-02-labo-relative-v2",
+      "settledAt": "2026-12-26T01:32:57.203+00:00",
+      "winnerNumbers": [
+        3
+      ],
+      "sourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605070220261226/A0",
+      "finishOrder": [
+        {
+          "number": 3,
+          "place": 1
+        },
+        {
+          "number": 4,
+          "place": 2
+        },
+        {
+          "number": 15,
+          "place": 3
+        },
+        {
+          "number": 13,
+          "place": 4
+        },
+        {
+          "number": 1,
+          "place": 5
+        },
+        {
+          "number": 14,
+          "place": 6
+        },
+        {
+          "number": 8,
+          "place": 7
+        },
+        {
+          "number": 6,
+          "place": 8
+        },
+        {
+          "number": 16,
+          "place": 9
+        },
+        {
+          "number": 11,
+          "place": 10
+        },
+        {
+          "number": 9,
+          "place": 11
+        },
+        {
+          "number": 10,
+          "place": 12
+        },
+        {
+          "number": 18,
+          "place": 13
+        },
+        {
+          "number": 5,
+          "place": 14
+        },
+        {
+          "number": 2,
+          "place": 15
+        },
+        {
+          "number": 7,
+          "place": 16
+        },
+        {
+          "number": 17,
+          "place": 17
+        },
+        {
+          "number": 12,
+          "place": 18
+        }
+      ]
     }
   ],
   "marketPopularity": [
