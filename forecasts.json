@@ -176769,12 +176769,12 @@
     },
     {
       "forecastId": "2026-12-26-NAR-mizusawa-11-labo-relative-v2",
-      "observedAt": "2026-12-26T04:28:16+00:00",
-      "retrievedAt": "2026-12-26T04:28:58+00:00",
+      "observedAt": "2026-12-26T06:24:16+00:00",
+      "retrievedAt": "2026-12-26T06:25:42+00:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 4
+          "popularity": 6
         },
         {
           "number": 2,
@@ -176782,11 +176782,11 @@
         },
         {
           "number": 3,
-          "popularity": 11
+          "popularity": 10
         },
         {
           "number": 4,
-          "popularity": 8
+          "popularity": 4
         },
         {
           "number": 5,
@@ -176794,11 +176794,11 @@
         },
         {
           "number": 6,
-          "popularity": 5
+          "popularity": 7
         },
         {
           "number": 7,
-          "popularity": 6
+          "popularity": 5
         },
         {
           "number": 8,
@@ -176806,11 +176806,11 @@
         },
         {
           "number": 9,
-          "popularity": 7
+          "popularity": 8
         },
         {
           "number": 10,
-          "popularity": 10
+          "popularity": 11
         },
         {
           "number": 11,
