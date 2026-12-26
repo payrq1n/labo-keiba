@@ -172234,12 +172234,12 @@
     },
     {
       "forecastId": "2026-12-26-JRA-nakayama-04-labo-relative-v2",
-      "observedAt": "2026-12-26T09:31:00+09:00",
-      "retrievedAt": "2026-12-26T09:33:16+09:00",
+      "observedAt": "2026-12-26T10:23:00+09:00",
+      "retrievedAt": "2026-12-26T10:25:14+09:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 6
+          "popularity": 7
         },
         {
           "number": 2,
@@ -172255,7 +172255,7 @@
         },
         {
           "number": 5,
-          "popularity": 11
+          "popularity": 10
         },
         {
           "number": 6,
@@ -172267,11 +172267,11 @@
         },
         {
           "number": 8,
-          "popularity": 14
+          "popularity": 13
         },
         {
           "number": 9,
-          "popularity": 13
+          "popularity": 14
         },
         {
           "number": 10,
@@ -172279,15 +172279,15 @@
         },
         {
           "number": 11,
-          "popularity": 7
+          "popularity": 6
         },
         {
           "number": 12,
-          "popularity": 8
+          "popularity": 7
         },
         {
           "number": 13,
-          "popularity": 10
+          "popularity": 11
         },
         {
           "number": 14,
