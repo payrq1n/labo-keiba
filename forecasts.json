@@ -177974,8 +177974,8 @@
     },
     {
       "forecastId": "2026-12-26-NAR-kochi-06-labo-relative-v2",
-      "observedAt": "2026-12-26T05:32:16+00:00",
-      "retrievedAt": "2026-12-26T05:33:02+00:00",
+      "observedAt": "2026-12-26T07:36:16+00:00",
+      "retrievedAt": "2026-12-26T07:36:30+00:00",
       "ranks": [
         {
           "number": 1,
@@ -177983,23 +177983,23 @@
         },
         {
           "number": 2,
-          "popularity": 4
+          "popularity": 5
         },
         {
           "number": 3,
-          "popularity": 8
+          "popularity": 3
         },
         {
           "number": 4,
-          "popularity": 10
+          "popularity": 9
         },
         {
           "number": 5,
-          "popularity": 4
+          "popularity": 7
         },
         {
           "number": 6,
-          "popularity": 7
+          "popularity": 8
         },
         {
           "number": 7,
@@ -178015,7 +178015,7 @@
         },
         {
           "number": 10,
-          "popularity": 6
+          "popularity": 5
         }
       ]
     },
