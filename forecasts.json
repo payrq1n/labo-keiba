@@ -178595,8 +178595,8 @@
     },
     {
       "forecastId": "2026-12-26-NAR-saga-10-labo-relative-v2",
-      "observedAt": "2026-12-26T09:24:16+00:00",
-      "retrievedAt": "2026-12-26T09:25:50+00:00",
+      "observedAt": "2026-12-26T09:26:16+00:00",
+      "retrievedAt": "2026-12-26T09:28:02+00:00",
       "ranks": [
         {
           "number": 1,
@@ -178608,7 +178608,7 @@
         },
         {
           "number": 3,
-          "popularity": 6
+          "popularity": 5
         },
         {
           "number": 4,
