@@ -175927,8 +175927,8 @@
     },
     {
       "forecastId": "2026-12-26-NAR-mizusawa-08-labo-relative-v2",
-      "observedAt": "2026-12-26T03:28:16+00:00",
-      "retrievedAt": "2026-12-26T03:30:10+00:00",
+      "observedAt": "2026-12-26T04:40:16+00:00",
+      "retrievedAt": "2026-12-26T04:40:27+00:00",
       "ranks": [
         {
           "number": 1,
@@ -175944,7 +175944,7 @@
         },
         {
           "number": 4,
-          "popularity": 6
+          "popularity": 5
         },
         {
           "number": 5,
@@ -175960,7 +175960,7 @@
         },
         {
           "number": 8,
-          "popularity": 5
+          "popularity": 6
         },
         {
           "number": 9,
