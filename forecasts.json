@@ -186450,8 +186450,8 @@
     },
     {
       "forecastId": "2026-12-27-JRA-nakayama-10-labo-relative-v2",
-      "observedAt": "2026-12-27T09:32:00+09:00",
-      "retrievedAt": "2026-12-27T09:35:57+09:00",
+      "observedAt": "2026-12-27T13:40:00+09:00",
+      "retrievedAt": "2026-12-27T13:41:31+09:00",
       "ranks": [
         {
           "number": 1,
@@ -186487,11 +186487,11 @@
         },
         {
           "number": 9,
-          "popularity": 9
+          "popularity": 10
         },
         {
           "number": 10,
-          "popularity": 10
+          "popularity": 9
         },
         {
           "number": 11,
