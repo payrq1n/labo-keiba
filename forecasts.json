@@ -186619,8 +186619,8 @@
     },
     {
       "forecastId": "2026-12-27-JRA-nakayama-11-labo-relative-v2",
-      "observedAt": "2026-12-27T09:32:00+09:00",
-      "retrievedAt": "2026-12-27T09:35:15+09:00",
+      "observedAt": "2026-12-27T14:30:00+09:00",
+      "retrievedAt": "2026-12-27T14:30:46+09:00",
       "ranks": [
         {
           "number": 1,
@@ -186656,7 +186656,7 @@
         },
         {
           "number": 9,
-          "popularity": 14
+          "popularity": 15
         },
         {
           "number": 10,
@@ -186668,7 +186668,7 @@
         },
         {
           "number": 12,
-          "popularity": 15
+          "popularity": 14
         },
         {
           "number": 13,
@@ -188223,6 +188223,45 @@
         {
           "number": 11,
           "popularity": 9
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-27-NAR-saga-08-labo-relative-v2",
+      "observedAt": "2026-12-27T05:30:11+00:00",
+      "retrievedAt": "2026-12-27T05:30:21+00:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 1
+        },
+        {
+          "number": 2,
+          "popularity": 4
+        },
+        {
+          "number": 3,
+          "popularity": 6
+        },
+        {
+          "number": 4,
+          "popularity": 8
+        },
+        {
+          "number": 5,
+          "popularity": 3
+        },
+        {
+          "number": 6,
+          "popularity": 5
+        },
+        {
+          "number": 7,
+          "popularity": 2
+        },
+        {
+          "number": 8,
+          "popularity": 6
         }
       ]
     }
