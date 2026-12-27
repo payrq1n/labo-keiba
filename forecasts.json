@@ -85724,6 +85724,64 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/28&k_raceNo=4",
       "lockedAt": "2026-12-27T22:30:07+00:00"
+    },
+    {
+      "id": "2026-12-28-NAR-kasamatsu-05-labo-relative-v2",
+      "date": "2026-12-28",
+      "venue": "笠松",
+      "category": "NAR",
+      "raceNumber": 5,
+      "raceName": "一発屋じゃ終われない！Ｃ級選抜",
+      "startAt": "2026-12-28T12:30:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "④はC7の前走で③を上回り、C5での比較も僅差。③対抗、①⑤の先行競争が焦点。",
+      "countercase": "前半が緩く⑤が単騎なら④③に逆転可能。選抜条件、馬場・調教の欠測を考慮し確信度を上げない。",
+      "ranked": [
+        {
+          "number": 4,
+          "name": "クイーンズグリーン",
+          "reason": "12/17笠松1400不良C7で3着1.0差、③に1.1秒先着。12/4 C5も2.1差。",
+          "risk": "後方運びで①⑤が落ち着いて運ぶと届かない。"
+        },
+        {
+          "number": 3,
+          "name": "メイショウトサンコ",
+          "reason": "12/4同距離良C5で5着1.8差、④より0.3秒先着。11/6もC5で上がり39.1。",
+          "risk": "12/17 C7では④に1.1秒遅れ、後方固定の傾向。"
+        },
+        {
+          "number": 5,
+          "name": "ギアセカンド",
+          "reason": "11/19笠松1400良C10で3着1.9差、10/22は先頭からC8で4着1.4差。",
+          "risk": "約1か月空き、①との先行争いで終盤に甘くなる。"
+        },
+        {
+          "number": 1,
+          "name": "サートゥリア",
+          "reason": "11/19同距離良で2着1.1差、⑥に0.3秒先着。前から運べる。",
+          "risk": "近2走は3.2/4.7秒差、⑤が競れば粘り不安。"
+        },
+        {
+          "number": 2,
+          "name": "フェスティヴフリー",
+          "reason": "12/4笠松1400良の選抜で6着0.8差、⑥に1.3秒先着。",
+          "risk": "12/16 C13で3.4秒差、追走力と成績の振れ。"
+        },
+        {
+          "number": 7,
+          "name": "オドントグロッサム",
+          "reason": "10/22同距離良C5は2.9差、今回は53kg。",
+          "risk": "12/17 1580不良4.7差、前走から短縮で位置が取れるか。"
+        },
+        {
+          "number": 6,
+          "name": "ペティトール",
+          "reason": "11/19同距離良選抜5着1.4差、近走に接戦例。",
+          "risk": "12/16 C14は7着5.3差、差し脚再現が課題。"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/28&k_raceNo=5",
+      "lockedAt": "2026-12-27T22:30:48+00:00"
     }
   ],
   "results": [
