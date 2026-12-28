@@ -88824,6 +88824,88 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/29&k_raceNo=6",
       "lockedAt": "2026-12-28T23:29:05+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-mizusawa-06-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "水沢",
+      "category": "NAR",
+      "raceNumber": 6,
+      "raceName": "２歳",
+      "startAt": "2026-12-29T13:35:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "公式不良。②の重1300直接比較を優先、⑥⑤が僅差。距離延長と馬場差で不確実。 08:25公式メニュー：曇・不良、調教等未確認。オッズ不使用。",
+      "countercase": "②⑥④⑩競合なら⑤①、②内進路難なら⑥。850実績は距離換算しない。同日1400結果・体重未確認。",
+      "ranked": [
+        {
+          "number": 2,
+          "name": "ハイシエラ",
+          "reason": "重1300 0.4秒差2着、⑤⑥①④に先着",
+          "risk": "1400当地欄ゼロ、⑥との先行競合"
+        },
+        {
+          "number": 6,
+          "name": "ラディアントレイ",
+          "reason": "初当地重1300 0.6秒差3着、②に0.2秒差",
+          "risk": "延長、当地1走、先行競合"
+        },
+        {
+          "number": 5,
+          "name": "ガミラスマリアナ",
+          "reason": "重1300 0.7秒差4着、末40.2、53kg",
+          "risk": "稍比較で②④に負け、距離未知"
+        },
+        {
+          "number": 1,
+          "name": "ハルカノハル",
+          "reason": "重1400⑧に0.6秒先着、船橋1200不良0.9秒差4着",
+          "risk": "重1300 0.9秒差5着、後方位置"
+        },
+        {
+          "number": 9,
+          "name": "ラストフィールド",
+          "reason": "初当地850重0.1秒差2着、⑪に先着",
+          "risk": "550m延長、中央1700重5.2秒差"
+        },
+        {
+          "number": 7,
+          "name": "リバティサンライズ",
+          "reason": "初当地850稍0.4秒差2着、中央ダ1400経験",
+          "risk": "中央ダ1400良3.4秒差、延長不明"
+        },
+        {
+          "number": 4,
+          "name": "リュウノファイアー",
+          "reason": "稍1300②に0.1秒差、⑤先着",
+          "risk": "重1300 1.8秒差7着、1400未知"
+        },
+        {
+          "number": 11,
+          "name": "コイコイ",
+          "reason": "重1300で⑤に0.5秒差、52kg",
+          "risk": "850で⑨に大差敗戦、経験薄い"
+        },
+        {
+          "number": 8,
+          "name": "コハルキック",
+          "reason": "50kg、重1400の実走履歴",
+          "risk": "①に0.6秒負け、重1300 2.5秒差"
+        },
+        {
+          "number": 10,
+          "name": "ピカンチチェリー",
+          "reason": "門別1000差し1.2秒差",
+          "risk": "当地重1400 3.1秒差、末44.2"
+        },
+        {
+          "number": 3,
+          "name": "ラブドラゴン",
+          "reason": "850新馬4着の経験",
+          "risk": "1300重3.7秒差9着、⑤⑥敗戦、延長"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/29&k_raceNo=6",
+      "lockedAt": "2026-12-28T23:29:17+00:00"
     }
   ],
   "results": [
