@@ -87766,6 +87766,70 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026/12/29&k_raceNo=2",
       "lockedAt": "2026-12-28T22:30:57+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-sonoda-03-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "園田",
+      "category": "NAR",
+      "raceNumber": 3,
+      "raceName": "Ｃ２二３歳以上",
+      "startAt": "2026-12-29T11:40:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "⑧の同級・同距離安定を評価。②の中団差し、⑤⑦の先行も候補。 当日馬場・調教等未確認、オッズ不使用。",
+      "countercase": "⑧⑤⑦が競れば②④、⑧が進路を失えば②⑤。園田2Rが先に確定していれば位置と時計を確認するが当日馬場・体重・調教・馬具未確認。",
+      "ranked": [
+        {
+          "number": 8,
+          "name": "ヒデガミクィーン",
+          "reason": "距離8走2勝2着2回3着2回、12/9重C2二0.3秒差2着",
+          "risk": "⑤⑦②と先行競合、位置を失うと不安"
+        },
+        {
+          "number": 2,
+          "name": "パイザナンバー",
+          "reason": "12/11重C2二0.2秒差3着、11/4⑥先着",
+          "risk": "⑧が単独なら届かない"
+        },
+        {
+          "number": 5,
+          "name": "エーチャン",
+          "reason": "良1400C2三0.2秒差2着、C3一勝ち",
+          "risk": "C2二1.3秒差、先行競合"
+        },
+        {
+          "number": 7,
+          "name": "フォーウィンド",
+          "reason": "同距離4勝、10/29逃げ勝ち、④と僅差",
+          "risk": "⑤⑧②との位置取り"
+        },
+        {
+          "number": 4,
+          "name": "ウィスピースノー",
+          "reason": "C2二⑦の上がりより0.8秒速く先着",
+          "risk": "12/18⑥に0.1秒負け、後方位置"
+        },
+        {
+          "number": 1,
+          "name": "サイモンエクセラー",
+          "reason": "C2一の経験4走、同距離2着経験",
+          "risk": "近4走5〜10着、末脚不安"
+        },
+        {
+          "number": 3,
+          "name": "ワンダーシャッフル",
+          "reason": "C2一1400重1.4秒差、相手緩和を検討",
+          "risk": "中央芝の比較不可、位置低い"
+        },
+        {
+          "number": 6,
+          "name": "ブルームワルツ",
+          "reason": "12/18稍C2三④に0.1秒先着",
+          "risk": "②に1.4秒負け、近走大敗も"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=3",
+      "lockedAt": "2026-12-28T22:31:36+00:00"
     }
   ],
   "results": [
