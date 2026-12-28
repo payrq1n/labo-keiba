@@ -88444,6 +88444,70 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=5",
       "lockedAt": "2026-12-28T23:27:33+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-kasamatsu-05-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "笠松",
+      "category": "NAR",
+      "raceNumber": 5,
+      "raceName": "笠松所属馬限定 専門紙記者選抜 笠松ラボシリーズ 逃げ馬集めてみたＣ級選抜",
+      "startAt": "2026-12-29T12:55:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "逃げ馬選抜の構成下でも⑥のクラス比較を上位。④⑦の控える形を反証。別の事前登録検証は変更しない。 当日馬場未発表、調教等未確認。オッズ不使用。",
+      "countercase": "先行競合なら④⑦⑤、⑥単独なら残る。④の復調未確認。R2/R4の結果で参考にするが、極端な構成を他競走へ外挿しない。",
+      "ranked": [
+        {
+          "number": 6,
+          "name": "オパールテソーロ",
+          "reason": "不良C級選抜1秒差4着、②に2.4秒先着、1580C7稍1.2秒差3着",
+          "risk": "先頭取れない形の裏付け不足、未勝利"
+        },
+        {
+          "number": 4,
+          "name": "スーパーカルメン",
+          "reason": "C12良0.4秒差2着、番手から進出、①⑦先着",
+          "risk": "直近良6秒差、末45.2原因未確認"
+        },
+        {
+          "number": 7,
+          "name": "ヤングジャガー",
+          "reason": "C12良1.1秒差3着、4-3-3-1の進出",
+          "risk": "④に0.7秒差、57kg、過去稍で失速"
+        },
+        {
+          "number": 5,
+          "name": "ケンブリッジサクラ",
+          "reason": "C16良・C13稍各1.3秒差4着、①先着、番手可能",
+          "risk": "末41〜42秒、競合"
+        },
+        {
+          "number": 2,
+          "name": "ミスマリーゴールド",
+          "reason": "不良C13 0.4秒差2着逃げ",
+          "risk": "C9・選抜3.4・3.5秒差、⑥に敗戦"
+        },
+        {
+          "number": 8,
+          "name": "ゴーゴーエイミー",
+          "reason": "当地初戦良C13 2.2秒差3着、門別1000 0.2・0.3秒差3着",
+          "risk": "距離持続と当地サンプル1戦"
+        },
+        {
+          "number": 3,
+          "name": "アイアンロッキー",
+          "reason": "名古屋重1400で前を取った経験、53kg",
+          "risk": "転入初、5か月半休養、1.4〜2.6秒差"
+        },
+        {
+          "number": 1,
+          "name": "スマイルホップ",
+          "reason": "内枠からハナを取る履歴",
+          "risk": "直近4走3.1〜4.8秒差、④⑦⑤に大差敗戦"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/29&k_raceNo=5",
+      "lockedAt": "2026-12-28T23:27:46+00:00"
     }
   ],
   "results": [
