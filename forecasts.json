@@ -87532,6 +87532,82 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=2",
       "lockedAt": "2026-12-28T22:30:12+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-mizusawa-02-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "水沢",
+      "category": "NAR",
+      "raceNumber": 2,
+      "raceName": "Ｃ２",
+      "startAt": "2026-12-29T11:15:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "④の①との直接比較を優先。①⑤⑨も差の小さい候補。 当日馬場・調教等未確認、オッズ不使用。",
+      "countercase": "④⑥⑧①が競れば⑤⑨、⑥が単独なら浮上。R1確定後の同距離位置を参照可能だが一戦で偏向断定しない。当日体重・調教・馬具未確認。",
+      "ranked": [
+        {
+          "number": 4,
+          "name": "アワソング",
+          "reason": "不良850で49.9、①に0.4秒先着。当地2走1勝2着1回",
+          "risk": "⑥⑧との逃げ争い"
+        },
+        {
+          "number": 1,
+          "name": "ゴールドサイカ",
+          "reason": "12/20重50.9で⑤⑧②先着",
+          "risk": "④に0.4秒負け、早い競合"
+        },
+        {
+          "number": 5,
+          "name": "マケン",
+          "reason": "850で16走6勝、①に0.2秒差、控える形も可能",
+          "risk": "前が楽なら届かない"
+        },
+        {
+          "number": 9,
+          "name": "アロウカリア",
+          "reason": "850で6勝、重2連勝で番手も可能",
+          "risk": "外枠、別組時計の直接比較不可"
+        },
+        {
+          "number": 6,
+          "name": "ホカミテダメ",
+          "reason": "重850で2連勝、先頭で押し切る",
+          "risk": "11/16⑤に0.7秒負け、逃げ競合"
+        },
+        {
+          "number": 8,
+          "name": "ウロンブランカ",
+          "reason": "12/8③⑦に0.1秒先着",
+          "risk": "12/20①⑤に敗戦、先行競合"
+        },
+        {
+          "number": 3,
+          "name": "ティンクルバレット",
+          "reason": "12/8⑧と0.1秒差、1400重0.6秒差2着",
+          "risk": "短縮で序盤の位置確保が鍵"
+        },
+        {
+          "number": 7,
+          "name": "ラブデウザ",
+          "reason": "12/8⑧と0.1秒差、850への短縮は反証",
+          "risk": "1400直近4.8秒差、850裏付け少"
+        },
+        {
+          "number": 2,
+          "name": "ロッサヴィール",
+          "reason": "C1同距離4着1.2秒差",
+          "risk": "①に1.1秒差、後方で届きにくい"
+        },
+        {
+          "number": 10,
+          "name": "アイノプライム",
+          "reason": "盛岡1400の2戦5着0.8・0.9秒差",
+          "risk": "約5.5か月休養、当地850証拠薄い"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/29&k_raceNo=2",
+      "lockedAt": "2026-12-28T22:30:27+00:00"
     }
   ],
   "results": [
