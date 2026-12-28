@@ -87468,6 +87468,70 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=1",
       "lockedAt": "2026-12-28T22:29:30+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-sonoda-02-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "園田",
+      "category": "NAR",
+      "raceNumber": 2,
+      "raceName": "Ｃ２三３歳以上",
+      "startAt": "2026-12-29T11:10:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "⑧の先行実績を軸に①⑦を上位。昇級と同型の存在から確信度は低い。 当日馬場・調教等未確認、オッズ不使用。",
+      "countercase": "⑧⑦③が競れば①④へ逆転、場況と当日体重・調教・馬具未確認。前の820mを1400mに直結しない。",
+      "ranked": [
+        {
+          "number": 8,
+          "name": "フッカツラヴ",
+          "reason": "重1400 C3三で1.6秒差逃げ切り。直近4走すべて先頭で連対3回",
+          "risk": "昇級と⑦③の先行競合"
+        },
+        {
+          "number": 1,
+          "name": "ララテロワール",
+          "reason": "C3一で中団から勝利、C2一の経験あり",
+          "risk": "C2一では1.8・2.7秒差"
+        },
+        {
+          "number": 7,
+          "name": "ピロコギガマックス",
+          "reason": "12/16 C2二で⑥に2.2秒先着、C3二勝ち",
+          "risk": "逃げ競りと終い失速"
+        },
+        {
+          "number": 2,
+          "name": "ゲンタツ",
+          "reason": "C3一を先行から0.5秒差勝ち",
+          "risk": "C2一では4.1・2.6秒差"
+        },
+        {
+          "number": 5,
+          "name": "アビル",
+          "reason": "C3一0.1秒差勝ち、1700逃げ2着",
+          "risk": "C2三1.3秒差、先行競合"
+        },
+        {
+          "number": 4,
+          "name": "アラタマオーソ",
+          "reason": "C2三1.2秒差4着、10/8まくり勝ち",
+          "risk": "後方で前残りなら届かず"
+        },
+        {
+          "number": 3,
+          "name": "テイケイホロムア",
+          "reason": "C3一0.4秒差3着、逃げ0.6秒差4着",
+          "risk": "昇級と同型競合"
+        },
+        {
+          "number": 6,
+          "name": "ヨキカナ",
+          "reason": "門別1200重0.7秒差3着",
+          "risk": "当地1400で⑦に2.2秒負け"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=2",
+      "lockedAt": "2026-12-28T22:30:12+00:00"
     }
   ],
   "results": [
