@@ -88280,6 +88280,82 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/29&k_raceNo=4",
       "lockedAt": "2026-12-28T23:26:37+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-oi-04-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "大井",
+      "category": "NAR",
+      "raceNumber": 4,
+      "raceName": "フロイデ賞Ｃ１九 十",
+      "startAt": "2026-12-29T12:35:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "④中央での能力を条件付き評価。当地同条件は⑥⑧が上位で、④は状態不確実。 当日馬場未発表、調教等未確認。オッズ不使用。",
+      "countercase": "④休養・場替わりで適応しなければ⑥⑧、⑩が楽なら先行残り。体重・調教・馬場未確認、能力の断定はしない。",
+      "ranked": [
+        {
+          "number": 4,
+          "name": "サンドオブエテル",
+          "reason": "中央ダート1600不良1勝クラス勝ち、2勝クラス経験",
+          "risk": "初大井・4/18以来休養、時計直接転用不可"
+        },
+        {
+          "number": 6,
+          "name": "ジューンバタフライ",
+          "reason": "11/30重C1七八で⑧⑩⑦②⑨先着、上がり40.0",
+          "risk": "同距離勝ちなし、後方位置"
+        },
+        {
+          "number": 8,
+          "name": "アンリミテッド",
+          "reason": "重C1で⑥に0.1秒差、⑩②に2戦先着",
+          "risk": "まくりの消耗、距離勝ちなし"
+        },
+        {
+          "number": 3,
+          "name": "グラスハーティー",
+          "reason": "中央1600良未勝利2着、初大井1400 C2 0.3秒差2着",
+          "risk": "C1強化、内1600追走"
+        },
+        {
+          "number": 5,
+          "name": "エキゾチックガール",
+          "reason": "大井1600良C2 0.1秒差2着、末39.0",
+          "risk": "相手強化、後方で届かない"
+        },
+        {
+          "number": 10,
+          "name": "バレアレス",
+          "reason": "大井1600で4勝、重C1二走②先着",
+          "risk": "⑧に約0.3秒負け、先行競合"
+        },
+        {
+          "number": 7,
+          "name": "エイシンマクルーベ",
+          "reason": "名古屋1700不良B1b勝ち、2100A5 4着",
+          "risk": "初大井C1 1.7秒差、⑥⑧⑩に敗戦"
+        },
+        {
+          "number": 9,
+          "name": "マウリノ",
+          "reason": "10/7良C1 0.1秒差3着で⑩に先着",
+          "risk": "前走6.9秒差、末46.0。原因未確認"
+        },
+        {
+          "number": 2,
+          "name": "パルマシェール",
+          "reason": "3歳1600稍3着",
+          "risk": "重C1近2走3.1・5.2秒差、先行失速"
+        },
+        {
+          "number": 1,
+          "name": "カフジペンタゴン",
+          "reason": "1650重3着1.7秒差、C1上位から組下がり",
+          "risk": "1/15以来休養、1600後方大敗"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026/12/29&k_raceNo=4",
+      "lockedAt": "2026-12-28T23:26:50+00:00"
     }
   ],
   "results": [
