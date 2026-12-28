@@ -87976,6 +87976,88 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/29&k_raceNo=3",
       "lockedAt": "2026-12-28T22:32:10+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-oi-03-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "大井",
+      "category": "NAR",
+      "raceNumber": 3,
+      "raceName": "エスポワール賞２歳三 四",
+      "startAt": "2026-12-29T12:00:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "⑥門別での直接比較と近走を優先。当地適性が既知の③⑩は逆転余地。 当日馬場・調教等未確認、オッズ不使用。",
+      "countercase": "⑥の場替わり失敗なら③⑩、①⑦が楽なら前残り、外⑪先行も反証。休養馬の体重・調教・馬具と当日馬場未確認。",
+      "ranked": [
+        {
+          "number": 6,
+          "name": "カセノイーグル",
+          "reason": "門別1200稍・良2連勝、③⑩直接先着、認定1700 0.8秒差4着",
+          "risk": "初大井の砂・クラス・位置取り"
+        },
+        {
+          "number": 3,
+          "name": "ベイビーノンチャン",
+          "reason": "大井良二三4着、⑩に0.2秒先着、末37.2",
+          "risk": "⑥には門別で負け、後方位置"
+        },
+        {
+          "number": 10,
+          "name": "クレイファントム",
+          "reason": "当地良二三で③と0.2秒差、先行差し双方",
+          "risk": "門別で⑥③に敗戦、重で1.7秒差"
+        },
+        {
+          "number": 11,
+          "name": "ドリームパッション",
+          "reason": "門別認定1200良同タイム2着、1100逃げ勝ち",
+          "risk": "初大井、約3か月休養"
+        },
+        {
+          "number": 1,
+          "name": "ベイビーパーティー",
+          "reason": "当地良三四1.1秒差4着、不良0.6秒差2着",
+          "risk": "約2.5か月休養と⑤⑦の競合"
+        },
+        {
+          "number": 4,
+          "name": "ミライヘノヒロイン",
+          "reason": "当地良四五0.5秒差3着、②⑧先着、門別逃げ勝ち",
+          "risk": "相手強化、先行競合"
+        },
+        {
+          "number": 7,
+          "name": "ポムタン",
+          "reason": "当地重五六2着、番手から末37.5",
+          "risk": "1.4秒差、相手強化、同型"
+        },
+        {
+          "number": 9,
+          "name": "レディオガール",
+          "reason": "門別認定1100勝ち、当地1200稍0.9秒差",
+          "risk": "当地9着、短縮への対応"
+        },
+        {
+          "number": 8,
+          "name": "レモンサワー",
+          "reason": "当地良四五0.8秒差5着、②先着",
+          "risk": "④に0.3秒負け、後方から1200"
+        },
+        {
+          "number": 5,
+          "name": "ビヨンド",
+          "reason": "稍1200下位六0.2秒差2着、逃げ",
+          "risk": "約3.5か月休養、同型競合"
+        },
+        {
+          "number": 2,
+          "name": "ゴートゥービッツン",
+          "reason": "中央札幌芝1200良3着",
+          "risk": "大井ダート2戦大敗、芝を直接転用不可"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026/12/29&k_raceNo=3",
+      "lockedAt": "2026-12-28T22:32:26+00:00"
     }
   ],
   "results": [
