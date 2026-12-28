@@ -192715,8 +192715,8 @@
     },
     {
       "forecastId": "2026-12-28-NAR-oi-05-labo-relative-v2",
-      "observedAt": "2026-12-28T05:30:09+00:00",
-      "retrievedAt": "2026-12-28T05:30:25+00:00",
+      "observedAt": "2026-12-28T07:36:09+00:00",
+      "retrievedAt": "2026-12-28T07:36:32+00:00",
       "ranks": [
         {
           "number": 1,
@@ -192728,7 +192728,7 @@
         },
         {
           "number": 3,
-          "popularity": 6
+          "popularity": 7
         },
         {
           "number": 4,
@@ -192736,7 +192736,7 @@
         },
         {
           "number": 5,
-          "popularity": 7
+          "popularity": 6
         },
         {
           "number": 6,
@@ -192760,7 +192760,7 @@
         },
         {
           "number": 11,
-          "popularity": 9
+          "popularity": 10
         }
       ]
     },
