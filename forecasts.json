@@ -88128,6 +88128,70 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=4",
       "lockedAt": "2026-12-28T23:26:10+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-kasamatsu-04-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "笠松",
+      "category": "NAR",
+      "raceNumber": 4,
+      "raceName": "丸田記念賞 丸田記念Ｃ１２",
+      "startAt": "2026-12-29T12:25:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "⑤の同条件比較を重視。②⑦が中団からの次点。 当日馬場未発表、調教等未確認。オッズ不使用。",
+      "countercase": "⑤進路難なら②⑦、①④⑧の競りも⑤に影響。R2同距離前の結果と当日状態未確認。",
+      "ranked": [
+        {
+          "number": 5,
+          "name": "ドロンパ",
+          "reason": "稍1400 C16 2.4秒差勝ち、1580C10 0.6秒差、①③⑥に先着",
+          "risk": "11/2重6着、相手強化・先行圧"
+        },
+        {
+          "number": 2,
+          "name": "サツキマーメイド",
+          "reason": "1400良C15 3着、稍C11で⑦先着、③⑥にも先着",
+          "risk": "勝ちなし、後方位置"
+        },
+        {
+          "number": 7,
+          "name": "フックセンチョウ",
+          "reason": "当地2戦目1400良0.4秒差2着",
+          "risk": "②に0.7秒差敗戦、昇級"
+        },
+        {
+          "number": 1,
+          "name": "ウィッシュリスト",
+          "reason": "800前走逃げ勝ち、1400実績もある",
+          "risk": "⑤に重0.6・稍3.6秒差負け、距離延長"
+        },
+        {
+          "number": 6,
+          "name": "トーセンパッソ",
+          "reason": "1400旧5勝",
+          "risk": "直近4戦2.1〜5秒差、⑤②③に敗戦"
+        },
+        {
+          "number": 8,
+          "name": "ドナドナ",
+          "reason": "1400で先頭を取れる",
+          "risk": "C9/C11で2.9〜6秒差、末脚失速"
+        },
+        {
+          "number": 3,
+          "name": "ヒルノマース",
+          "reason": "1400旧4勝、1580から短縮",
+          "risk": "直近C15 5.3秒差、②に3秒負け"
+        },
+        {
+          "number": 4,
+          "name": "ヤマトノヒカリ",
+          "reason": "門別1000で1.2秒差3着",
+          "risk": "笠松1400初戦5.6秒差、終い44.8"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/29&k_raceNo=4",
+      "lockedAt": "2026-12-28T23:26:24+00:00"
     }
   ],
   "results": [
