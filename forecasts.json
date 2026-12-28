@@ -88508,6 +88508,94 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/29&k_raceNo=5",
       "lockedAt": "2026-12-28T23:27:46+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-mizusawa-05-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "水沢",
+      "category": "NAR",
+      "raceNumber": 5,
+      "raceName": "Ｃ２五組",
+      "startAt": "2026-12-29T13:05:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "公式不良。⑩の上級組比較と終いを支持、④②⑨は僅差の相手。重の好走を不良に直結させない。 08:25公式メニュー：曇・不良、調教等未確認。オッズ不使用。",
+      "countercase": "④⑫が楽なら前残り、⑩の後方進路難なら②④⑨。R3〜4の同距離確定結果・体重等未確認。",
+      "ranked": [
+        {
+          "number": 10,
+          "name": "エールヴァーゲ",
+          "reason": "重1400四組0.5秒差5着、三組で①先着、末39.2/38.8",
+          "risk": "後方位置、不良転用未知"
+        },
+        {
+          "number": 4,
+          "name": "ホリーアン",
+          "reason": "重1400六組0.9秒差3着、②に0.2秒先着、盛岡二組0.4秒差2着",
+          "risk": "先行競合と昇級"
+        },
+        {
+          "number": 2,
+          "name": "ノボキセキ",
+          "reason": "水沢6戦2着2回3着2回、重1400④と僅差",
+          "risk": "前残りで届かない"
+        },
+        {
+          "number": 9,
+          "name": "サムライタイム",
+          "reason": "重五組0.2秒差2着、三組で①⑪先着、52kg",
+          "risk": "前走2.4秒差、位置低下"
+        },
+        {
+          "number": 5,
+          "name": "シアワセノランプ",
+          "reason": "七組1400重0.1秒差2着、1300稍勝ち⑫先着",
+          "risk": "五組強化、1400未勝利"
+        },
+        {
+          "number": 12,
+          "name": "イケイケルノワール",
+          "reason": "1300稍逃げ0.7秒差勝ち、五組で⑨と同タイム",
+          "risk": "末42.4、先行競合"
+        },
+        {
+          "number": 11,
+          "name": "フラワーカンパニー",
+          "reason": "重四組1.6秒差6着で①先着、盛岡稍四組2着",
+          "risk": "三組で⑨①に敗れ、当地距離未連対"
+        },
+        {
+          "number": 1,
+          "name": "ボグラーモデル",
+          "reason": "上位三・四組から組下がり",
+          "risk": "⑨⑪⑩に敗戦、末40〜41秒"
+        },
+        {
+          "number": 6,
+          "name": "ドルチェヴィータ",
+          "reason": "50kg、五組で⑦③に先着",
+          "risk": "⑫⑨に1秒差、三組で⑩に敗戦"
+        },
+        {
+          "number": 7,
+          "name": "メイショウオタモイ",
+          "reason": "重1300九組逃げ勝ち",
+          "risk": "近1400で4.5・4.7秒差、持続弱い"
+        },
+        {
+          "number": 3,
+          "name": "フォーレ",
+          "reason": "4月1300同タイム2着",
+          "risk": "約7か月休養、復帰1400 5.4秒差"
+        },
+        {
+          "number": 8,
+          "name": "ウェズン",
+          "reason": "850・1000の出走経験",
+          "risk": "直近4走1.2〜2.4秒差、1400未連対、550m延長"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/29&k_raceNo=5",
+      "lockedAt": "2026-12-28T23:28:00+00:00"
     }
   ],
   "results": [
