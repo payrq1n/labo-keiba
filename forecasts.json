@@ -87216,6 +87216,70 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/29&k_raceNo=1",
       "lockedAt": "2026-12-28T22:26:55+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-kasamatsu-01-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "笠松",
+      "category": "NAR",
+      "raceNumber": 1,
+      "raceName": "２歳５組",
+      "startAt": "2026-12-29T10:45:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "②エンテンガビ。門別の短距離実績を重視、⑤⑧は先手の選択肢。 当日馬場・調教等未確認、オッズ不使用。",
+      "countercase": "⑤⑧が競り合わず先行できれば⑤か⑧逆転。②の転入・出脚・当日馬場が不明。①の能力試験は実戦と別。",
+      "ranked": [
+        {
+          "number": 2,
+          "name": "エンテンガビ",
+          "reason": "門別1000重3着0.6差、1100稍5着0.8差で先行4番手。",
+          "risk": "笠松800の適応・転入は未確認。"
+        },
+        {
+          "number": 5,
+          "name": "オケアニディマーレ",
+          "reason": "門別1000良3着0.6差、先行2番手。",
+          "risk": "稍重4着1.7差、同場800適性不明。"
+        },
+        {
+          "number": 8,
+          "name": "アヤサンホープ",
+          "reason": "門別1000稍1-1で0.9差、12/17笠松1400で④と同時計。",
+          "risk": "800では末脚の逆転余地が短い。"
+        },
+        {
+          "number": 3,
+          "name": "ヴァンヴァンヴァン",
+          "reason": "12/17不良1400で1.3差3着、⑥に大差先着。",
+          "risk": "大幅短縮で出脚が課題。"
+        },
+        {
+          "number": 4,
+          "name": "アイファービャッコ",
+          "reason": "12/17不良1400先行し⑧同時計4着。",
+          "risk": "笠松800良で3.3差6着、1400先頭を再現できるとは限らない。"
+        },
+        {
+          "number": 6,
+          "name": "アップエンペラー",
+          "reason": "カードの笠松800最速52.0。",
+          "risk": "1400では③④に敗戦続き。"
+        },
+        {
+          "number": 7,
+          "name": "ダンクバール",
+          "reason": "門別1000良で先行3-4番手経験。",
+          "risk": "1.9差9着、笠松1400も④⑧に敗戦。"
+        },
+        {
+          "number": 1,
+          "name": "シアワセニナリタイ",
+          "reason": "12/18公式能力試験・1400重1:36.4で5頭5着合格。",
+          "risk": "実戦0、能力試験を800の出脚・時計に換算しない。"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/29&k_raceNo=1",
+      "lockedAt": "2026-12-28T22:27:41+00:00"
     }
   ],
   "results": [
