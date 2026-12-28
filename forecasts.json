@@ -88058,6 +88058,76 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026/12/29&k_raceNo=3",
       "lockedAt": "2026-12-28T22:32:26+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-sonoda-04-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "園田",
+      "category": "NAR",
+      "raceNumber": 4,
+      "raceName": "ＳＯＮＯＤＡブレイクタイム競馬 ニコン賞Ｃ３二３歳以上",
+      "startAt": "2026-12-29T12:10:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "③の同級着差安定を評価、⑤⑥が相手。⑨は能力試験のみで不確実。 当日馬場未発表、調教等未確認。オッズ不使用。",
+      "countercase": "②④⑦が楽なら⑦④、競合なら⑤⑥。園田1400先の結果・当日馬体等を確認するまでは低確信。",
+      "ranked": [
+        {
+          "number": 3,
+          "name": "イテマエバファロー",
+          "reason": "C3三稍1400 0.8秒差、重1.1秒差3着、C3二1秒差",
+          "risk": "後方からの進出、前残りでは届かない"
+        },
+        {
+          "number": 5,
+          "name": "イセベイ",
+          "reason": "11/6 C3二稍0.1秒差2着、54kg",
+          "risk": "近2走2.2・3.5秒差"
+        },
+        {
+          "number": 6,
+          "name": "シロノクミキョク",
+          "reason": "①に稍1400で0.5秒先着、52kg",
+          "risk": "1400勝ちなし、後方位置"
+        },
+        {
+          "number": 8,
+          "name": "アスクサヴァイバル",
+          "reason": "1400 C3二重0.8秒差5着",
+          "risk": "C2C3では3.6秒差、位置取り不安"
+        },
+        {
+          "number": 1,
+          "name": "レンガノコブタサン",
+          "reason": "1870重3着、④に1400で先着",
+          "risk": "⑥に負け、短縮で追走懸念"
+        },
+        {
+          "number": 7,
+          "name": "アブラカタブラ",
+          "reason": "1870重先行4着、①に0.2秒差",
+          "risk": "1400勝ちなし、近1230・820大敗"
+        },
+        {
+          "number": 4,
+          "name": "スバラシイヒビ",
+          "reason": "当地1400計12勝",
+          "risk": "近4走のうち2走3秒超、①に0.9秒負け"
+        },
+        {
+          "number": 2,
+          "name": "アルザード",
+          "reason": "C3三稍逃げの履歴",
+          "risk": "1.7秒差9着、近2走3秒超"
+        },
+        {
+          "number": 9,
+          "name": "モーニンググロリー",
+          "reason": "11/24西脇1200重能力試験1:20.5合格、519kg",
+          "risk": "初出走、試験を競走時計と同一視せず、位置・距離未確認"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=4",
+      "lockedAt": "2026-12-28T23:26:10+00:00"
     }
   ],
   "results": [
