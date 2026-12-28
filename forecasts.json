@@ -87608,6 +87608,70 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/29&k_raceNo=2",
       "lockedAt": "2026-12-28T22:30:27+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-kasamatsu-02-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "笠松",
+      "category": "NAR",
+      "raceNumber": 2,
+      "raceName": "２歳４組",
+      "startAt": "2026-12-29T11:20:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "当地同距離の⑧⑤を上位、④の相手水準を評価。 当日馬場・調教等未確認、オッズ不使用。",
+      "countercase": "⑧⑤②が前を争えば④③、⑧が進出失敗なら⑤。良馬場への転用、当日体重・調教・馬具は未確認。800mのR1だけで1400傾向を決めない。",
+      "ranked": [
+        {
+          "number": 8,
+          "name": "ドリームパラダイス",
+          "reason": "12/17不良1400で0.9秒差3着、③①に先着",
+          "risk": "⑤と競る場合、良1400未確認"
+        },
+        {
+          "number": 5,
+          "name": "エムティグレース",
+          "reason": "笠松2戦3着、12/3良で③⑦に先着",
+          "risk": "⑧との先行競合"
+        },
+        {
+          "number": 4,
+          "name": "エムワンスライス",
+          "reason": "11/20同距離2組3着、③に3.1秒先着",
+          "risk": "12/2下位条件でも1.2秒差5着"
+        },
+        {
+          "number": 2,
+          "name": "サブメルジュ",
+          "reason": "門別1700良4着1秒差、1200稍0.8秒差",
+          "risk": "笠松1400の比較不足"
+        },
+        {
+          "number": 3,
+          "name": "ハーフサイズ",
+          "reason": "12/17末40.8、12/3⑤に0.7秒差",
+          "risk": "前半位置が悪く1400未勝利"
+        },
+        {
+          "number": 1,
+          "name": "ウサギイモウト",
+          "reason": "12/2良1400下位条件1.8秒差3着",
+          "risk": "直近⑧③に大差負け"
+        },
+        {
+          "number": 6,
+          "name": "ナガイアイダ",
+          "reason": "門別1700で⑧に1.5秒先着",
+          "risk": "笠松転入後7.5秒差"
+        },
+        {
+          "number": 7,
+          "name": "ノースバレリーナ",
+          "reason": "920で4着",
+          "risk": "12/3笠松1400で⑤③に大敗"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/29&k_raceNo=2",
+      "lockedAt": "2026-12-28T22:30:43+00:00"
     }
   ],
   "results": [
