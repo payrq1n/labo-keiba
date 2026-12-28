@@ -191477,6 +191477,84 @@
           "popularity": 6
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-28-NAR-kasamatsu-01-labo-relative-v2",
+      "observedAt": "2026-12-28T01:24:08+00:00",
+      "retrievedAt": "2026-12-28T01:25:26+00:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 2
+        },
+        {
+          "number": 2,
+          "popularity": 5
+        },
+        {
+          "number": 3,
+          "popularity": 4
+        },
+        {
+          "number": 4,
+          "popularity": 8
+        },
+        {
+          "number": 5,
+          "popularity": 7
+        },
+        {
+          "number": 6,
+          "popularity": 6
+        },
+        {
+          "number": 7,
+          "popularity": 3
+        },
+        {
+          "number": 8,
+          "popularity": 1
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-28-NAR-kasamatsu-02-labo-relative-v2",
+      "observedAt": "2026-12-28T01:24:08+00:00",
+      "retrievedAt": "2026-12-28T01:25:26+00:00",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 4
+        },
+        {
+          "number": 2,
+          "popularity": 7
+        },
+        {
+          "number": 3,
+          "popularity": 5
+        },
+        {
+          "number": 4,
+          "popularity": 5
+        },
+        {
+          "number": 5,
+          "popularity": 2
+        },
+        {
+          "number": 6,
+          "popularity": 1
+        },
+        {
+          "number": 7,
+          "popularity": 3
+        },
+        {
+          "number": 8,
+          "popularity": 7
+        }
+      ]
     }
   ]
 }
