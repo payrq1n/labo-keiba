@@ -88596,6 +88596,88 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/29&k_raceNo=5",
       "lockedAt": "2026-12-28T23:28:00+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-oi-05-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "大井",
+      "category": "NAR",
+      "raceNumber": 5,
+      "raceName": "メテオール賞Ｃ１九 十",
+      "startAt": "2026-12-29T13:10:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "⑩の当地1200実績を優先。④の同級直接比較と⑥が次点。 当日馬場未発表、調教等未確認。オッズ不使用。",
+      "countercase": "②⑤⑪⑩競合なら④③、⑩進路難なら⑥。R1/R3の年齢級差・当日馬場・転入状態未確認。",
+      "ranked": [
+        {
+          "number": 10,
+          "name": "リコーヘンメリー",
+          "reason": "当地1200で6勝、C2連勝、①に1.4秒先着",
+          "risk": "C1昇級、②⑤⑪と先行競合"
+        },
+        {
+          "number": 4,
+          "name": "タケゾウ",
+          "reason": "重C1上位4着、③⑧⑨⑤⑪先着、1400で⑥に連続先着",
+          "risk": "末36.7でも後方、1200未勝利"
+        },
+        {
+          "number": 6,
+          "name": "オアシスアラン",
+          "reason": "良C2 1200・1000各0.1秒差2着、①先着",
+          "risk": "C1相手強化、④に1400連敗"
+        },
+        {
+          "number": 2,
+          "name": "クミンフレイバー",
+          "reason": "C2良1200勝ち、距離2勝、C1重1秒差8着",
+          "risk": "⑤⑪⑩の競合と終い39.3"
+        },
+        {
+          "number": 7,
+          "name": "フェルサイト",
+          "reason": "佐賀B1400勝ち、A2B出走経験",
+          "risk": "初大井、短縮、約2か月休養"
+        },
+        {
+          "number": 3,
+          "name": "ゴーディアンノット",
+          "reason": "不良C2 1200後方0.1秒差2着、C1で⑧⑨⑤⑪先着",
+          "risk": "前残りで届かない"
+        },
+        {
+          "number": 9,
+          "name": "マロンカラノテガミ",
+          "reason": "重C1 1200で⑪⑤先着、⑧同時計",
+          "risk": "次走3.1秒差、転入後未勝利"
+        },
+        {
+          "number": 1,
+          "name": "シュヴァルニブロン",
+          "reason": "良1000C2 0.3秒差4着、⑥と僅差",
+          "risk": "1200⑩に1.4秒負け、昇級"
+        },
+        {
+          "number": 11,
+          "name": "コンサントレ",
+          "reason": "重C1 1200 0.8秒差7着、②に先着",
+          "risk": "以降2.2・3.4秒差、先行失速"
+        },
+        {
+          "number": 8,
+          "name": "ハルイチバン",
+          "reason": "1200重で⑨同時計",
+          "risk": "④③に敗戦、1400/1600近2〜2.8秒差"
+        },
+        {
+          "number": 5,
+          "name": "セントリアン",
+          "reason": "中央1150・1200で掲示板近辺、先行力",
+          "risk": "大井2走2.6・3.2秒差、⑨⑪に敗戦"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026/12/29&k_raceNo=5",
+      "lockedAt": "2026-12-28T23:28:14+00:00"
     }
   ],
   "results": [
