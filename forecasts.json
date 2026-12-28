@@ -88678,6 +88678,88 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026/12/29&k_raceNo=5",
       "lockedAt": "2026-12-28T23:28:14+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-sonoda-06-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "園田",
+      "category": "NAR",
+      "raceNumber": 6,
+      "raceName": "２歳未勝利",
+      "startAt": "2026-12-29T13:10:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "⑥の同距離直接比較、④⑨の距離変更を評価。2歳成長の不確実性高い。 当日馬場未発表、調教等未確認。オッズ不使用。",
+      "countercase": "⑦単独なら⑦、前競合なら④⑥⑤、⑥出遅れなら⑨。⑨旧1400詳細、体重・馬場・調教不足。",
+      "ranked": [
+        {
+          "number": 6,
+          "name": "ダランダダーン",
+          "reason": "重1400 1.5秒差3着、⑤⑪先着、1230重⑨同タイム、53kg",
+          "risk": "早仕掛け消耗"
+        },
+        {
+          "number": 4,
+          "name": "メディウィッチ",
+          "reason": "1230稍上組0.7秒差4着で⑦先着、1400良①先着",
+          "risk": "距離1走、後方位置"
+        },
+        {
+          "number": 9,
+          "name": "スマイルマイニング",
+          "reason": "1230重0.8秒差3着、⑥同タイム、820稍0.3秒差4着",
+          "risk": "延長の旧実績詳細と末脚不明"
+        },
+        {
+          "number": 7,
+          "name": "マソラ",
+          "reason": "良1400逃げ0.4秒差4着、③⑪先着",
+          "risk": "重稍で消耗、③⑧⑪と競合"
+        },
+        {
+          "number": 3,
+          "name": "エムティイロハ",
+          "reason": "1230稍1.9秒差3着、①⑩先着、1400良0.7秒差",
+          "risk": "⑦に0.3秒差、稍で⑧に敗戦"
+        },
+        {
+          "number": 2,
+          "name": "チェックレイズ",
+          "reason": "門別1000重1秒差、③に1.5秒先着",
+          "risk": "初園田、1400未知、1.5か月間隔"
+        },
+        {
+          "number": 5,
+          "name": "オーガ",
+          "reason": "重1400⑪に先着、末41.6で⑥より速い",
+          "risk": "⑥に1秒差、後方・近走大敗も"
+        },
+        {
+          "number": 11,
+          "name": "カツヨウザン",
+          "reason": "1400先行経験",
+          "risk": "良⑦③、重⑥⑤に敗戦、出脚低下"
+        },
+        {
+          "number": 8,
+          "name": "ヴィオラガークン",
+          "reason": "稍1400で③に1秒先着",
+          "risk": "前走逃げ失速、同型競合"
+        },
+        {
+          "number": 1,
+          "name": "マダムアイ",
+          "reason": "良1400の経験、1230から延長",
+          "risk": "④に0.8秒差、③に1230で1.9秒差"
+        },
+        {
+          "number": 10,
+          "name": "ウエルリッチ",
+          "reason": "53kg、転入2戦目",
+          "risk": "当地1230稍3.9秒差、1400未知"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=6",
+      "lockedAt": "2026-12-28T23:28:52+00:00"
     }
   ],
   "results": [
