@@ -88356,6 +88356,94 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026/12/29&k_raceNo=4",
       "lockedAt": "2026-12-28T23:26:50+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-sonoda-05-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "園田",
+      "category": "NAR",
+      "raceNumber": 5,
+      "raceName": "ＳＯＮＯＤＡブレイクタイム競馬 アストロピクス賞Ｃ２ ３歳以上",
+      "startAt": "2026-12-29T12:40:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "④の直接対決と距離実績を優先、③⑤⑫も反証。 当日馬場未発表、調教等未確認。オッズ不使用。",
+      "countercase": "④が競合・進路難なら③⑪⑤、⑫単独なら前残り。1400の前走結果を1230に直結させない。状態未確認。",
+      "ranked": [
+        {
+          "number": 4,
+          "name": "ハーティパーティ",
+          "reason": "重1230C2特別0.1秒差2着、次0.9秒差4着、②⑦⑧先着、53kg",
+          "risk": "同型多く先行消耗"
+        },
+        {
+          "number": 3,
+          "name": "ノルディア",
+          "reason": "稍1230C2勝ち、別組同タイム2着",
+          "risk": "重の比較薄く内の密集"
+        },
+        {
+          "number": 5,
+          "name": "リネアベルタ",
+          "reason": "重1230C2 0.4秒差2着、2-2-1-1",
+          "risk": "当地2走のみ、先行競合"
+        },
+        {
+          "number": 12,
+          "name": "ワキノグラス",
+          "reason": "C3 1230逃げ2戦2着、1400C2重0.1秒差2着",
+          "risk": "④⑤⑦と競れば消耗"
+        },
+        {
+          "number": 11,
+          "name": "メイショウハチマキ",
+          "reason": "1400C2一重同タイム2着、稍0.5秒差3着",
+          "risk": "1230で1.2秒差5着、追走と末42.1"
+        },
+        {
+          "number": 6,
+          "name": "イッツマイビジネス",
+          "reason": "C1 1230出走経験、C2重820 0.5秒差",
+          "risk": "C1二走2.3・2.5秒差、久々明け2戦目"
+        },
+        {
+          "number": 8,
+          "name": "レゴリス",
+          "reason": "稍C2で⑦に0.5秒先着、末39.8",
+          "risk": "重で④⑦②敗戦、距離未勝利"
+        },
+        {
+          "number": 1,
+          "name": "エクスプレスナイト",
+          "reason": "重1230C3逃げ0.4秒差勝ち",
+          "risk": "C2で1.4・2.3秒差、競合"
+        },
+        {
+          "number": 10,
+          "name": "ペルウィクトール",
+          "reason": "中央芝1400 0.3秒差5着、1600 0.5秒差2着",
+          "risk": "ダート当地未知、約4か月休養"
+        },
+        {
+          "number": 7,
+          "name": "スービーズ",
+          "reason": "重C2 1230④と0.7秒差",
+          "risk": "逃げて失速が続き同型多い"
+        },
+        {
+          "number": 2,
+          "name": "ニットウライズ",
+          "reason": "重C2特別1230の経験",
+          "risk": "④⑦に敗れ1400で⑫に1.4秒差"
+        },
+        {
+          "number": 9,
+          "name": "キタノセレナード",
+          "reason": "C2稍1230③に0.4秒差、末40.2",
+          "risk": "当地未連対、後方位置"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=5",
+      "lockedAt": "2026-12-28T23:27:33+00:00"
     }
   ],
   "results": [
