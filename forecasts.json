@@ -87918,6 +87918,64 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/29&k_raceNo=3",
       "lockedAt": "2026-12-28T22:31:50+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-kasamatsu-03-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "笠松",
+      "category": "NAR",
+      "raceNumber": 3,
+      "raceName": "真菜と亮介の幸せは一生続くで賞 真菜と亮介の幸せは一生続くで賞Ｃ１３",
+      "startAt": "2026-12-29T11:50:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "②の1600経験と当地初戦を評価。⑦の勝ち上がりは認めるが条件強化を考慮。1580は別距離扱い。 当日馬場・調教等未確認、オッズ不使用。",
+      "countercase": "①⑦が楽なら⑦①、先行競合なら②⑥④。旧時計は条件差を保留、1400の時計を単純延長しない。当日馬場・体重・調教・馬具未確認。",
+      "ranked": [
+        {
+          "number": 2,
+          "name": "シャア",
+          "reason": "当地1400 C18 0.3秒差2着、④先着。門別1600良0.1秒差2着",
+          "risk": "1580実績不明、相手強化"
+        },
+        {
+          "number": 7,
+          "name": "ソフィア",
+          "reason": "当地1400 C20 0.6秒差勝ち、好位から進出",
+          "risk": "C13へ相手強化、距離延長、前争い"
+        },
+        {
+          "number": 5,
+          "name": "ウインスターリング",
+          "reason": "12/16良1400 C17 1秒差3着、①⑥先着",
+          "risk": "C13稍④に負け、距離変更"
+        },
+        {
+          "number": 1,
+          "name": "アーラ",
+          "reason": "1400先頭4着、C12比較で④に先着",
+          "risk": "1580で2戦着外、終い消耗"
+        },
+        {
+          "number": 6,
+          "name": "ウィアザピープル",
+          "reason": "カード1580良の自己時計1:47.8、距離経験",
+          "risk": "直近1400で①⑤に負け、旧時計条件差"
+        },
+        {
+          "number": 4,
+          "name": "オーケーサイン",
+          "reason": "C18で②に0.1秒差、末39.7",
+          "risk": "C12で①に1.3秒負け、距離適性不明"
+        },
+        {
+          "number": 3,
+          "name": "ガケップチー",
+          "reason": "1580良C12の実走履歴",
+          "risk": "そのレース6.9秒差、1400直近3.9秒差"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/29&k_raceNo=3",
+      "lockedAt": "2026-12-28T22:32:10+00:00"
     }
   ],
   "results": [
