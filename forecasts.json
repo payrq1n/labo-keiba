@@ -88760,6 +88760,70 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=6",
       "lockedAt": "2026-12-28T23:28:52+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-kasamatsu-06-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "笠松",
+      "category": "NAR",
+      "raceNumber": 6,
+      "raceName": "がんばれ！！菊池賞 がんばれ！！菊池Ｃ１１",
+      "startAt": "2026-12-29T13:25:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "⑧の上級経験と前走勝ちを評価、⑤②が次点。 当日馬場未発表、調教等未確認。オッズ不使用。",
+      "countercase": "⑤が前を取り⑧が外で進路難なら⑤、競合なら②⑥④。逃げ馬選抜R5の決着は一般馬場傾向に直接使わない。",
+      "ranked": [
+        {
+          "number": 8,
+          "name": "オラロア",
+          "reason": "良1400C13 1.5秒差勝ち、C1-2稍2.1秒差5着",
+          "risk": "①⑤⑦との先行競合、稍で末42秒"
+        },
+        {
+          "number": 5,
+          "name": "アマンヘセル",
+          "reason": "初当地C15良0.4秒差2着、好位から先頭",
+          "risk": "2戦目・C11へ相手上昇、先行競合"
+        },
+        {
+          "number": 2,
+          "name": "ヒロノビックバン",
+          "reason": "C16良1400 0.6秒差勝ち、C15稍0.2秒差2着",
+          "risk": "昇級、前決着"
+        },
+        {
+          "number": 1,
+          "name": "サツキジュエル",
+          "reason": "C14良0.8秒差3着、旧C13不良1.2秒差4着",
+          "risk": "C11と先行競合"
+        },
+        {
+          "number": 6,
+          "name": "レッツゴーファイト",
+          "reason": "C14稍1400 0.7秒差勝ち、1580から短縮",
+          "risk": "後方から前残りでは届かない"
+        },
+        {
+          "number": 3,
+          "name": "フォーエバーラブ",
+          "reason": "1580 C10稍0.5秒差3着、良C12 1.3秒差3着",
+          "risk": "1400良3.5秒差で⑦に負け"
+        },
+        {
+          "number": 7,
+          "name": "マジョリー",
+          "reason": "C13良で③に先着、④と僅差",
+          "risk": "C11で2.7・3.4秒差、先行圧"
+        },
+        {
+          "number": 4,
+          "name": "サンカグヤヒメ",
+          "reason": "良1400 0.5秒差4着、末38.9で⑦先着",
+          "risk": "不良C11 6.5秒差、当地未勝利"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/29&k_raceNo=6",
+      "lockedAt": "2026-12-28T23:29:05+00:00"
     }
   ],
   "results": [
