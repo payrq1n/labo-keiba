@@ -89076,6 +89076,70 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=7",
       "lockedAt": "2026-12-29T00:26:18+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-kasamatsu-07-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "笠松",
+      "category": "NAR",
+      "raceNumber": 7,
+      "raceName": "Ｃ１０組",
+      "startAt": "2026-12-29T13:55:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "⑦の1580番手実績を軸。④の斤量差と⑧の前崩れ対応を別評価。調教・当日体重は未確認。 公式メニュー09:25確認：曇・良、調教等未確認。オッズ不使用。",
+      "countercase": "②⑤の競合で後方が届くなら⑧、⑦が包まれ④が前を取れば④が逆転。",
+      "ranked": [
+        {
+          "number": 7,
+          "name": "キングジェネシス",
+          "reason": "12/4稍1580 0.2差2着、2-2-2-2で末39.4。",
+          "risk": "勝ち切り未経験、内で包まれるリスク。"
+        },
+        {
+          "number": 4,
+          "name": "ウインアベリア",
+          "reason": "12/17 1400で3着、⑤⑥に直接先着、53kg。",
+          "risk": "当地1580実績なし、先手争い。"
+        },
+        {
+          "number": 8,
+          "name": "アーチボールド",
+          "reason": "12/17不良1580 2差4着、③に先着。",
+          "risk": "後方寄り、1400では④②に後れ。"
+        },
+        {
+          "number": 3,
+          "name": "ハイパーコール",
+          "reason": "同距離勝ち歴、12/4①に1.7先着。",
+          "risk": "12/17不良2.8差6着、進出後失速。"
+        },
+        {
+          "number": 5,
+          "name": "リコネクト",
+          "reason": "12/4良1400逃げ同タイム2着、12/17末38.5。",
+          "risk": "1580は1走圏外、位置を取れない場合。"
+        },
+        {
+          "number": 6,
+          "name": "カレンヒロ",
+          "reason": "1580自己時計1:46.4、12/17⑤に0.1先着。",
+          "risk": "同距離1走圏外、未勝利。"
+        },
+        {
+          "number": 2,
+          "name": "ピュアキショウ",
+          "reason": "12/17途中先頭5着、①に1.7先着。",
+          "risk": "当地1580 8走圏外。"
+        },
+        {
+          "number": 1,
+          "name": "ベラジオガール",
+          "reason": "11/6②に1.5先着した履歴。",
+          "risk": "12/4同距離5.8差9着、近走後方。"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/29&k_raceNo=7",
+      "lockedAt": "2026-12-29T00:27:06+00:00"
     }
   ],
   "results": [
