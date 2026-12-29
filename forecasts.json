@@ -90704,6 +90704,94 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026/12/29&k_raceNo=4",
       "lockedAt": "2026-12-29T01:31:44+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-sonoda-12-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "園田",
+      "category": "NAR",
+      "raceNumber": 12,
+      "raceName": "Ｂ１ ３歳以上特別",
+      "startAt": "2026-12-29T16:35:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "②の当地1400全連対、重B1勝ち。12/3②1:29.7/37.8対⑤1:31.5/39.8、⑦1:32.4/39.9。⑩⑫同時計、末は⑫0.2優位。 公式メニュー10:25確認：晴・稍重、調教等未確認。オッズ不使用。",
+      "countercase": "④が休養明けでも単騎で力を出す、②が仕掛け遅れなら④⑩⑫。",
+      "ranked": [
+        {
+          "number": 2,
+          "name": "クレスコユウシャ",
+          "reason": "当地1400 8勝2二着、12/3重B1 0.2差勝ち⑤⑦先着、末37.8",
+          "risk": "後方で仕掛けが遅れる場合"
+        },
+        {
+          "number": 10,
+          "name": "ノンスタンダルド",
+          "reason": "12/16稍B1逃げ0.5差勝ち③先着、11/20⑫同時計",
+          "risk": "④⑫との先手争い"
+        },
+        {
+          "number": 4,
+          "name": "ベラジオドリーム",
+          "reason": "当地1400 5勝、7月良B1同時計2着、6月B1勝ち",
+          "risk": "7月以来、競合"
+        },
+        {
+          "number": 12,
+          "name": "トモジャシック",
+          "reason": "重1400 A2B1 0.6差4着、稍⑩同時計",
+          "risk": "先手競合、当地距離未連対"
+        },
+        {
+          "number": 6,
+          "name": "タオロマイ",
+          "reason": "12/9重B2 0.8差勝ち、11/18重2着",
+          "risk": "B1昇級、先行競合"
+        },
+        {
+          "number": 5,
+          "name": "タンバブショウ",
+          "reason": "稍B1 0.6差3着、③⑦先着実績",
+          "risk": "12/3②に1.8差"
+        },
+        {
+          "number": 9,
+          "name": "ヴィンセドリス",
+          "reason": "A2良1400 0.9差4着、稍3着1.4差",
+          "risk": "9月以来、当地未勝利"
+        },
+        {
+          "number": 3,
+          "name": "アイヤナ",
+          "reason": "52kg、当地1400四勝",
+          "risk": "12/16⑩2.1差、近況"
+        },
+        {
+          "number": 8,
+          "name": "ワールドシリーズ",
+          "reason": "稍1400 B1 1.4差8着",
+          "risk": "11/20⑩⑫から1.1差、当地未入着"
+        },
+        {
+          "number": 7,
+          "name": "デイドリームビーチ",
+          "reason": "B1 11/13良1400 2.3差、後方経験",
+          "risk": "当地8走圏外、②⑤に後れ"
+        },
+        {
+          "number": 11,
+          "name": "カレンマウラー",
+          "reason": "園田B1稍1400経験",
+          "risk": "当地9走圏外、12/16⑦同時計"
+        },
+        {
+          "number": 1,
+          "name": "シークレットイスラ",
+          "reason": "佐賀良1400 1.1差6着",
+          "risk": "当地初戦B1 3.7差、相手"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=12",
+      "lockedAt": "2026-12-29T01:32:03+00:00"
     }
   ],
   "results": [
