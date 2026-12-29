@@ -89702,6 +89702,64 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026/12/29&k_raceNo=8",
       "lockedAt": "2026-12-29T00:31:10+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-kasamatsu-09-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "笠松",
+      "category": "NAR",
+      "raceNumber": 9,
+      "raceName": "Ｂ６組",
+      "startAt": "2026-12-29T15:05:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "④の過去地力は高いが復帰の裏付け不足。⑤の直近再現性を優先し、④の状態が確認できれば逆転。 公式メニュー09:25確認：曇・良、調教等未確認。オッズ不使用。",
+      "countercase": "④の休養前の能力が発揮される証拠が得られれば④、③が楽に先行して前残りなら③。",
+      "ranked": [
+        {
+          "number": 5,
+          "name": "ミユキアモーレミオ",
+          "reason": "12/18稍1400 0.3差勝ち、12/3 3着、11/6 0.4差2着。近走の再現性を重視。",
+          "risk": "後方型、前残りで届かない。"
+        },
+        {
+          "number": 4,
+          "name": "バンダムアゲイン",
+          "reason": "当地1400 9勝、2025/12/11良1400勝ち、2026/1/22 1600勝ち。",
+          "risk": "3月以来の長休、調教・体重未確認。"
+        },
+        {
+          "number": 3,
+          "name": "アデラパフューム",
+          "reason": "12/18稍1400 1.2差4着で⑥に0.7先着、11/5良3着。",
+          "risk": "当地距離未勝利、先行負荷。"
+        },
+        {
+          "number": 6,
+          "name": "アメリータ",
+          "reason": "53kg、12/3良1400 0.2差2着、11/20良3着。",
+          "risk": "12/18③に0.7後れ、相手強化。"
+        },
+        {
+          "number": 7,
+          "name": "マーゴットメネス",
+          "reason": "11/5良1580 0.3差2着、12/15稍1400①と同時計、末1秒速い。",
+          "risk": "距離短縮の追走。"
+        },
+        {
+          "number": 1,
+          "name": "ジョリーメモリー",
+          "reason": "当地1400 3勝7二着。",
+          "risk": "12/15 2.4差、11/5 2.8差、終い不安。"
+        },
+        {
+          "number": 2,
+          "name": "ウールドランジュ",
+          "reason": "53kg、11/26浦和800 0.7差。",
+          "risk": "当地未経験、延長と右回り不確実。"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/29&k_raceNo=9",
+      "lockedAt": "2026-12-29T00:31:41+00:00"
     }
   ],
   "results": [
