@@ -89398,6 +89398,64 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026/12/29&k_raceNo=7",
       "lockedAt": "2026-12-29T00:28:32+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-kasamatsu-08-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "笠松",
+      "category": "NAR",
+      "raceNumber": 8,
+      "raceName": "Ｂ７組",
+      "startAt": "2026-12-29T14:30:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "④の同条件近走と②との直接比較を重視。③⑥は位置取り別の次点。追切・体重未確認。 公式メニュー09:25確認：曇・良、調教等未確認。オッズ不使用。",
+      "countercase": "②が楽に先行し④の追い上げが届かないなら②、⑥が早めに仕掛ければ⑥逆転。",
+      "ranked": [
+        {
+          "number": 4,
+          "name": "グレートジーンズ",
+          "reason": "12/18稍1580 B5で0.4差3着、②に2.7先着。",
+          "risk": "追走遅れ、未勝利。"
+        },
+        {
+          "number": 3,
+          "name": "チュウワギフト",
+          "reason": "12/3良1400B6 0.2差3着、11/20②⑥に先着。",
+          "risk": "11/5同距離1差7着、後方位置。"
+        },
+        {
+          "number": 6,
+          "name": "アルマヘクトール",
+          "reason": "12/3稍1400 4着1.8差、12/18①③先着。",
+          "risk": "当地1580 3走未入着。"
+        },
+        {
+          "number": 5,
+          "name": "ダブルブラック",
+          "reason": "9/23良1400 0.3差3着、12/3⑦同時計。",
+          "risk": "当地1580 1走1:48.1、持続不明。"
+        },
+        {
+          "number": 7,
+          "name": "ツインレイ",
+          "reason": "10/21良1400 B級0.3差3着、1580で2着歴。",
+          "risk": "少数実績、後方。"
+        },
+        {
+          "number": 2,
+          "name": "カンナリリー",
+          "reason": "当地1580 2着歴、先行可能。",
+          "risk": "12/18 3.1差、近4走3.1差以上。"
+        },
+        {
+          "number": 1,
+          "name": "シャルメイビス",
+          "reason": "B7で相手緩和の余地。",
+          "risk": "12/18と12/3 1400で3秒以上差、当地1580未経験。"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/29&k_raceNo=8",
+      "lockedAt": "2026-12-29T00:28:52+00:00"
     }
   ],
   "results": [
