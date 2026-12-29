@@ -90258,6 +90258,76 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=11",
       "lockedAt": "2026-12-29T01:27:48+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-kochi-03-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "高知",
+      "category": "NAR",
+      "raceNumber": 3,
+      "raceName": "Ｃ３－４",
+      "startAt": "2026-12-29T16:00:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "①の当地先手実績を軸、④同距離、⑤⑥の直近直接比較。 公式メニュー10:25確認：晴・重、調教等未確認。オッズ不使用。",
+      "countercase": "①出遅れ又は②と競って消耗すれば④⑤の逆転。4展開全頭比較。",
+      "ranked": [
+        {
+          "number": 1,
+          "name": "フレールフィーユ",
+          "reason": "高知4戦3勝2着1、稍1400逃げ0.2差勝ち、不良1300逃げ1差勝ち",
+          "risk": "1400良1差2着、競合"
+        },
+        {
+          "number": 4,
+          "name": "スマイルガーデン",
+          "reason": "当地1400 2走1勝1三着、11/14⑧1.4先着",
+          "risk": "近2走1800大敗、1300重0.8差7着"
+        },
+        {
+          "number": 5,
+          "name": "アイスノート",
+          "reason": "重1300 0.5差3着、1600不良0.6差2着、⑥より終い0.7速い",
+          "risk": "当地1400未知、後方"
+        },
+        {
+          "number": 6,
+          "name": "ドルンレースツェン",
+          "reason": "12/12重1300 0.3差2着、⑤先着",
+          "risk": "当地1400 2差8着、距離持続"
+        },
+        {
+          "number": 8,
+          "name": "カズラポニアン",
+          "reason": "当地1400 2着2回、1300重0.6差5着",
+          "risk": "④に1.4差、後方"
+        },
+        {
+          "number": 9,
+          "name": "ブランカアンヘル",
+          "reason": "当地1400 3着3回、重1600 0.1差3着",
+          "risk": "近走1300重1.2差10着、後方"
+        },
+        {
+          "number": 3,
+          "name": "テイオームサシ",
+          "reason": "船橋1200重1.5差4着",
+          "risk": "当地重1300 2差8着、距離未知"
+        },
+        {
+          "number": 2,
+          "name": "メージャーテソーロ",
+          "reason": "門別8勝",
+          "risk": "近4走1.7差以上、転入延長"
+        },
+        {
+          "number": 7,
+          "name": "ラージフィールド",
+          "reason": "当地1400経験11走",
+          "risk": "当地25走未入着、⑧に連敗"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026/12/29&k_raceNo=3",
+      "lockedAt": "2026-12-29T01:28:28+00:00"
     }
   ],
   "results": [
