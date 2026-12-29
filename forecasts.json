@@ -90006,6 +90006,70 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026/12/29&k_raceNo=2",
       "lockedAt": "2026-12-29T01:25:50+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-kasamatsu-10-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "笠松",
+      "category": "NAR",
+      "raceNumber": 10,
+      "raceName": "Ｂ５組",
+      "startAt": "2026-12-29T15:35:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "④の好位安定を最上位、⑦の53kgと直接比較、⑧の近況を続ける。 公式メニュー10:25確認：曇・良、調教等未確認。オッズ不使用。",
+      "countercase": "⑦が楽に前を取るか④が進路難なら⑦逆転。単騎①前残りも別評価、逃げ補正は未採用。",
+      "ranked": [
+        {
+          "number": 4,
+          "name": "シェリングフォード",
+          "reason": "当地1400 9勝、12/18稍0.7差3着、11/20⑧に1.5先着",
+          "risk": "以前1580大敗、位置が取れない場合"
+        },
+        {
+          "number": 7,
+          "name": "モーモーレインボー",
+          "reason": "53kg、12/17不良0.8差4着で②⑥先着、良0.2差3着",
+          "risk": "前走後方で勝ち切れず"
+        },
+        {
+          "number": 8,
+          "name": "マイネルジュリアン",
+          "reason": "12/18稍1.3差3着、①③先着",
+          "risk": "当地1400未勝利"
+        },
+        {
+          "number": 2,
+          "name": "プエルタアスール",
+          "reason": "当地1400 5勝、11/18①⑥先着",
+          "risk": "12/17⑦に1差、近況1.8差以上"
+        },
+        {
+          "number": 1,
+          "name": "リオサラ",
+          "reason": "当地1400 4勝、先手実績",
+          "risk": "⑧に0.4遅れ、競合"
+        },
+        {
+          "number": 6,
+          "name": "ネオアマゾネス",
+          "reason": "当地1400 1勝・複数複勝圏",
+          "risk": "12/17⑦に1.1遅れ"
+        },
+        {
+          "number": 3,
+          "name": "マリアナジャズ",
+          "reason": "逃げ経験、後方でも1.6差8着",
+          "risk": "当地1400六走未入着"
+        },
+        {
+          "number": 5,
+          "name": "ナキムシヒカル",
+          "reason": "川崎900等先行",
+          "risk": "当地1580稍3.7差、1400未経験"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/29&k_raceNo=10",
+      "lockedAt": "2026-12-29T01:26:16+00:00"
     }
   ],
   "results": [
