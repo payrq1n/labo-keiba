@@ -89222,6 +89222,70 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/29&k_raceNo=7",
       "lockedAt": "2026-12-29T00:27:31+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-sonoda-08-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "園田",
+      "category": "NAR",
+      "raceNumber": 8,
+      "raceName": "Ｃ２一３歳以上",
+      "startAt": "2026-12-29T14:15:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "①の自力進出を重視、④⑧の同距離実績を次点。馬体重・追切未確認。 公式メニュー09:25確認：晴・稍重、調教等未確認。オッズ不使用。",
+      "countercase": "①が58kgで早めに動けず⑧が前を取れば⑧、競合で消耗すれば④逆転。",
+      "ranked": [
+        {
+          "number": 1,
+          "name": "ザセンチュリー",
+          "reason": "12/10重C2 7-7-1-1から1.3差勝ち。",
+          "risk": "58kg、転入後1戦で再現不確実。"
+        },
+        {
+          "number": 4,
+          "name": "ワイドオルデン",
+          "reason": "当地1400 3勝2着8回、12/2と11/13 1:31.6の2着。",
+          "risk": "前枠の競合、勝ち切りは確証なし。"
+        },
+        {
+          "number": 8,
+          "name": "リフラ",
+          "reason": "12/4稍当地1400同タイム2着、JRA京都1400 3着歴。",
+          "risk": "未勝利、当地1走のみ。"
+        },
+        {
+          "number": 3,
+          "name": "シュトローム",
+          "reason": "当地1400 5勝、7/31良C2一0.1差勝ち。",
+          "risk": "近2走6,8着、早い流れに不安。"
+        },
+        {
+          "number": 6,
+          "name": "アサメシマエ",
+          "reason": "当地1400 1勝。",
+          "risk": "12/2④に2.2差、12/18 4差。"
+        },
+        {
+          "number": 2,
+          "name": "バッハ",
+          "reason": "門別1700から短縮。",
+          "risk": "門別4走連続2.7差以上、短縮効果不明。"
+        },
+        {
+          "number": 5,
+          "name": "セイウンダマシイ",
+          "reason": "1230C1経験、延長で追走落ち着く余地。",
+          "risk": "当地1400 3走未入着、12/23 820で2.3差。"
+        },
+        {
+          "number": 7,
+          "name": "ザムーン",
+          "reason": "12/3良1400走の比較可能な実績。",
+          "risk": "3.2差、12/17重4.3差と追走・終い課題。"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=8",
+      "lockedAt": "2026-12-29T00:28:00+00:00"
     }
   ],
   "results": [
