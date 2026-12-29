@@ -89918,6 +89918,94 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/29&k_raceNo=9",
       "lockedAt": "2026-12-29T00:33:37+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-kochi-02-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "高知",
+      "category": "NAR",
+      "raceNumber": 2,
+      "raceName": "２歳－４",
+      "startAt": "2026-12-29T15:30:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "②の当地1300安定を最上位。⑤の先行直後、④の差し、①の先手も比較。 公式メニュー10:25確認：晴・重、調教等未確認。オッズ不使用。",
+      "countercase": "⑤がスムーズに進出すれば逆転。①が単騎で延長対応すれば前残り。４展開全頭比較。",
+      "ranked": [
+        {
+          "number": 2,
+          "name": "リワードローレン",
+          "reason": "当地1300の4複勝圏、重0.3差3着、10/31⑩に1.7先着",
+          "risk": "勝ち切りと未取得2走"
+        },
+        {
+          "number": 5,
+          "name": "オーシンホエール",
+          "reason": "不良1300同タイム2着、11/15④⑩⑪先着",
+          "risk": "未勝利・位置取り"
+        },
+        {
+          "number": 4,
+          "name": "インザマネー",
+          "reason": "当地不良1300勝ち、重0.9差5着",
+          "risk": "⑤に2.5遅れ、後方"
+        },
+        {
+          "number": 1,
+          "name": "レディピンク",
+          "reason": "門別1000で2勝、先手可能",
+          "risk": "当地初・延長"
+        },
+        {
+          "number": 6,
+          "name": "ウィルマティック",
+          "reason": "当地重1300で⑧⑨先着",
+          "risk": "比較1走、後方"
+        },
+        {
+          "number": 9,
+          "name": "ブラックパトロール",
+          "reason": "当地重1300で⑥に0.2差、⑧先着",
+          "risk": "近走2着以内なし"
+        },
+        {
+          "number": 11,
+          "name": "ビーダッシュ",
+          "reason": "重1300 1.4差3着、⑦先着",
+          "risk": "⑤に2度後れ"
+        },
+        {
+          "number": 8,
+          "name": "スリーゴーイング",
+          "reason": "当地1300勝ち、54kg",
+          "risk": "前走4.1差、競合"
+        },
+        {
+          "number": 7,
+          "name": "ジョウショーアレー",
+          "reason": "稍1300 0.8差2着",
+          "risk": "近3走1.9差以上"
+        },
+        {
+          "number": 12,
+          "name": "バリサンダー",
+          "reason": "門別1000稍2着2回",
+          "risk": "当地初戦2.9差、延長"
+        },
+        {
+          "number": 10,
+          "name": "サウスワン",
+          "reason": "53kg、当地1300勝ち",
+          "risk": "同組②④⑤⑪に後れ"
+        },
+        {
+          "number": 3,
+          "name": "シガレス",
+          "reason": "当地重1300経験",
+          "risk": "4.1差8着、JRAダ1200大敗"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026/12/29&k_raceNo=2",
+      "lockedAt": "2026-12-29T01:25:50+00:00"
     }
   ],
   "results": [
