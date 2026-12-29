@@ -89544,6 +89544,76 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=9",
       "lockedAt": "2026-12-29T00:29:17+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-mizusawa-08-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "水沢",
+      "category": "NAR",
+      "raceNumber": 8,
+      "raceName": "Ｂ１",
+      "startAt": "2026-12-29T14:50:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "③の重850近走と直接比較を優先。ただし850での発馬が重要。公式不良、調教・体重未確認。 ⑤は公式出走取消のため対象外（9頭）。 公式メニュー09:25確認：曇・不良、調教等未確認。オッズ不使用。",
+      "countercase": "①⑩が競らず出脚を取るなら前残り、特に⑩単騎なら逆転。",
+      "ranked": [
+        {
+          "number": 3,
+          "name": "ゴープラチナム",
+          "reason": "当地850 6勝。12/1重3着で⑦④①に先着、12/16重0.8差。",
+          "risk": "短距離で出遅れれば届かない。"
+        },
+        {
+          "number": 10,
+          "name": "ビーバリスタ",
+          "reason": "9/21重850 B1B2 0.5差4着、10/5盛岡1000逃げ勝ち。",
+          "risk": "約2か月休養、近2走大敗。"
+        },
+        {
+          "number": 1,
+          "name": "イキザマ",
+          "reason": "11/4盛岡1000逃げ同タイム3着、当地850 5勝。",
+          "risk": "直近当地850 5,8着、先手争い。"
+        },
+        {
+          "number": 4,
+          "name": "ネオシャクナゲ",
+          "reason": "当地850 2勝2着2回、単騎なら。",
+          "risk": "12/1重2-4から1.6差、近走低調。"
+        },
+        {
+          "number": 6,
+          "name": "コンバットグランデ",
+          "reason": "12/16重で③と同じ末35.8、0.2差。当地850 2勝。",
+          "risk": "復帰2戦目、出脚。"
+        },
+        {
+          "number": 8,
+          "name": "ミヤビグラント",
+          "reason": "12/16重850 0:50.8、上がり35.6。",
+          "risk": "9-8から1.1差、短距離後手。"
+        },
+        {
+          "number": 2,
+          "name": "スカイルーク",
+          "reason": "11/15重850 0.9差4着、当地2勝。",
+          "risk": "12/16 1.1差、出脚遅い。"
+        },
+        {
+          "number": 7,
+          "name": "フラメンタ",
+          "reason": "12/1重850 1.4差6着、①④に先着。",
+          "risk": "近走後退、勝ち切り根拠薄い。"
+        },
+        {
+          "number": 9,
+          "name": "フタバ",
+          "reason": "12/16重850末35.1。",
+          "risk": "10-10で1.4差、当地1走、追走改善要。"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/29&k_raceNo=8",
+      "lockedAt": "2026-12-29T00:30:45+00:00"
     }
   ],
   "results": [
