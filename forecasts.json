@@ -89006,6 +89006,76 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026/12/29&k_raceNo=6",
       "lockedAt": "2026-12-28T23:29:32+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-sonoda-07-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "園田",
+      "category": "NAR",
+      "raceNumber": 7,
+      "raceName": "Ｃ３一３歳以上",
+      "startAt": "2026-12-29T13:40:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "①は同条件先行と直接比較を重視。④との逃げ争いで⑥⑤浮上。暫定馬場・追切・当日馬体重の未確認は留保。 公式メニュー09:25確認：晴・稍重、調教等未確認。オッズ不使用。",
+      "countercase": "①④の競合で先行負荷が強まれば⑥、④単騎なら④逆転。",
+      "ranked": [
+        {
+          "number": 1,
+          "name": "メイショウトッド",
+          "reason": "C2不良1400で0.8差2着、C3一稍3着続き。12/10⑧に1.5先着。",
+          "risk": "未勝利、④との先手争い。"
+        },
+        {
+          "number": 6,
+          "name": "ハギノクリーガー",
+          "reason": "12/11稍C3一0.8差3着で②に1.1先着、末40.2。",
+          "risk": "後方位置、復帰後2戦目と馬場依存。"
+        },
+        {
+          "number": 4,
+          "name": "スマートカナートス",
+          "reason": "C3一良逃げ勝ち、C2不良1.0差4着、当地1400で4勝。",
+          "risk": "10/9以来、状態未確認、①と競合。"
+        },
+        {
+          "number": 5,
+          "name": "ヴァイスリヒト",
+          "reason": "C3一良0.6差5着、⑤は12/2⑨に0.9先着。",
+          "risk": "後方位置、重前走1.5差。"
+        },
+        {
+          "number": 9,
+          "name": "フィフスドア",
+          "reason": "C3二稍1.1差2着、当地距離4連対。",
+          "risk": "組上昇、⑤に直接0.9後れ。"
+        },
+        {
+          "number": 8,
+          "name": "シェナスカイ",
+          "reason": "C3一稍1.3差5着、先行直後。",
+          "risk": "①に1.5差で後れ、先行消耗。"
+        },
+        {
+          "number": 2,
+          "name": "マグネター",
+          "reason": "C3三稍0.1差2着、距離連対9回。",
+          "risk": "一組では⑥に1.1差、競合で末脚不足。"
+        },
+        {
+          "number": 3,
+          "name": "ミトロージア",
+          "reason": "C3一稍1.5差4着、距離1勝。",
+          "risk": "重5着から次3.2差、末42秒台。"
+        },
+        {
+          "number": 7,
+          "name": "エコロアモーレ",
+          "reason": "C3二稍0.8差6着、三組0.7差5着。",
+          "risk": "近走2差8着、組上昇と後方位置。"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=7",
+      "lockedAt": "2026-12-29T00:26:18+00:00"
     }
   ],
   "results": [
