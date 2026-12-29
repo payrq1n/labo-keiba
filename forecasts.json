@@ -90176,6 +90176,88 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026/12/29&k_raceNo=9",
       "lockedAt": "2026-12-29T01:27:10+00:00"
+    },
+    {
+      "id": "2026-12-29-NAR-sonoda-11-labo-relative-v2",
+      "date": "2026-12-29",
+      "venue": "園田",
+      "category": "NAR",
+      "raceNumber": 11,
+      "raceName": "オッズパーク賞 オッズパークウインターカップＡ２Ｂ１ ３歳以上特別",
+      "startAt": "2026-12-29T15:55:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "②は当地1230で全勝、⑪との直近比較と③差しを上位。 公式メニュー10:25確認：晴・稍重、調教等未確認。オッズ不使用。",
+      "countercase": "⑪単騎なら逆転、先手競合なら③⑩上昇。4展開全頭。",
+      "ranked": [
+        {
+          "number": 2,
+          "name": "エイシンリガーズ",
+          "reason": "当地1230 5戦全勝、12/4稍②勝ち⑪⑩⑦先着、盛岡1200重賞0.1差2着",
+          "risk": "⑪⑦との先手争い"
+        },
+        {
+          "number": 11,
+          "name": "オーケン",
+          "reason": "12/4稍0.2差2着、11/6同タイム2着、重A1A2 0.8差2着",
+          "risk": "②⑦との競合"
+        },
+        {
+          "number": 3,
+          "name": "ゼットカレン",
+          "reason": "稍B1B2 1230同タイム勝ち、良A2B1 0.2差3着",
+          "risk": "A1A2 1.1差10着、後手"
+        },
+        {
+          "number": 7,
+          "name": "ミルトプライム",
+          "reason": "当地1230 2勝、稍0.4差3着",
+          "risk": "12/4②⑪⑩に後れ、競合"
+        },
+        {
+          "number": 10,
+          "name": "キングレジェンド",
+          "reason": "12/4稍1.1差4着、⑦に0.5先着、1400④に先着",
+          "risk": "当地1230一走圏外、後方"
+        },
+        {
+          "number": 1,
+          "name": "スペシャルチャンス",
+          "reason": "門別1200稍0.2差2着、先行",
+          "risk": "川崎900重1.1差、当地1230未経験"
+        },
+        {
+          "number": 4,
+          "name": "ゼンダンスカイ",
+          "reason": "重1400A2B1 1.3差8着",
+          "risk": "当地1230三走圏外"
+        },
+        {
+          "number": 8,
+          "name": "エルサトアナ",
+          "reason": "JRA芝2勝クラス経験",
+          "risk": "京都ダ1400 3.6差16着、当地未知"
+        },
+        {
+          "number": 5,
+          "name": "タマモマスラオ",
+          "reason": "重1400A2B1④同時計、長距離先行",
+          "risk": "当地1230未経験、短縮"
+        },
+        {
+          "number": 6,
+          "name": "ニシノヴィヴィ",
+          "reason": "51kg、JRA左回り勝ち歴",
+          "risk": "11/11②に2.8差、当地4圏外"
+        },
+        {
+          "number": 9,
+          "name": "サニーサフラン",
+          "reason": "船橋良1200 0.6差5着",
+          "risk": "浦和C1大敗、相手強化"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/29&k_raceNo=11",
+      "lockedAt": "2026-12-29T01:27:48+00:00"
     }
   ],
   "results": [
