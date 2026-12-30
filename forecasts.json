@@ -96070,6 +96070,64 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/31&k_raceNo=2",
       "lockedAt": "2026-12-30T22:31:16+00:00"
+    },
+    {
+      "id": "2026-12-31-NAR-sonoda-02-labo-relative-v2",
+      "date": "2026-12-31",
+      "venue": "園田",
+      "category": "NAR",
+      "raceNumber": 2,
+      "raceName": "Ｃ２二３歳以上",
+      "startAt": "2026-12-31T11:10:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "⑧メイショウマグナ。12/16稍1400で1.1秒差勝ち、9/3同距離0.2秒差3着の裏付け。①は1230で1秒差勝ち、距離延長・相手差が鍵。⑦取消を当日確認。馬場・馬体重・調教未確認、オッズ非参照。",
+      "countercase": "①②が競らず短距離の先行力を維持なら①、⑧が早仕掛けを強いられれば③④が相対浮上。取消後の隊列と当日状態を確認。",
+      "ranked": [
+        {
+          "number": 8,
+          "name": "メイショウマグナ",
+          "reason": "12/16稍1400勝ち1.1秒差、9/3稍1400で3着0.2秒差。",
+          "risk": "先行競合、今回C2で前走C3勝利の再現可否。"
+        },
+        {
+          "number": 1,
+          "name": "オクトンハッチ",
+          "reason": "12/10稍1230で1秒差勝ち、近3走連対。",
+          "risk": "1400は6/19の6着、延長で勝負所の脚。"
+        },
+        {
+          "number": 2,
+          "name": "マメーアップル",
+          "reason": "11/26稍1230逃げ勝ち、10/21良1400先行5着、53kg。",
+          "risk": "12/18は6着、①⑧との先行競合。"
+        },
+        {
+          "number": 3,
+          "name": "ワキノアリエス",
+          "reason": "10/2稍1400勝ち、好位安定。",
+          "risk": "近3走C2で5着以下、持続不足。"
+        },
+        {
+          "number": 4,
+          "name": "バルミーパール",
+          "reason": "12/10同走⑥と同タイム先着、11/26⑤に2.7秒先着。",
+          "risk": "近2走1400とも2秒超差、後手。"
+        },
+        {
+          "number": 6,
+          "name": "リザンテラ",
+          "reason": "10/14良1400で逃げ勝ち、12/10④と同時計。",
+          "risk": "C2では近3走5着以下、前を取れないと難。"
+        },
+        {
+          "number": 5,
+          "name": "タッタタラリラ",
+          "reason": "9/24良1400勝ち、⑥に1秒先着。",
+          "risk": "近3走8着以下でC2に苦戦。"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/31&k_raceNo=2",
+      "lockedAt": "2026-12-30T22:31:25+00:00"
     }
   ],
   "results": [
