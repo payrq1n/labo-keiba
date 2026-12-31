@@ -97360,6 +97360,76 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/31&k_raceNo=7",
       "lockedAt": "2026-12-31T00:27:59.484788+00:00"
+    },
+    {
+      "id": "2026-12-31-NAR-sonoda-07-labo-relative-v2",
+      "date": "2026-12-31",
+      "venue": "園田",
+      "category": "NAR",
+      "raceNumber": 7,
+      "raceName": "Ｃ２一３歳以上",
+      "startAt": "2026-12-31T13:45:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "①の叩き2戦目と1400先行実績、⑨②の同型を比較。 当日09時台公式照合：曇・良。当日馬体重・調教等未確認、オッズ非参照。",
+      "countercase": "⑨が単騎なら逆転、②番手でも浮上。①が進路を失えば⑨②。馬体重や同日馬場傾向を確認。",
+      "ranked": [
+        {
+          "number": 1,
+          "name": "ハローエンジェル",
+          "reason": "12/9重1400休明け0.5差4着、上がり39.7、4/28稍逃げ切り",
+          "risk": "叩き上積み未確認、内詰まり"
+        },
+        {
+          "number": 9,
+          "name": "リゴートゥー",
+          "reason": "11/20稍1400を単騎逃げ0.6差勝ち、同条件実績",
+          "risk": "前走1.4差6着、②と先手争い"
+        },
+        {
+          "number": 2,
+          "name": "ヤクジンミョウオウ",
+          "reason": "12/2良1400逃げ切り、前後の2戦も2着",
+          "risk": "C2一への条件上昇、⑨競合"
+        },
+        {
+          "number": 5,
+          "name": "ロードシャマール",
+          "reason": "7/9良C1 1400で0.3差3着、55kg",
+          "risk": "12/16休み明け3.8差11着、状態不明"
+        },
+        {
+          "number": 3,
+          "name": "ギャラン",
+          "reason": "12/2良1400 0.6差5着、11/4稍3着",
+          "risk": "近2走から3kg増、前走重8着"
+        },
+        {
+          "number": 8,
+          "name": "ジョーブラック",
+          "reason": "C1から条件緩和、7/9良1400で1.4差",
+          "risk": "3か月半ぶり、後方固定"
+        },
+        {
+          "number": 4,
+          "name": "ルクスディグニティ",
+          "reason": "12/18稍1400で⑦に1.5秒先着、11/13⑥にも先着",
+          "risk": "転入後3走大差、芝能力直結不可"
+        },
+        {
+          "number": 6,
+          "name": "アドーネ",
+          "reason": "54kgと中団差し余地",
+          "risk": "近4走すべて2.2秒以上差"
+        },
+        {
+          "number": 7,
+          "name": "モンテール",
+          "reason": "転入で相手関係変化、12/18は末脚不発",
+          "risk": "園田2戦連続大差、④に後着"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/31&k_raceNo=7",
+      "lockedAt": "2026-12-31T00:28:53.638086+00:00"
     }
   ],
   "results": [
