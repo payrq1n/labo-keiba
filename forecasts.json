@@ -221328,8 +221328,8 @@
     },
     {
       "forecastId": "2026-12-31-NAR-kochi-08-labo-relative-v2",
-      "observedAt": "2026-12-31T15:25:00+09:00",
-      "retrievedAt": "2026-12-31T06:25:47.617Z",
+      "observedAt": "2026-12-31T16:25:00+09:00",
+      "retrievedAt": "2026-12-31T07:25:38.487Z",
       "ranks": [
         {
           "number": 6,
@@ -221344,11 +221344,11 @@
           "popularity": 3
         },
         {
-          "number": 12,
+          "number": 11,
           "popularity": 4
         },
         {
-          "number": 11,
+          "number": 12,
           "popularity": 5
         },
         {
@@ -221578,6 +221578,41 @@
         {
           "number": 4,
           "popularity": 12
+        }
+      ]
+    },
+    {
+      "forecastId": "2026-12-31-NAR-kochi-11-labo-relative-v2",
+      "observedAt": "2026-12-31T16:25:00+09:00",
+      "retrievedAt": "2026-12-31T07:26:14.470Z",
+      "ranks": [
+        {
+          "number": 2,
+          "popularity": 1
+        },
+        {
+          "number": 8,
+          "popularity": 2
+        },
+        {
+          "number": 4,
+          "popularity": 3
+        },
+        {
+          "number": 6,
+          "popularity": 4
+        },
+        {
+          "number": 7,
+          "popularity": 5
+        },
+        {
+          "number": 3,
+          "popularity": 6
+        },
+        {
+          "number": 5,
+          "popularity": 7
         }
       ]
     }
