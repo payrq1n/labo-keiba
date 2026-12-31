@@ -97080,6 +97080,76 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/31&k_raceNo=6",
       "lockedAt": "2026-12-31T00:26:47.995703+00:00"
+    },
+    {
+      "id": "2026-12-31-NAR-sonoda-06-labo-relative-v2",
+      "date": "2026-12-31",
+      "venue": "園田",
+      "category": "NAR",
+      "raceNumber": 6,
+      "raceName": "Ｃ３一３歳以上",
+      "startAt": "2026-12-31T13:10:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "前を走れる②を上位、⑩52kgと⑤減量を対抗。⑦取消除外。 当日09:25〜26公式照合：曇・良。当日馬体重・調教等未確認、オッズ非参照。",
+      "countercase": "②取消後で状態不明なら⑩を上げ、競合で③⑤⑧。馬場良の維持と先行傾向を確認。",
+      "ranked": [
+        {
+          "number": 2,
+          "name": "グティ",
+          "reason": "11/27稍1400で2着、11/5も逃げて3着、先行力",
+          "risk": "12/18取消、今回の状態不明と57kg"
+        },
+        {
+          "number": 10,
+          "name": "マイチバイ",
+          "reason": "12/10稍1400で④に先着3着、52kg",
+          "risk": "外枠と前争いで消耗、勝ち切り未知"
+        },
+        {
+          "number": 5,
+          "name": "テイケイヴィーノ",
+          "reason": "12/4稍1400で0.2秒差2着、今回3kg減",
+          "risk": "12/23は2.1差9着、安定不足"
+        },
+        {
+          "number": 4,
+          "name": "メイショウギシオー",
+          "reason": "11/12良1400で3着、12/22⑥に先着",
+          "risk": "12/10⑩に後着、先行競合"
+        },
+        {
+          "number": 3,
+          "name": "ハイライフ",
+          "reason": "12/4稍1230で0.6差4着、⑨に先着",
+          "risk": "1400延長で終いの持続力未確認"
+        },
+        {
+          "number": 8,
+          "name": "ヴァンガルダ",
+          "reason": "11/26稍1230で0.5差4着、53kg",
+          "risk": "1400への延長と外枠"
+        },
+        {
+          "number": 9,
+          "name": "ファルコンエース",
+          "reason": "12/16稍1400で4着、C2/C3経験",
+          "risk": "2.3差、前走から2kg増"
+        },
+        {
+          "number": 1,
+          "name": "チョウリニア",
+          "reason": "C2の経験と内枠の距離節約",
+          "risk": "近2走8着、後方に固定"
+        },
+        {
+          "number": 6,
+          "name": "レディアエラ",
+          "reason": "相手緩和、前崩れなら位置差縮小の余地",
+          "risk": "12/22④に大きく後着、近4走8着以下"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=27&k_raceDate=2026/12/31&k_raceNo=6",
+      "lockedAt": "2026-12-31T00:27:11.169488+00:00"
     }
   ],
   "results": [
