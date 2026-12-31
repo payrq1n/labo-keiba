@@ -97694,6 +97694,64 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/31&k_raceNo=7",
       "lockedAt": "2026-12-31T00:30:04.088580+00:00"
+    },
+    {
+      "id": "2026-12-31-NAR-kasamatsu-08-labo-relative-v2",
+      "date": "2026-12-31",
+      "venue": "笠松",
+      "category": "NAR",
+      "raceNumber": 8,
+      "raceName": "美酒と喰ＭＡＲＣＯ開店３０年杯Ａ４特別",
+      "startAt": "2026-12-31T14:10:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "④の連勝を軸に②③のA級比較、⑦の上級地力を残す。⑧取消除外。 当日09時台公式照合：曇・良、⑧取消。当日馬体重・調教等未確認、オッズ非参照。",
+      "countercase": "⑤が楽に運び前残りなら逆転、④が昇級で届かない場合②③。⑦短縮と当日先行傾向を確認。",
+      "ranked": [
+        {
+          "number": 4,
+          "name": "ミルキープリンセス",
+          "reason": "4連勝、12/16良1400 1:28.8・上がり37.8、後ろから早め進出",
+          "risk": "A4昇級、③と別組の時計は直接対決ではない"
+        },
+        {
+          "number": 2,
+          "name": "ヴァネロペ",
+          "reason": "11/18稍A4で0.2差2着、12/16良1400 0.2差3着",
+          "risk": "勝ち切り難と内で進路待ち"
+        },
+        {
+          "number": 3,
+          "name": "ジャガーバローズ",
+          "reason": "12/16良A5勝ちで②⑤に先着、上がり37.8",
+          "risk": "A4の12/2は7着、前残り不利"
+        },
+        {
+          "number": 7,
+          "name": "ハビビ",
+          "reason": "11/6良A4 1580勝ち、10/21 A3 1800 0.3差2着、上級実績",
+          "risk": "1900重賞大敗後1400短縮、追走未知"
+        },
+        {
+          "number": 5,
+          "name": "ゴールウェイガール",
+          "reason": "12/16良1400で2番手0.7差4着、前残り有力",
+          "risk": "②③に直接後着、末脚40.8"
+        },
+        {
+          "number": 6,
+          "name": "コパカツ",
+          "reason": "転入、12/8名古屋1500から短縮と2kg減",
+          "risk": "近4戦大差、笠松1400未確認"
+        },
+        {
+          "number": 1,
+          "name": "コパノデーヴィド",
+          "reason": "上級戦からA4、内で距離節約可能",
+          "risk": "直近4走全て3秒超差、11/6の先行も失速"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/31&k_raceNo=8",
+      "lockedAt": "2026-12-31T00:30:50.050068+00:00"
     }
   ],
   "results": [
