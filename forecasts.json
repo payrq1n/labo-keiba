@@ -218751,6 +218751,49 @@
           "popularity": 11
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-31-NAR-sonoda-07-labo-relative-v2",
+      "observedAt": "2026-12-31T12:35:00+09:00",
+      "retrievedAt": "2026-12-31T03:35:49.489Z",
+      "ranks": [
+        {
+          "number": 1,
+          "popularity": 1
+        },
+        {
+          "number": 8,
+          "popularity": 2
+        },
+        {
+          "number": 9,
+          "popularity": 3
+        },
+        {
+          "number": 2,
+          "popularity": 4
+        },
+        {
+          "number": 5,
+          "popularity": 5
+        },
+        {
+          "number": 7,
+          "popularity": 6
+        },
+        {
+          "number": 3,
+          "popularity": 7
+        },
+        {
+          "number": 6,
+          "popularity": 8
+        },
+        {
+          "number": 4,
+          "popularity": 9
+        }
+      ]
     }
   ]
 }
