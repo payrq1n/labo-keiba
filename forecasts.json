@@ -163219,6 +163219,52 @@
           "place": 9
         }
       ]
+    },
+    {
+      "forecastId": "2026-12-31-NAR-oi-05-labo-relative-v2",
+      "settledAt": "2026-12-31T04:32:11.175Z",
+      "winnerNumbers": [
+        9
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F31&k_raceNo=5&k_babaCode=20",
+      "finishOrder": [
+        {
+          "number": 9,
+          "place": 1
+        },
+        {
+          "number": 4,
+          "place": 2
+        },
+        {
+          "number": 6,
+          "place": 3
+        },
+        {
+          "number": 2,
+          "place": 4
+        },
+        {
+          "number": 8,
+          "place": 5
+        },
+        {
+          "number": 1,
+          "place": 6
+        },
+        {
+          "number": 5,
+          "place": 7
+        },
+        {
+          "number": 7,
+          "place": 8
+        },
+        {
+          "number": 3,
+          "place": 9
+        }
+      ]
     }
   ],
   "marketPopularity": [
