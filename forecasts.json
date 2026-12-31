@@ -222255,19 +222255,19 @@
     },
     {
       "forecastId": "2026-12-31-NAR-kochi-10-labo-relative-v2",
-      "observedAt": "2026-12-31T15:25:00+09:00",
-      "retrievedAt": "2026-12-31T06:25:48.810Z",
+      "observedAt": "2026-12-31T17:30:00+09:00",
+      "retrievedAt": "2026-12-31T08:31:30.889Z",
       "ranks": [
         {
-          "number": 7,
+          "number": 2,
           "popularity": 1
         },
         {
-          "number": 6,
+          "number": 7,
           "popularity": 2
         },
         {
-          "number": 2,
+          "number": 6,
           "popularity": 3
         },
         {
@@ -222279,19 +222279,19 @@
           "popularity": 5
         },
         {
-          "number": 4,
+          "number": 9,
           "popularity": 6
         },
         {
-          "number": 9,
+          "number": 4,
           "popularity": 7
         },
         {
-          "number": 1,
+          "number": 5,
           "popularity": 8
         },
         {
-          "number": 5,
+          "number": 1,
           "popularity": 9
         }
       ]
