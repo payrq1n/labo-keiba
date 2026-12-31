@@ -97296,6 +97296,70 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/31&k_raceNo=6",
       "lockedAt": "2026-12-31T00:27:49.810075+00:00"
+    },
+    {
+      "id": "2026-12-31-NAR-kasamatsu-07-labo-relative-v2",
+      "date": "2026-12-31",
+      "venue": "笠松",
+      "category": "NAR",
+      "raceNumber": 7,
+      "raceName": "ＯＫＢ大垣共立銀行杯Ｃ４",
+      "startAt": "2026-12-31T13:35:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "⑧良1580の実績と②の船橋4連勝を比較。未検証の1580への時計換算は行わない。 当日09:25〜26公式照合：曇・良。当日馬体重・調教等未確認、オッズ非参照。",
+      "countercase": "②の能力が距離・右回りにも通用するかが最大の反証。先行競合なら②、前残りは⑧⑦①。1400逃げ実験と別。",
+      "ranked": [
+        {
+          "number": 8,
+          "name": "ミラヴェリタ",
+          "reason": "11/6良1580逃げ0.1差2着、11/19良1400を好位から勝ち",
+          "risk": "前走上級戦失速、⑦①④と同型"
+        },
+        {
+          "number": 2,
+          "name": "クリノセノーテ",
+          "reason": "船橋1200で4連勝、3〜5番手から押し切った地力を重視",
+          "risk": "転入・右回り・1580延長と1kg増は未確認"
+        },
+        {
+          "number": 7,
+          "name": "クリチャーシシー",
+          "reason": "10/9良1580を先行0.2差2着、10/22良1400で0.2差4着",
+          "risk": "直近1400で2戦大敗、先行競合"
+        },
+        {
+          "number": 1,
+          "name": "タイセイフリーデン",
+          "reason": "12/4良1580で0.3差2着、転入後笠松2戦連続好走",
+          "risk": "①枠で包まれる可能性と前争い"
+        },
+        {
+          "number": 4,
+          "name": "マスカットオマーン",
+          "reason": "12/18稍1580逃げ1.1差、休み明け2戦目で改善余地",
+          "risk": "同距離で終い42.3、同型複数"
+        },
+        {
+          "number": 6,
+          "name": "トレビアンクリール",
+          "reason": "門別1700/1600経験あり、先行位置が取れれば",
+          "risk": "転入・斤量増、近4走8着以下"
+        },
+        {
+          "number": 5,
+          "name": "モーモーブラウン",
+          "reason": "10/9良1400 0.3差3着、前崩れの差し",
+          "risk": "近2走3秒超差、延長未知"
+        },
+        {
+          "number": 3,
+          "name": "エースオブスペーズ",
+          "reason": "12/18同距離経験、55kg",
+          "risk": "④に4.1秒後着、近4走大差"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=23&k_raceDate=2026/12/31&k_raceNo=7",
+      "lockedAt": "2026-12-31T00:27:59.484788+00:00"
     }
   ],
   "results": [
