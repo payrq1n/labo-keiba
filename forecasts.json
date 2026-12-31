@@ -221066,8 +221066,8 @@
     },
     {
       "forecastId": "2026-12-31-NAR-sonoda-12-labo-relative-v2",
-      "observedAt": "2026-12-31T15:25:00+09:00",
-      "retrievedAt": "2026-12-31T06:25:45.372Z",
+      "observedAt": "2026-12-31T15:32:00+09:00",
+      "retrievedAt": "2026-12-31T06:32:44.069Z",
       "ranks": [
         {
           "number": 9,
@@ -221102,11 +221102,11 @@
           "popularity": 8
         },
         {
-          "number": 6,
+          "number": 4,
           "popularity": 9
         },
         {
-          "number": 4,
+          "number": 6,
           "popularity": 10
         },
         {
