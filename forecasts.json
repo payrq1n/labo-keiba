@@ -218138,8 +218138,8 @@
     },
     {
       "forecastId": "2026-12-31-NAR-mizusawa-06-labo-relative-v2",
-      "observedAt": "2026-12-31T12:25:00+09:00",
-      "retrievedAt": "2026-12-31T03:26:06Z",
+      "observedAt": "2026-12-31T12:28:00+09:00",
+      "retrievedAt": "2026-12-31T03:29:15.078Z",
       "ranks": [
         {
           "number": 8,
