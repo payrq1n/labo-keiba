@@ -96940,6 +96940,82 @@
       ],
       "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=20&k_raceDate=2026/12/31&k_raceNo=4",
       "lockedAt": "2026-12-30T23:29:02.123131+00:00"
+    },
+    {
+      "id": "2026-12-31-NAR-mizusawa-05-labo-relative-v2",
+      "date": "2026-12-31",
+      "venue": "水沢",
+      "category": "NAR",
+      "raceNumber": 5,
+      "raceName": "Ｃ１",
+      "startAt": "2026-12-31T12:55:00+09:00",
+      "modelVersion": "labo-relative-v2",
+      "conclusion": "同条件の直接対決④>⑥>⑧を中心に②50kgと⑩の短縮を比較。 当日09:25〜26公式照合：曇・不良。当日馬体重・調教等未確認、オッズ非参照。",
+      "countercase": "②単騎で前残りなら逆転。競合で⑥⑧、外から⑩。水沢不良が発走前まで継続するか再確認。",
+      "ranked": [
+        {
+          "number": 4,
+          "name": "マッシリア",
+          "reason": "12/21同850稍0:50.9で⑥⑧①に先着。番手から押し切る",
+          "risk": "②の50kg逃げとの競合、重11/29は5着"
+        },
+        {
+          "number": 2,
+          "name": "ギオンプリンセス",
+          "reason": "12/9重850を0:50.7で逃げ切り、50kg継続",
+          "risk": "④③⑩が先手争いに加わると失速"
+        },
+        {
+          "number": 6,
+          "name": "ディスクリプション",
+          "reason": "12/21④0.2差2着、12/7⑩と同タイム2着",
+          "risk": "前残りで④②の位置差が響く"
+        },
+        {
+          "number": 10,
+          "name": "セイブロッケン",
+          "reason": "12/7稍850を⑥と同タイム勝ち、1400から距離短縮",
+          "risk": "外枠・先手争いで脚を消耗"
+        },
+        {
+          "number": 8,
+          "name": "サバイバルリベラル",
+          "reason": "12/21④⑥に続く3着、12/7も4着",
+          "risk": "前走④から0.5秒差、前残り"
+        },
+        {
+          "number": 3,
+          "name": "スピードスター",
+          "reason": "12/21別組850を2番手から勝利",
+          "risk": "時計0:51.7で④別組より遅く、比較は限定"
+        },
+        {
+          "number": 9,
+          "name": "メイショウミザオ",
+          "reason": "11/22重850で⑥①に先着、先行力",
+          "risk": "12/7は⑧に後着、粘りが課題"
+        },
+        {
+          "number": 7,
+          "name": "モズゴールドメダル",
+          "reason": "11/30重1400で0.6秒差3着、条件地力",
+          "risk": "850短縮で位置を取れない可能性"
+        },
+        {
+          "number": 1,
+          "name": "グレコ",
+          "reason": "11/1稍1000で⑨⑧に先着、前崩れなら",
+          "risk": "水850直近3戦7着"
+        },
+        {
+          "number": 5,
+          "name": "トピアリーガーデン",
+          "reason": "25/7/28盛1000逃げ切りの実績",
+          "risk": "1年以上の休養、水沢適性と状態不明"
+        }
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=11&k_raceDate=2026/12/31&k_raceNo=5",
+      "lockedAt": "2026-12-31T00:26:37.115158+00:00"
     }
   ],
   "results": [
