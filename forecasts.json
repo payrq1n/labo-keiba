@@ -168697,6 +168697,164 @@
           "place": 12
         }
       ]
+    },
+    {
+      "forecastId": "2027-01-01-NAR-kawasaki-06-labo-relative-v2",
+      "settledAt": "2027-01-01T05:25:54.815Z",
+      "winnerNumbers": [
+        8
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2027%2F01%2F01&k_raceNo=6&k_babaCode=21",
+      "finishOrder": [
+        {
+          "number": 8,
+          "place": 1
+        },
+        {
+          "number": 3,
+          "place": 2
+        },
+        {
+          "number": 5,
+          "place": 3
+        },
+        {
+          "number": 4,
+          "place": 4
+        },
+        {
+          "number": 9,
+          "place": 5
+        },
+        {
+          "number": 6,
+          "place": 6
+        },
+        {
+          "number": 1,
+          "place": 7
+        },
+        {
+          "number": 11,
+          "place": 8
+        },
+        {
+          "number": 7,
+          "place": 9
+        },
+        {
+          "number": 2,
+          "place": 10
+        },
+        {
+          "number": 10,
+          "place": 11
+        },
+        {
+          "number": 12,
+          "place": 12
+        }
+      ]
+    },
+    {
+      "forecastId": "2027-01-01-NAR-kochi-03-labo-relative-v2",
+      "settledAt": "2027-01-01T05:25:55.495Z",
+      "winnerNumbers": [
+        9
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2027%2F01%2F01&k_raceNo=3&k_babaCode=31",
+      "finishOrder": [
+        {
+          "number": 9,
+          "place": 1
+        },
+        {
+          "number": 2,
+          "place": 2
+        },
+        {
+          "number": 4,
+          "place": 3
+        },
+        {
+          "number": 1,
+          "place": 4
+        },
+        {
+          "number": 11,
+          "place": 5
+        },
+        {
+          "number": 7,
+          "place": 6
+        },
+        {
+          "number": 3,
+          "place": 7
+        },
+        {
+          "number": 8,
+          "place": 8
+        },
+        {
+          "number": 10,
+          "place": 9
+        },
+        {
+          "number": 6,
+          "place": 10
+        }
+      ]
+    },
+    {
+      "forecastId": "2027-01-01-NAR-nagoya-04-labo-relative-v2",
+      "settledAt": "2027-01-01T05:25:56.267Z",
+      "winnerNumbers": [
+        5
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2027%2F01%2F01&k_raceNo=4&k_babaCode=24",
+      "finishOrder": [
+        {
+          "number": 5,
+          "place": 1
+        },
+        {
+          "number": 10,
+          "place": 2
+        },
+        {
+          "number": 3,
+          "place": 3
+        },
+        {
+          "number": 4,
+          "place": 4
+        },
+        {
+          "number": 8,
+          "place": 5
+        },
+        {
+          "number": 9,
+          "place": 6
+        },
+        {
+          "number": 1,
+          "place": 7
+        },
+        {
+          "number": 6,
+          "place": 8
+        },
+        {
+          "number": 2,
+          "place": 9
+        },
+        {
+          "number": 11,
+          "place": 10
+        }
+      ]
     }
   ],
   "marketPopularity": [
@@ -227673,16 +227831,16 @@
     },
     {
       "forecastId": "2027-01-01-NAR-kochi-06-labo-relative-v2",
-      "observedAt": "2027-01-01T02:30:08+00:00",
-      "retrievedAt": "2027-01-01T02:31:29+00:00",
+      "observedAt": "2027-01-01T05:24:08+00:00",
+      "retrievedAt": "2027-01-01T05:25:46+00:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 6
+          "popularity": 9
         },
         {
           "number": 2,
-          "popularity": 8
+          "popularity": 7
         },
         {
           "number": 3,
@@ -227690,15 +227848,15 @@
         },
         {
           "number": 4,
-          "popularity": 5
-        },
-        {
-          "number": 5,
           "popularity": 3
         },
         {
+          "number": 5,
+          "popularity": 5
+        },
+        {
           "number": 6,
-          "popularity": 6
+          "popularity": 7
         },
         {
           "number": 7,
@@ -227706,7 +227864,7 @@
         },
         {
           "number": 8,
-          "popularity": 8
+          "popularity": 6
         },
         {
           "number": 9,
