@@ -228164,8 +228164,8 @@
     },
     {
       "forecastId": "2027-01-01-NAR-kochi-12-labo-relative-v2",
-      "observedAt": "2027-01-01T08:32:08+00:00",
-      "retrievedAt": "2027-01-01T08:32:10+00:00",
+      "observedAt": "2027-01-01T08:40:08+00:00",
+      "retrievedAt": "2027-01-01T08:41:02+00:00",
       "ranks": [
         {
           "number": 1,
