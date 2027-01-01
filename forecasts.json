@@ -228314,48 +228314,48 @@
     },
     {
       "forecastId": "2027-01-01-NAR-kochi-12-labo-relative-v2",
-      "observedAt": "2027-01-01T08:40:08+00:00",
-      "retrievedAt": "2027-01-01T08:41:02+00:00",
+      "observedAt": "2027-01-01T09:26:08+00:00",
+      "retrievedAt": "2027-01-01T09:27:51+00:00",
       "ranks": [
         {
           "number": 1,
-          "popularity": 6
-        },
-        {
-          "number": 2,
-          "popularity": 5
-        },
-        {
-          "number": 3,
-          "popularity": 12
-        },
-        {
-          "number": 4,
           "popularity": 7
         },
         {
-          "number": 5,
+          "number": 2,
           "popularity": 4
         },
         {
-          "number": 6,
-          "popularity": 8
-        },
-        {
-          "number": 7,
-          "popularity": 1
-        },
-        {
-          "number": 8,
+          "number": 3,
           "popularity": 11
         },
         {
-          "number": 9,
+          "number": 4,
+          "popularity": 3
+        },
+        {
+          "number": 5,
+          "popularity": 5
+        },
+        {
+          "number": 6,
+          "popularity": 9
+        },
+        {
+          "number": 7,
           "popularity": 2
         },
         {
+          "number": 8,
+          "popularity": 12
+        },
+        {
+          "number": 9,
+          "popularity": 1
+        },
+        {
           "number": 10,
-          "popularity": 9
+          "popularity": 8
         },
         {
           "number": 11,
@@ -228363,7 +228363,7 @@
         },
         {
           "number": 12,
-          "popularity": 3
+          "popularity": 6
         }
       ]
     },
@@ -228792,8 +228792,8 @@
     },
     {
       "forecastId": "2027-01-01-NAR-nagoya-12-labo-relative-v2",
-      "observedAt": "2027-01-01T08:32:08+00:00",
-      "retrievedAt": "2027-01-01T08:32:10+00:00",
+      "observedAt": "2027-01-01T09:26:08+00:00",
+      "retrievedAt": "2027-01-01T09:27:51+00:00",
       "ranks": [
         {
           "number": 1,
@@ -228801,11 +228801,11 @@
         },
         {
           "number": 2,
-          "popularity": 7
+          "popularity": 6
         },
         {
           "number": 3,
-          "popularity": 6
+          "popularity": 5
         },
         {
           "number": 4,
@@ -228813,31 +228813,31 @@
         },
         {
           "number": 5,
-          "popularity": 4
-        },
-        {
-          "number": 6,
           "popularity": 3
         },
         {
-          "number": 7,
-          "popularity": 10
-        },
-        {
-          "number": 8,
-          "popularity": 11
-        },
-        {
-          "number": 9,
-          "popularity": 1
-        },
-        {
-          "number": 10,
+          "number": 6,
           "popularity": 2
         },
         {
+          "number": 7,
+          "popularity": 11
+        },
+        {
+          "number": 8,
+          "popularity": 10
+        },
+        {
+          "number": 9,
+          "popularity": 4
+        },
+        {
+          "number": 10,
+          "popularity": 1
+        },
+        {
           "number": 11,
-          "popularity": 5
+          "popularity": 7
         }
       ]
     },
