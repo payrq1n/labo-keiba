@@ -168855,6 +168855,64 @@
           "place": 10
         }
       ]
+    },
+    {
+      "forecastId": "2027-01-01-NAR-kawasaki-07-labo-relative-v2",
+      "settledAt": "2027-01-01T05:30:40.080Z",
+      "winnerNumbers": [
+        10
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2027%2F01%2F01&k_raceNo=7&k_babaCode=21",
+      "finishOrder": [
+        {
+          "number": 10,
+          "place": 1
+        },
+        {
+          "number": 3,
+          "place": 2
+        },
+        {
+          "number": 5,
+          "place": 3
+        },
+        {
+          "number": 12,
+          "place": 4
+        },
+        {
+          "number": 8,
+          "place": 5
+        },
+        {
+          "number": 7,
+          "place": 6
+        },
+        {
+          "number": 1,
+          "place": 7
+        },
+        {
+          "number": 11,
+          "place": 8
+        },
+        {
+          "number": 2,
+          "place": 9
+        },
+        {
+          "number": 9,
+          "place": 10
+        },
+        {
+          "number": 6,
+          "place": 11
+        },
+        {
+          "number": 4,
+          "place": 12
+        }
+      ]
     }
   ],
   "marketPopularity": [
@@ -227831,8 +227889,8 @@
     },
     {
       "forecastId": "2027-01-01-NAR-kochi-06-labo-relative-v2",
-      "observedAt": "2027-01-01T05:24:08+00:00",
-      "retrievedAt": "2027-01-01T05:25:46+00:00",
+      "observedAt": "2027-01-01T05:26:08+00:00",
+      "retrievedAt": "2027-01-01T05:28:00+00:00",
       "ranks": [
         {
           "number": 1,
