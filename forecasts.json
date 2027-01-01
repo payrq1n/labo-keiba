@@ -169176,6 +169176,60 @@
           "status": "取消"
         }
       ]
+    },
+    {
+      "forecastId": "2027-01-01-NAR-kawasaki-09-labo-relative-v2",
+      "settledAt": "2027-01-01T06:39:22.122Z",
+      "winnerNumbers": [
+        7
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2027%2F01%2F01&k_raceNo=9&k_babaCode=21",
+      "finishOrder": [
+        {
+          "number": 7,
+          "place": 1
+        },
+        {
+          "number": 4,
+          "place": 2
+        },
+        {
+          "number": 1,
+          "place": 3
+        },
+        {
+          "number": 6,
+          "place": 4
+        },
+        {
+          "number": 11,
+          "place": 5
+        },
+        {
+          "number": 9,
+          "place": 6
+        },
+        {
+          "number": 5,
+          "place": 7
+        },
+        {
+          "number": 3,
+          "place": 8
+        },
+        {
+          "number": 8,
+          "place": 9
+        },
+        {
+          "number": 10,
+          "place": 10
+        },
+        {
+          "number": 2,
+          "place": 11
+        }
+      ]
     }
   ],
   "marketPopularity": [
