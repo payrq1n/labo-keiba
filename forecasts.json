@@ -174955,6 +174955,64 @@
           "status": "中止"
         }
       ]
+    },
+    {
+      "forecastId": "2027-01-02-NAR-nagoya-09-labo-relative-v2",
+      "settledAt": "2027-01-02T08:25:41.835Z",
+      "winnerNumbers": [
+        1
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2027%2F01%2F02&k_raceNo=9&k_babaCode=24",
+      "finishOrder": [
+        {
+          "number": 1,
+          "place": 1
+        },
+        {
+          "number": 2,
+          "place": 2
+        },
+        {
+          "number": 10,
+          "place": 3
+        },
+        {
+          "number": 12,
+          "place": 4
+        },
+        {
+          "number": 7,
+          "place": 5
+        },
+        {
+          "number": 6,
+          "place": 6
+        },
+        {
+          "number": 9,
+          "place": 7
+        },
+        {
+          "number": 11,
+          "place": 8
+        },
+        {
+          "number": 3,
+          "place": 9
+        },
+        {
+          "number": 5,
+          "place": 10
+        },
+        {
+          "number": 4,
+          "place": 11
+        },
+        {
+          "number": 8,
+          "place": 12
+        }
+      ]
     }
   ],
   "marketPopularity": [
