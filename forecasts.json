@@ -173528,6 +173528,64 @@
           "place": 14
         }
       ]
+    },
+    {
+      "forecastId": "2027-01-02-NAR-sonoda-04-labo-relative-v2",
+      "settledAt": "2027-01-02T03:31:14.575Z",
+      "winnerNumbers": [
+        11
+      ],
+      "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2027%2F01%2F02&k_raceNo=4&k_babaCode=27",
+      "finishOrder": [
+        {
+          "number": 11,
+          "place": 1
+        },
+        {
+          "number": 9,
+          "place": 2
+        },
+        {
+          "number": 3,
+          "place": 3
+        },
+        {
+          "number": 8,
+          "place": 4
+        },
+        {
+          "number": 10,
+          "place": 5
+        },
+        {
+          "number": 1,
+          "place": 6
+        },
+        {
+          "number": 2,
+          "place": 7
+        },
+        {
+          "number": 6,
+          "place": 8
+        },
+        {
+          "number": 5,
+          "place": 9
+        },
+        {
+          "number": 12,
+          "place": 10
+        },
+        {
+          "number": 7,
+          "place": 11
+        },
+        {
+          "number": 4,
+          "place": 12
+        }
+      ]
     }
   ],
   "marketPopularity": [
@@ -233143,6 +233201,61 @@
         {
           "number": 7,
           "popularity": 14
+        }
+      ]
+    },
+    {
+      "forecastId": "2027-01-02-NAR-kawasaki-06-labo-relative-v2",
+      "observedAt": "2027-01-02T12:30:00+09:00",
+      "retrievedAt": "2027-01-02T03:31:10.119Z",
+      "ranks": [
+        {
+          "number": 8,
+          "popularity": 1
+        },
+        {
+          "number": 6,
+          "popularity": 2
+        },
+        {
+          "number": 2,
+          "popularity": 3
+        },
+        {
+          "number": 5,
+          "popularity": 4
+        },
+        {
+          "number": 11,
+          "popularity": 5
+        },
+        {
+          "number": 12,
+          "popularity": 6
+        },
+        {
+          "number": 1,
+          "popularity": 7
+        },
+        {
+          "number": 10,
+          "popularity": 8
+        },
+        {
+          "number": 7,
+          "popularity": 9
+        },
+        {
+          "number": 3,
+          "popularity": 10
+        },
+        {
+          "number": 9,
+          "popularity": 11
+        },
+        {
+          "number": 4,
+          "popularity": 12
         }
       ]
     }
