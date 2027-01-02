@@ -232318,6 +232318,273 @@
           "popularity": 12
         }
       ]
+    },
+    {
+      "forecastId": "2027-01-02-NAR-kawasaki-03-labo-relative-v2",
+      "observedAt": "2027-01-02T11:25:00+09:00",
+      "retrievedAt": "2027-01-02T02:25:33.546Z",
+      "ranks": [
+        {
+          "number": 13,
+          "popularity": 1
+        },
+        {
+          "number": 5,
+          "popularity": 2
+        },
+        {
+          "number": 8,
+          "popularity": 3
+        },
+        {
+          "number": 4,
+          "popularity": 4
+        },
+        {
+          "number": 1,
+          "popularity": 5
+        },
+        {
+          "number": 3,
+          "popularity": 6
+        },
+        {
+          "number": 9,
+          "popularity": 7
+        },
+        {
+          "number": 12,
+          "popularity": 8
+        },
+        {
+          "number": 7,
+          "popularity": 9
+        },
+        {
+          "number": 14,
+          "popularity": 10
+        },
+        {
+          "number": 6,
+          "popularity": 11
+        },
+        {
+          "number": 2,
+          "popularity": 12
+        },
+        {
+          "number": 10,
+          "popularity": 13
+        },
+        {
+          "number": 11,
+          "popularity": 14
+        }
+      ]
+    },
+    {
+      "forecastId": "2027-01-02-NAR-nagoya-01-labo-relative-v2",
+      "observedAt": "2027-01-02T11:25:00+09:00",
+      "retrievedAt": "2027-01-02T02:25:35.154Z",
+      "ranks": [
+        {
+          "number": 5,
+          "popularity": 1
+        },
+        {
+          "number": 6,
+          "popularity": 2
+        },
+        {
+          "number": 7,
+          "popularity": 3
+        },
+        {
+          "number": 9,
+          "popularity": 4
+        },
+        {
+          "number": 1,
+          "popularity": 5
+        },
+        {
+          "number": 8,
+          "popularity": 6
+        },
+        {
+          "number": 10,
+          "popularity": 7
+        },
+        {
+          "number": 2,
+          "popularity": 8
+        },
+        {
+          "number": 4,
+          "popularity": 9
+        },
+        {
+          "number": 3,
+          "popularity": 10
+        }
+      ]
+    },
+    {
+      "forecastId": "2027-01-02-NAR-sonoda-04-labo-relative-v2",
+      "observedAt": "2027-01-02T11:25:00+09:00",
+      "retrievedAt": "2027-01-02T02:25:34.351Z",
+      "ranks": [
+        {
+          "number": 9,
+          "popularity": 1
+        },
+        {
+          "number": 11,
+          "popularity": 2
+        },
+        {
+          "number": 5,
+          "popularity": 3
+        },
+        {
+          "number": 6,
+          "popularity": 4
+        },
+        {
+          "number": 12,
+          "popularity": 5
+        },
+        {
+          "number": 3,
+          "popularity": 6
+        },
+        {
+          "number": 8,
+          "popularity": 7
+        },
+        {
+          "number": 2,
+          "popularity": 8
+        },
+        {
+          "number": 1,
+          "popularity": 9
+        },
+        {
+          "number": 4,
+          "popularity": 10
+        },
+        {
+          "number": 7,
+          "popularity": 11
+        },
+        {
+          "number": 10,
+          "popularity": 12
+        }
+      ]
+    },
+    {
+      "forecastId": "2027-01-02-NAR-kawasaki-02-labo-relative-v2",
+      "observedAt": "2027-01-02T10:25:00+09:00",
+      "retrievedAt": "2027-01-02T01:25:48.176Z",
+      "ranks": [
+        {
+          "number": 5,
+          "popularity": 1
+        },
+        {
+          "number": 6,
+          "popularity": 2
+        },
+        {
+          "number": 3,
+          "popularity": 3
+        },
+        {
+          "number": 10,
+          "popularity": 4
+        },
+        {
+          "number": 1,
+          "popularity": 5
+        },
+        {
+          "number": 7,
+          "popularity": 6
+        },
+        {
+          "number": 2,
+          "popularity": 7
+        },
+        {
+          "number": 4,
+          "popularity": 8
+        },
+        {
+          "number": 8,
+          "popularity": 9
+        },
+        {
+          "number": 9,
+          "popularity": 10
+        }
+      ]
+    },
+    {
+      "forecastId": "2027-01-02-NAR-sonoda-03-labo-relative-v2",
+      "observedAt": "2027-01-02T10:34:00+09:00",
+      "retrievedAt": "2027-01-02T01:35:05.602Z",
+      "ranks": [
+        {
+          "number": 4,
+          "popularity": 1
+        },
+        {
+          "number": 7,
+          "popularity": 2
+        },
+        {
+          "number": 11,
+          "popularity": 3
+        },
+        {
+          "number": 5,
+          "popularity": 4
+        },
+        {
+          "number": 12,
+          "popularity": 5
+        },
+        {
+          "number": 6,
+          "popularity": 6
+        },
+        {
+          "number": 3,
+          "popularity": 7
+        },
+        {
+          "number": 9,
+          "popularity": 8
+        },
+        {
+          "number": 2,
+          "popularity": 9
+        },
+        {
+          "number": 8,
+          "popularity": 10
+        },
+        {
+          "number": 1,
+          "popularity": 11
+        },
+        {
+          "number": 10,
+          "popularity": 12
+        }
+      ]
     }
   ]
 }
